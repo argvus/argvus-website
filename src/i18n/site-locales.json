@@ -67,7 +67,6 @@
         "Vistas previas",
         "Componentes",
         "Barra de tareas",
-        "Dock",
         "Modo Ventana",
         "Aplicaciones",
         "Agentes de IA",
@@ -115,8 +114,8 @@
       "windowModeEyebrow": "Modo Ventana",
       "windowModeTitle": "Ventanas de mosaico o flotantes",
       "windowModeSubtitle": "Elija cómo las ventanas de aplicaciones usan el escritorio. El modo es global, persiste entre sesiones y se puede cambiar en el Centro de control o desde el icono de la barra de tareas.",
-      "windowModeTile": "Azulejo de ventana",
-      "windowModeFloat": "Flotador de ventana",
+      "windowModeTile": "Ventanas en mosaico",
+      "windowModeFloat": "Ventanas flotantes",
       "windowModeTileText": "Las ventanas se colocan una al lado de la otra con espacios consistentes entre ellas.",
       "windowModeFloatText": "Las ventanas pueden superponerse y están emparejadas con una barra de ventana en el borde opuesto a la barra de tareas.",
       "appsEyebrow": "Aplicaciones",
@@ -329,9 +328,7 @@
       "themesCustomText": "Crea un tema con el skeleton, publícalo en un servidor Git e instálalo en ARGVUS. Tus temas aparecen en Custom themes en el Centro de control.",
       "themesCustomSkeleton": "Crear un tema →",
       "themesCustomGuide": "Cómo instalar temas →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "Un dock para aplicaciones fijadas y abiertas, con indicadores de ventanas y ampliación de iconos. Su posición y comportamiento se pueden personalizar. El dock solo funciona en el modo Floating Windows."
+      "dockCaption": "ARGVUS Dock solo funciona en este modo y reúne aplicaciones fijadas y en ejecución, con indicadores de ventanas y ampliación de iconos."
     },
     "about": {
       "htmlLang": "es",
@@ -536,7 +533,6 @@
         "Aperçus",
         "Composants",
         "Barre des tâches",
-        "Dock",
         "Mode fenêtre",
         "Applications",
         "Agents IA",
@@ -584,8 +580,8 @@
       "windowModeEyebrow": "Mode fenêtre",
       "windowModeTitle": "Fenêtres carrelées ou flottantes",
       "windowModeSubtitle": "Choisissez la manière dont les fenêtres d'application utilisent le bureau. Le mode est global, persiste d'une session à l'autre et peut être modifié dans le Centre de contrôle ou à partir de l'icône de la barre des tâches.",
-      "windowModeTile": "Tuile de fenêtre",
-      "windowModeFloat": "Flotteur de fenêtre",
+      "windowModeTile": "Fenêtres en mosaïque",
+      "windowModeFloat": "Fenêtres flottantes",
       "windowModeTileText": "Les fenêtres sont disposées côte à côte avec des espaces constants entre elles.",
       "windowModeFloatText": "Les fenêtres peuvent se chevaucher et sont associées à une barre de fenêtre située sur le bord opposé à la barre des tâches.",
       "appsEyebrow": "Applications",
@@ -798,9 +794,7 @@
       "themesCustomText": "Créez un thème avec le skeleton, publiez-le sur un serveur Git et installez-le dans ARGVUS. Vos thèmes apparaissent dans Custom themes du Centre de contrôle.",
       "themesCustomSkeleton": "Créer un thème →",
       "themesCustomGuide": "Installer des thèmes →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "Un dock pour les applications épinglées et ouvertes, avec indicateurs de fenêtres et agrandissement des icônes. Sa position et son comportement sont personnalisables. Le dock fonctionne uniquement en mode Floating Windows."
+      "dockCaption": "ARGVUS Dock fonctionne uniquement dans ce mode et regroupe les applications épinglées et en cours d’exécution, avec des indicateurs de fenêtres et des icônes agrandies."
     },
     "about": {
       "htmlLang": "fr",
@@ -1005,7 +999,6 @@
         "Anteprime",
         "Componenti",
         "Barra delle applicazioni",
-        "Dock",
         "Modalità finestra",
         "App",
         "Agenti IA",
@@ -1053,8 +1046,8 @@
       "windowModeEyebrow": "Modalità finestra",
       "windowModeTitle": "Finestre piastrellate o flottanti",
       "windowModeSubtitle": "Scegli il modo in cui le finestre delle applicazioni utilizzano il desktop. La modalità è globale, persiste tra le sessioni e può essere modificata nel Centro di controllo o dall'icona sulla barra delle applicazioni.",
-      "windowModeTile": "Piastrella per finestra",
-      "windowModeFloat": "Finestra mobile",
+      "windowModeTile": "Finestre affiancate",
+      "windowModeFloat": "Finestre flottanti",
       "windowModeTileText": "Le finestre sono disposte una accanto all'altra con spazi coerenti tra loro.",
       "windowModeFloatText": "Le finestre possono sovrapporsi e sono accoppiate con una barra della finestra sul bordo opposto alla barra delle applicazioni.",
       "appsEyebrow": "App",
@@ -1267,9 +1260,7 @@
       "themesCustomText": "Crea un tema con lo skeleton, pubblicalo su un server Git e installalo in ARGVUS. I tuoi temi appaiono in Custom themes nel Centro di controllo.",
       "themesCustomSkeleton": "Crea un tema →",
       "themesCustomGuide": "Come installare i temi →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "Un dock per le applicazioni fissate e aperte, con indicatori delle finestre e ingrandimento delle icone. Posizione e comportamento sono personalizzabili. Il dock funziona solo in modalità Floating Windows."
+      "dockCaption": "ARGVUS Dock funziona solo in questa modalità e riunisce le applicazioni fissate e in esecuzione, con indicatori delle finestre e icone ingrandite."
     },
     "about": {
       "htmlLang": "it",
@@ -1474,7 +1465,6 @@
         "预览",
         "组件",
         "任务栏",
-        "Dock",
         "窗口模式",
         "应用程序",
         "人工智能代理",
@@ -1522,8 +1512,8 @@
       "windowModeEyebrow": "窗口模式",
       "windowModeTitle": "平铺或浮动窗口",
       "windowModeSubtitle": "选择应用程序窗口如何使用桌面。该模式是全局的，跨会话持续存在，并且可以在控制中心或任务栏图标中进行更改。",
-      "windowModeTile": "窗砖",
-      "windowModeFloat": "窗口浮动",
+      "windowModeTile": "平铺窗口",
+      "windowModeFloat": "浮动窗口",
       "windowModeTileText": "窗户并排排列，它们之间的间隙一致。",
       "windowModeFloatText": "窗口可以重叠，并与任务栏对面边缘上的窗口栏配对。",
       "appsEyebrow": "应用程序",
@@ -1736,9 +1726,7 @@
       "themesCustomText": "使用 skeleton 创建主题，将其发布到 Git 服务器并安装到 ARGVUS。主题会显示在控制中心的 Custom themes 中。",
       "themesCustomSkeleton": "创建主题 →",
       "themesCustomGuide": "如何安装主题 →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "集中显示已固定和正在运行的应用，提供窗口指示器与图标放大效果。位置和行为均可自定义。 Dock 仅在 Floating Windows（浮动窗口）模式下运行。"
+      "dockCaption": "ARGVUS Dock 仅在此模式下运行，可集中显示已固定和正在运行的应用，并提供窗口指示器和图标放大效果。"
     },
     "about": {
       "htmlLang": "zh",
@@ -1943,7 +1931,6 @@
         "プレビュー",
         "コンポーネント",
         "タスクバー",
-        "Dock",
         "ウィンドウモード",
         "アプリ",
         "AI エージェント",
@@ -1991,8 +1978,8 @@
       "windowModeEyebrow": "ウィンドウモード",
       "windowModeTitle": "タイルまたはフローティング ウィンドウ",
       "windowModeSubtitle": "アプリケーション ウィンドウがデスクトップを使用する方法を選択します。このモードはグローバルであり、セッション間で持続し、コントロール センターまたはタスクバー アイコンから変更できます。",
-      "windowModeTile": "ウィンドウタイル",
-      "windowModeFloat": "ウィンドウフロート",
+      "windowModeTile": "タイル表示",
+      "windowModeFloat": "フローティングウィンドウ",
       "windowModeTileText": "窓は一定の間隔をあけて並べて配置されます。",
       "windowModeFloatText": "ウィンドウは重なることができ、タスク バーの反対側の端にあるウィンドウ バーと組み合わせることができます。",
       "appsEyebrow": "アプリ",
@@ -2205,9 +2192,7 @@
       "themesCustomText": "skeleton でテーマを作成し、Git サーバーに公開して ARGVUS にインストールできます。テーマはコントロールセンターの Custom themes に表示されます。",
       "themesCustomSkeleton": "テーマを作成 →",
       "themesCustomGuide": "テーマのインストール方法 →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "ピン留めしたアプリと起動中のアプリをまとめ、ウィンドウ表示とアイコン拡大に対応します。位置や動作もカスタマイズできます。 Dock は Floating Windows モードでのみ動作します。"
+      "dockCaption": "ARGVUS Dock はこのモードでのみ動作し、ピン留めしたアプリと実行中のアプリをまとめて、ウィンドウ表示とアイコン拡大に対応します。"
     },
     "about": {
       "htmlLang": "ja",
@@ -2412,7 +2397,6 @@
         "Vorschauen",
         "Komponenten",
         "Taskleiste",
-        "Dock",
         "Fenstermodus",
         "Apps",
         "KI-Agenten",
@@ -2460,8 +2444,8 @@
       "windowModeEyebrow": "Fenstermodus",
       "windowModeTitle": "Gekachelte oder schwebende Fenster",
       "windowModeSubtitle": "Wählen Sie aus, wie Anwendungsfenster den Desktop verwenden. Der Modus ist global, bleibt sitzungsübergreifend bestehen und kann im Control Center oder über das Taskleistensymbol geändert werden.",
-      "windowModeTile": "Fensterkachel",
-      "windowModeFloat": "Fenster schweben",
+      "windowModeTile": "Kachelfenster",
+      "windowModeFloat": "Schwebende Fenster",
       "windowModeTileText": "Fenster sind nebeneinander angeordnet und weisen gleichmäßige Abstände zwischen ihnen auf.",
       "windowModeFloatText": "Fenster können sich überlappen und sind mit einer Fensterleiste am Rand gegenüber der Taskleiste gekoppelt.",
       "appsEyebrow": "Apps",
@@ -2674,9 +2658,7 @@
       "themesCustomText": "Erstellen Sie ein Design mit dem Skeleton, veröffentlichen Sie es auf einem Git-Server und installieren Sie es in ARGVUS. Ihre Designs erscheinen im Kontrollzentrum unter Custom themes.",
       "themesCustomSkeleton": "Design erstellen →",
       "themesCustomGuide": "Designs installieren →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "Ein Dock für angeheftete und geöffnete Anwendungen mit Fensterindikatoren und vergrößerten Symbolen. Position und Verhalten lassen sich anpassen. Das Dock funktioniert nur im Modus Floating Windows."
+      "dockCaption": "ARGVUS Dock funktioniert nur in diesem Modus und vereint angeheftete und laufende Anwendungen mit Fensterindikatoren und vergrößerten Symbolen."
     },
     "about": {
       "htmlLang": "de",
@@ -2881,7 +2863,6 @@
         "Превью",
         "Компоненты",
         "Панель задач",
-        "Dock",
         "Оконный режим",
         "Приложения",
         "ИИ-агенты",
@@ -2929,8 +2910,8 @@
       "windowModeEyebrow": "Оконный режим",
       "windowModeTitle": "Плиточные или плавающие окна",
       "windowModeSubtitle": "Выберите, как окна приложений используют рабочий стол. Этот режим является глобальным, сохраняется во всех сеансах и может быть изменен в Центре управления или с помощью значка на панели задач.",
-      "windowModeTile": "Оконная плитка",
-      "windowModeFloat": "Оконный поплавок",
+      "windowModeTile": "Мозаичные окна",
+      "windowModeFloat": "Плавающие окна",
       "windowModeTileText": "Окна располагаются рядом с постоянными промежутками между ними.",
       "windowModeFloatText": "Окна могут перекрываться и сочетаются с панелью окон на краю, противоположном панели задач.",
       "appsEyebrow": "Приложения",
@@ -3143,9 +3124,7 @@
       "themesCustomText": "Создайте тему с помощью skeleton, опубликуйте её на Git-сервере и установите в ARGVUS. Ваши темы появятся в разделе Custom themes Центра управления.",
       "themesCustomSkeleton": "Создать тему →",
       "themesCustomGuide": "Как установить тему →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "Панель закреплённых и запущенных приложений с индикаторами окон и увеличением значков. Положение и поведение можно настроить. Dock работает только в режиме Floating Windows."
+      "dockCaption": "ARGVUS Dock работает только в этом режиме и объединяет закреплённые и запущенные приложения, отображая индикаторы окон и увеличенные значки."
     },
     "about": {
       "htmlLang": "ru",
@@ -3350,7 +3329,6 @@
         "미리보기",
         "구성요소",
         "작업 표시줄",
-        "Dock",
         "창 모드",
         "앱",
         "AI 에이전트",
@@ -3398,8 +3376,8 @@
       "windowModeEyebrow": "창 모드",
       "windowModeTitle": "타일식 또는 부동 창",
       "windowModeSubtitle": "응용 프로그램 창에서 데스크탑을 사용하는 방법을 선택합니다. 모드는 전역적이며 세션 전반에 걸쳐 지속되며 제어 센터 또는 작업 표시줄 아이콘에서 변경할 수 있습니다.",
-      "windowModeTile": "창 타일",
-      "windowModeFloat": "창 부동",
+      "windowModeTile": "타일 창",
+      "windowModeFloat": "플로팅 창",
       "windowModeTileText": "창은 일정한 간격을 두고 나란히 배열됩니다.",
       "windowModeFloatText": "창은 겹칠 수 있으며 작업 표시줄 반대쪽 가장자리에 있는 창 표시줄과 쌍을 이룹니다.",
       "appsEyebrow": "앱",
@@ -3612,9 +3590,7 @@
       "themesCustomText": "skeleton으로 테마를 만들고 Git 서버에 게시한 뒤 ARGVUS에 설치하세요. 테마는 제어 센터의 Custom themes에 표시됩니다.",
       "themesCustomSkeleton": "테마 만들기 →",
       "themesCustomGuide": "테마 설치 방법 →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "고정 및 실행 중인 앱을 모아 창 표시기와 아이콘 확대 기능을 제공합니다. 위치와 동작을 설정할 수 있습니다. Dock은 Floating Windows 모드에서만 작동합니다."
+      "dockCaption": "ARGVUS Dock은 이 모드에서만 작동하며 고정 및 실행 중인 앱을 모아 창 표시기와 아이콘 확대 기능을 제공합니다."
     },
     "about": {
       "htmlLang": "ko",
@@ -3819,7 +3795,6 @@
         "झलकियां",
         "अवयव",
         "टास्कबार",
-        "Dock",
         "विंडो मोड",
         "अनुप्रयोग",
         "एआई एजेंट",
@@ -3867,8 +3842,8 @@
       "windowModeEyebrow": "विन्डो मोड",
       "windowModeTitle": "मोज़ेक या फ्लोटिंग खिड़कियाँ",
       "windowModeSubtitle": "चुनें कि एप्लिकेशन विंडो डेस्कटॉप का उपयोग कैसे करती है। मोड वैश्विक है, सत्रों के बीच बना रहता है और इसे नियंत्रण केंद्र में या टास्कबार आइकन से बदला जा सकता है।",
-      "windowModeTile": "खिड़की की टाइल",
-      "windowModeFloat": "विंडो फ़्लोट",
+      "windowModeTile": "टाइल विंडो",
+      "windowModeFloat": "फ़्लोटिंग विंडो",
       "windowModeTileText": "खिड़कियाँ अगल-बगल रखी गई हैं और उनके बीच एक जैसी जगह है।",
       "windowModeFloatText": "विंडोज़ ओवरलैप हो सकती है और टास्कबार के सामने किनारे पर एक विंडो बार के साथ जोड़ी जाती है।",
       "appsEyebrow": "अनुप्रयोग",
@@ -4081,9 +4056,7 @@
       "themesCustomText": "skeleton से थीम बनाएँ, उसे Git सर्वर पर प्रकाशित करें और ARGVUS में इंस्टॉल करें। आपकी थीम नियंत्रण केंद्र के Custom themes में दिखाई देंगी।",
       "themesCustomSkeleton": "थीम बनाएँ →",
       "themesCustomGuide": "थीम इंस्टॉल करने का तरीका →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "पिन किए गए और चल रहे ऐप्स के लिए डॉक, जिसमें विंडो संकेतक और आइकन बड़ा करने की सुविधा है। इसकी स्थिति और व्यवहार बदले जा सकते हैं। Dock केवल Floating Windows मोड में काम करता है।"
+      "dockCaption": "ARGVUS Dock केवल इसी मोड में काम करता है और पिन किए गए व चल रहे ऐप्स को विंडो संकेतकों और बड़े आइकन के साथ एक जगह दिखाता है।"
     },
     "about": {
       "htmlLang": "hi-IN",
@@ -4288,7 +4261,6 @@
         "معاينات",
         "المكونات",
         "شريط المهام",
-        "Dock",
         "وضع النافذة",
         "التطبيقات",
         "وكلاء الذكاء الاصطناعي",
@@ -4336,8 +4308,8 @@
       "windowModeEyebrow": "وضع النافذة",
       "windowModeTitle": "الفسيفساء أو النوافذ العائمة",
       "windowModeSubtitle": "اختر كيفية استخدام نوافذ التطبيقات لسطح المكتب. الوضع عالمي، ويستمر بين الجلسات ويمكن تغييره في مركز التحكم أو من أيقونة شريط المهام.",
-      "windowModeTile": "بلاط النافذة",
-      "windowModeFloat": "تعويم النافذة",
+      "windowModeTile": "نوافذ متجاورة",
+      "windowModeFloat": "نوافذ عائمة",
       "windowModeTileText": "يتم وضع النوافذ جنبًا إلى جنب مع وجود مسافات متناسقة بينها.",
       "windowModeFloatText": "يمكن أن يتداخل Windows ويتم إقرانه بشريط نافذة على الحافة المقابلة لشريط المهام.",
       "appsEyebrow": "التطبيقات",
@@ -4550,9 +4522,7 @@
       "themesCustomText": "أنشئ سمة باستخدام skeleton وانشرها على خادم Git ثم ثبّتها في ARGVUS. تظهر سماتك في Custom themes داخل مركز التحكم.",
       "themesCustomSkeleton": "إنشاء سمة →",
       "themesCustomGuide": "كيفية تثبيت السمات →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "رصيف للتطبيقات المثبتة والمفتوحة، مع مؤشرات للنوافذ وتكبير الأيقونات. يمكن تخصيص موضعه وسلوكه. يعمل Dock في وضع Floating Windows فقط."
+      "dockCaption": "يعمل ARGVUS Dock في هذا الوضع فقط، ويجمع التطبيقات المثبتة والتطبيقات قيد التشغيل مع مؤشرات النوافذ وتكبير الأيقونات."
     },
     "about": {
       "htmlLang": "ar",
@@ -4757,7 +4727,6 @@
         "পূর্বরূপ",
         "উপাদান",
         "টাস্কবার",
-        "Dock",
         "উইন্ডো মোড",
         "অ্যাপ্লিকেশন",
         "এআই এজেন্ট",
@@ -4805,8 +4774,8 @@
       "windowModeEyebrow": "উইন্ডো মোড",
       "windowModeTitle": "মোজাইক বা ভাসমান জানালা",
       "windowModeSubtitle": "অ্যাপ্লিকেশন উইন্ডোগুলি কীভাবে ডেস্কটপ ব্যবহার করে তা চয়ন করুন৷ মোডটি বিশ্বব্যাপী, সেশনের মধ্যে টিকে থাকে এবং নিয়ন্ত্রণ কেন্দ্রে বা টাস্কবার আইকন থেকে পরিবর্তন করা যেতে পারে।",
-      "windowModeTile": "জানালার টালি",
-      "windowModeFloat": "জানালা ভাসা",
+      "windowModeTile": "টাইল উইন্ডো",
+      "windowModeFloat": "ভাসমান উইন্ডো",
       "windowModeTileText": "জানালাগুলি পাশাপাশি রাখা হয় এবং তাদের মধ্যে সামঞ্জস্যপূর্ণ স্থান থাকে।",
       "windowModeFloatText": "উইন্ডোজ ওভারল্যাপ করতে পারে এবং টাস্কবারের বিপরীত প্রান্তে একটি উইন্ডো বারের সাথে যুক্ত করা হয়।",
       "appsEyebrow": "অ্যাপ্লিকেশন",
@@ -5019,9 +4988,7 @@
       "themesCustomText": "skeleton দিয়ে থিম তৈরি করে Git সার্ভারে প্রকাশ করুন এবং ARGVUS-এ ইনস্টল করুন। থিমগুলো কন্ট্রোল সেন্টারের Custom themes-এ দেখা যাবে।",
       "themesCustomSkeleton": "থিম তৈরি করুন →",
       "themesCustomGuide": "থিম ইনস্টল করার উপায় →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "পিন করা ও চলমান অ্যাপের জন্য ডক, যেখানে উইন্ডো নির্দেশক এবং আইকন বড় করার সুবিধা রয়েছে। এর অবস্থান ও আচরণ কাস্টমাইজ করা যায়। Dock শুধু Floating Windows মোডেই কাজ করে।"
+      "dockCaption": "ARGVUS Dock শুধু এই মোডেই কাজ করে এবং পিন করা ও চলমান অ্যাপগুলোকে উইন্ডো নির্দেশক ও বড় আইকনসহ একত্র করে।"
     },
     "about": {
       "htmlLang": "bn-BD",
@@ -5226,7 +5193,6 @@
         "Pratinjau",
         "Komponen",
         "Bilah tugas",
-        "Dock",
         "Modus Jendela",
         "Aplikasi",
         "Agen AI",
@@ -5274,8 +5240,8 @@
       "windowModeEyebrow": "Modus Jendela",
       "windowModeTitle": "Jendela mosaik atau mengambang",
       "windowModeSubtitle": "Pilih bagaimana jendela aplikasi menggunakan desktop. Mode ini bersifat global, tetap ada di antara sesi dan dapat diubah di Pusat Kontrol atau dari ikon bilah tugas.",
-      "windowModeTile": "ubin jendela",
-      "windowModeFloat": "jendela melayang",
+      "windowModeTile": "Jendela Berpetak",
+      "windowModeFloat": "Jendela Mengambang",
       "windowModeTileText": "Jendela ditempatkan berdampingan dengan jarak yang konsisten di antara keduanya.",
       "windowModeFloatText": "Windows dapat tumpang tindih dan dipasangkan dengan window bar di tepi seberang taskbar.",
       "appsEyebrow": "Aplikasi",
@@ -5488,9 +5454,7 @@
       "themesCustomText": "Buat tema dengan skeleton, terbitkan di server Git, lalu instal di ARGVUS. Tema Anda muncul di Custom themes di Control Center.",
       "themesCustomSkeleton": "Buat tema →",
       "themesCustomGuide": "Cara memasang tema →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "Dock untuk aplikasi yang disematkan dan sedang berjalan, dengan indikator jendela dan pembesaran ikon. Posisi dan perilakunya dapat disesuaikan. Dock hanya berfungsi dalam mode Floating Windows."
+      "dockCaption": "ARGVUS Dock hanya berfungsi dalam mode ini dan menyatukan aplikasi yang disematkan maupun sedang berjalan, dengan indikator jendela dan ikon yang diperbesar."
     },
     "about": {
       "htmlLang": "id-ID",
@@ -5695,7 +5659,6 @@
         "پیش نظارہ",
         "اجزاء",
         "ٹاسک بار",
-        "Dock",
         "ونڈو موڈ",
         "ایپلی کیشنز",
         "اے آئی ایجنٹس",
@@ -5743,8 +5706,8 @@
       "windowModeEyebrow": "ونڈو موڈ",
       "windowModeTitle": "موزیک یا تیرتی کھڑکیاں",
       "windowModeSubtitle": "منتخب کریں کہ ایپلیکیشن ونڈوز ڈیسک ٹاپ کو کس طرح استعمال کرتی ہیں۔ موڈ عالمی ہے، سیشنز کے درمیان برقرار رہتا ہے اور اسے کنٹرول سینٹر میں یا ٹاسک بار کے آئیکن سے تبدیل کیا جا سکتا ہے۔",
-      "windowModeTile": "ونڈو ٹائل",
-      "windowModeFloat": "ونڈو فلوٹ",
+      "windowModeTile": "ٹائل ونڈوز",
+      "windowModeFloat": "فلوٹنگ ونڈوز",
       "windowModeTileText": "کھڑکیوں کو ساتھ ساتھ رکھا گیا ہے اور ان کے درمیان مستقل جگہیں ہیں۔",
       "windowModeFloatText": "ونڈوز اوورلیپ ہو سکتی ہے اور ٹاسک بار کے مخالف کنارے پر موجود ونڈو بار کے ساتھ جوڑ بنتی ہے۔",
       "appsEyebrow": "ایپلی کیشنز",
@@ -5957,9 +5920,7 @@
       "themesCustomText": "skeleton سے تھیم بنائیں، اسے Git سرور پر شائع کریں اور ARGVUS میں انسٹال کریں۔ آپ کے تھیم کنٹرول سینٹر کے Custom themes میں نظر آئیں گے۔",
       "themesCustomSkeleton": "تھیم بنائیں →",
       "themesCustomGuide": "تھیم انسٹال کرنے کا طریقہ →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "پن کیے گئے اور چلنے والے ایپس کے لیے ڈاک، جس میں ونڈو اشارے اور آئیکن بڑا کرنے کی سہولت ہے۔ اس کی جگہ اور رویہ حسبِ ضرورت بدلے جا سکتے ہیں۔ Dock صرف Floating Windows موڈ میں کام کرتا ہے۔"
+      "dockCaption": "ARGVUS Dock صرف اسی موڈ میں کام کرتا ہے اور پن کیے گئے اور چلنے والے ایپس کو ونڈو اشاروں اور بڑے آئیکنز کے ساتھ یکجا کرتا ہے۔"
     },
     "about": {
       "htmlLang": "ur-PK",
@@ -6164,7 +6125,6 @@
         "Xem trước",
         "Linh kiện",
         "Thanh tác vụ",
-        "Dock",
         "Chế độ cửa sổ",
         "Ứng dụng",
         "Đại lý AI",
@@ -6212,8 +6172,8 @@
       "windowModeEyebrow": "Chế độ cửa sổ",
       "windowModeTitle": "Cửa sổ khảm hoặc nổi",
       "windowModeSubtitle": "Chọn cách cửa sổ ứng dụng sử dụng màn hình nền. Chế độ này mang tính toàn cầu, tồn tại giữa các phiên và có thể thay đổi trong Trung tâm điều khiển hoặc từ biểu tượng trên thanh tác vụ.",
-      "windowModeTile": "gạch cửa sổ",
-      "windowModeFloat": "cửa sổ nổi",
+      "windowModeTile": "Cửa sổ xếp ô",
+      "windowModeFloat": "Cửa sổ nổi",
       "windowModeTileText": "Các cửa sổ được đặt cạnh nhau với khoảng cách nhất quán giữa chúng.",
       "windowModeFloatText": "Windows có thể chồng lên nhau và được ghép nối với một thanh cửa sổ ở cạnh đối diện với thanh tác vụ.",
       "appsEyebrow": "Ứng dụng",
@@ -6426,9 +6386,7 @@
       "themesCustomText": "Tạo giao diện bằng skeleton, công bố trên máy chủ Git và cài vào ARGVUS. Giao diện của bạn xuất hiện trong Custom themes của Control Center.",
       "themesCustomSkeleton": "Tạo giao diện →",
       "themesCustomGuide": "Cách cài giao diện →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "Dock dành cho ứng dụng đã ghim và đang chạy, có chỉ báo cửa sổ và hiệu ứng phóng to biểu tượng. Có thể tùy chỉnh vị trí và cách hoạt động. Dock chỉ hoạt động ở chế độ Floating Windows."
+      "dockCaption": "ARGVUS Dock chỉ hoạt động ở chế độ này và tập hợp các ứng dụng đã ghim cùng ứng dụng đang chạy, kèm chỉ báo cửa sổ và biểu tượng được phóng to."
     },
     "about": {
       "htmlLang": "vi-VN",
@@ -6633,7 +6591,6 @@
         "Önizlemeler",
         "Bileşenler",
         "Görev çubuğu",
-        "Dock",
         "Pencere Modu",
         "Uygulamalar",
         "Yapay Zeka Aracıları",
@@ -6681,8 +6638,8 @@
       "windowModeEyebrow": "Pencere Modu",
       "windowModeTitle": "Mozaik veya yüzen pencereler",
       "windowModeSubtitle": "Uygulama pencerelerinin masaüstünü nasıl kullanacağını seçin. Mod geneldir, oturumlar arasında devam eder ve Kontrol Merkezi'nden veya görev çubuğu simgesinden değiştirilebilir.",
-      "windowModeTile": "pencere kiremit",
-      "windowModeFloat": "pencere şamandırası",
+      "windowModeTile": "Döşeli Pencereler",
+      "windowModeFloat": "Yüzen Pencereler",
       "windowModeTileText": "Pencereler yan yana, aralarında tutarlı boşluklar olacak şekilde yerleştirilmiştir.",
       "windowModeFloatText": "Windows üst üste gelebilir ve görev çubuğunun karşısındaki kenardaki bir pencere çubuğuyla eşleştirilebilir.",
       "appsEyebrow": "Uygulamalar",
@@ -6895,9 +6852,7 @@
       "themesCustomText": "Skeleton ile bir tema oluşturun, Git sunucusunda yayınlayın ve ARGVUS’a yükleyin. Temalarınız Kontrol Merkezi’nde Custom themes altında görünür.",
       "themesCustomSkeleton": "Tema oluştur →",
       "themesCustomGuide": "Tema yükleme rehberi →",
-      "dockEyebrow": "Dock",
-      "dockTitle": "ARGVUS Dock",
-      "dockDescription": "Sabitlenen ve çalışan uygulamalar için pencere göstergeleri ve simge büyütme özellikli dock. Konumu ve davranışı özelleştirilebilir. Dock yalnızca Floating Windows modunda çalışır."
+      "dockCaption": "ARGVUS Dock yalnızca bu modda çalışır; sabitlenmiş ve çalışan uygulamaları pencere göstergeleri ve büyütülmüş simgelerle bir araya getirir."
     },
     "about": {
       "htmlLang": "tr-TR",

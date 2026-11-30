@@ -146,7 +146,7 @@ const t = isPT
         hyprlock: 'Bloqueador de tela integrado ao ecossistema Hyprland com tema sincronizado.',
         storage: 'Módulo de armazenamento removível escrito em Rust para a taskbar do ARGVUS.',
       },
-      keyLabels: ['Prévias', 'Componentes', 'Taskbar', 'Dock', 'Window Mode', 'Apps', 'AI Agents', 'Temas'],
+      keyLabels: ['Prévias', 'Componentes', 'Taskbar', 'Window Mode', 'Apps', 'AI Agents', 'Temas'],
       keysAria: 'Navegação por seções',
       taskbarEyebrow: 'Taskbar',
       taskbarTitle: 'Barra de status no topo ou na parte inferior',
@@ -164,16 +164,14 @@ const t = isPT
         { icon: 'fa-solid fa-table-cells', text: 'Bandeja do sistema (tray) para apps com ícones de status.' },
         { icon: 'fa-solid fa-magnifying-glass', text: 'Busca rápida de aplicativos e comandos direto na barra.' },
       ],
-      dockEyebrow: 'Dock',
-      dockTitle: 'ARGVUS Dock',
-      dockDescription: 'O ARGVUS Dock funciona somente no modo Floating Windows. Ele reúne aplicativos fixados e abertos, exibe indicadores de janelas e amplia os ícones. Personalize sua posição e seu comportamento para combinar com seu fluxo de trabalho.',
       windowModeEyebrow: 'Window Mode',
       windowModeTitle: 'Janelas em mosaico ou flutuantes',
       windowModeSubtitle: 'Escolha como as janelas de aplicativos ocupam a área de trabalho. O modo é global, persiste entre sessões e pode ser alterado pelo Control Center ou pelo ícone na taskbar.',
-      windowModeTile: 'Window Tile',
-      windowModeFloat: 'Window Float',
+      windowModeTile: 'Tile Windows',
+      windowModeFloat: 'Floating Windows',
       windowModeTileText: 'As janelas se organizam lado a lado, com espaços consistentes entre elas.',
       windowModeFloatText: 'As janelas podem se sobrepor e são acompanhadas por uma barra de janelas na borda oposta à taskbar.',
+      dockCaption: 'O ARGVUS Dock opera exclusivamente no modo Floating Windows e reúne aplicativos fixados e em execução, com indicadores de janelas e ampliação dos ícones.',
       appsEyebrow: 'Apps',
       appsTitle: 'Ferramentas nativas para o desktop',
       appsSubtitle:
@@ -383,7 +381,7 @@ const t = isPT
         hyprlock: 'Lock screen integrated with the Hyprland ecosystem and a synchronized theme.',
         storage: 'Rust-powered removable storage module for the ARGVUS taskbar.',
       },
-      keyLabels: ['Previews', 'Components', 'Taskbar', 'Dock', 'Window Mode', 'Apps', 'AI Agents', 'Themes'],
+      keyLabels: ['Previews', 'Components', 'Taskbar', 'Window Mode', 'Apps', 'AI Agents', 'Themes'],
       keysAria: 'Section navigation',
       taskbarEyebrow: 'Taskbar',
       taskbarTitle: 'Status bar at the top or the bottom',
@@ -401,16 +399,14 @@ const t = isPT
         { icon: 'fa-solid fa-table-cells', text: 'System tray for apps with status icons.' },
         { icon: 'fa-solid fa-magnifying-glass', text: 'Quick app and command search right from the bar.' },
       ],
-      dockEyebrow: 'Dock',
-      dockTitle: 'ARGVUS Dock',
-      dockDescription: 'ARGVUS Dock works only in Floating Windows mode. It brings together pinned and running applications, shows window indicators and magnifies icons. Customize its position and behavior to suit your workflow.',
       windowModeEyebrow: 'Window Mode',
       windowModeTitle: 'Tiled or floating windows',
       windowModeSubtitle: 'Choose how application windows use the desktop. The mode is global, persists across sessions, and can be changed in Control Center or from the taskbar icon.',
-      windowModeTile: 'Window Tile',
-      windowModeFloat: 'Window Float',
+      windowModeTile: 'Tile Windows',
+      windowModeFloat: 'Floating Windows',
       windowModeTileText: 'Windows arrange side by side with consistent gaps between them.',
       windowModeFloatText: 'Windows can overlap and are paired with a window bar on the edge opposite the taskbar.',
+      dockCaption: 'ARGVUS Dock operates exclusively in Floating Window mode and brings together pinned and running applications, featuring window indicators and icon magnification.',
       appsEyebrow: 'Apps',
       appsTitle: 'Native tools for the desktop',
       appsSubtitle:
@@ -707,7 +703,7 @@ const heroKeycapsEnabled = homeConfig.effects.hero.keycaps
 const keyboardEasterEggEnabled = homeConfig.effects.keyboardEasterEgg
 const tiltEnabled = homeConfig.effects.tilt
 const keycapsNavEnabled = homeConfig.effects.hero.keycapsNav
-const keycapTargets = ['previews', 'components', 'taskbar', 'dock', 'window-mode', 'apps', 'ai-agents', 'themes']
+const keycapTargets = ['previews', 'components', 'taskbar', 'window-mode', 'apps', 'ai-agents', 'themes']
 // Com a navegação ativa, o eyebrow das seções vira um espaço reservado para a keycap.
 const keycapSlots = heroKeycapsEnabled && keycapsNavEnabled
 const heroKeycaps = t.keyLabels.map((label: string, i: number) => ({
@@ -1021,20 +1017,6 @@ const ccFirst = ccSteps[0].items[0]
         </div>
       </section>
 
-      <!-- Dock -->
-      <section class="section" id="dock">
-        <div class="container">
-          <div class="section-head" data-reveal>
-            {keycapSlots ? <span class="keycap-slot" data-keycap-slot="dock" /> : <span class="eyebrow">{t.dockEyebrow}</span>}
-            <h2>{t.dockTitle}</h2>
-            <p>{t.dockDescription}</p>
-          </div>
-          <figure class="dock-showcase" data-reveal>
-            <Image src={argvusDockImage} alt="ARGVUS Dock com aplicativos fixados e indicadores de janelas" />
-          </figure>
-        </div>
-      </section>
-
       <!-- Window mode -->
       <section class="section section-alt" id="window-mode">
         <div class="container">
@@ -1053,12 +1035,30 @@ const ccFirst = ccSteps[0].items[0]
               <div class="window-mode-desktop float-desktop">
                 <span class="window-mode-label">{t.windowModeFloat}</span>
                 <div class="float-window float-one"></div><div class="float-window float-two"></div><div class="float-window float-three"></div>
+                <div class="window-mode-dock" aria-hidden="true">
+                  <span><i class="fa-solid fa-folder"></i></span>
+                  <span><i class="fa-solid fa-terminal"></i></span>
+                  <span class="dock-icon-magnified"><i class="fa-brands fa-firefox-browser"></i></span>
+                  <span><i class="fa-solid fa-code"></i></span>
+                  <span><i class="fa-solid fa-gear"></i></span>
+                  <span><i class="fa-solid fa-image"></i></span>
+                  <span><i class="fa-solid fa-clock"></i></span>
+                </div>
               </div>
             </div>
             <div class="window-mode-copy">
               <article><h3>{t.windowModeTile}</h3><p>{t.windowModeTileText}</p></article>
               <article><h3>{t.windowModeFloat}</h3><p>{t.windowModeFloatText}</p></article>
               <p class="window-mode-hint">{t.windowModeHint}</p>
+            </div>
+          </div>
+          <div class="window-mode-dock-card" data-reveal>
+            <figure class="window-mode-dock-preview">
+              <Image src={argvusDockImage} alt={isPT ? 'Captura do ARGVUS Dock em execução no modo Floating Windows' : 'Screenshot of ARGVUS Dock running in Floating Windows mode'} />
+            </figure>
+            <div class="window-mode-dock-copy">
+              <span class="eyebrow">ARGVUS Dock</span>
+              <p>{t.dockCaption}</p>
             </div>
           </div>
         </div>
