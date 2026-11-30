@@ -3,10 +3,12 @@ import { Image, getImage } from 'astro:assets'
 import argvusCalendarImage from '../images/apps/argvus-calendar.png'
 import argvusCalendarEventsImage from '../images/apps/argvus-calendar-events.png'
 import argvusRemovableDevicesTaskbarImage from '../images/apps/argvus-removable-devices-taskbar.png'
-import argvusRemovableDevicesRofiImage from '../images/apps/argvus-removable-devices.png'
+import argvusRemovableDevicesPickerImage from '../images/apps/argvus-removable-devices.png'
 import argvusControlCenterImage from '../images/apps/argvus-control-center.png'
 import argvusFocusImage from '../images/apps/argvus-focus.png'
+import argvusWallpapersImage from '../images/apps/argvus-wallpapers.png'
 import argvusClockImage from '../images/apps/argvus-clock.png'
+import argvusDockImage from '../images/apps/argvus-dock.png'
 import previewThemeArgvusDarkImage from '../images/desktop/preview-theme-argvus-dark.png'
 import morphingTooltipsImage from '../images/desktop/morphing-tooltips.gif'
 import videoThumbImage from '../images/video/video-thumb.png'
@@ -78,9 +80,9 @@ const t = isPT
       htmlLang: 'pt-BR',
       title: lang === 'pt-pt' ? 'ARGVUS — Ambiente de trabalho modular Wayland para Arch Linux' : 'ARGVUS — Desktop Wayland modular para Arch Linux',
       description:
-        'ARGVUS é um ambiente de desktop modular para Hyprland e Wayland, com ARGVUS Removable Devices, Waybar, temas integrados e pacotes assinados para Arch Linux.',
+        'ARGVUS é um ambiente de desktop modular para Hyprland e Wayland, com ARGVUS Removable Devices, Quickshell, temas integrados e pacotes assinados para Arch Linux.',
       keywords:
-        'argvus, argvus linux, hyprland, wayland, arch linux, desktop environment, argvus removable devices, waybar, linux desktop, pacman repository',
+        'argvus, argvus linux, hyprland, wayland, arch linux, desktop environment, argvus removable devices, linux desktop, pacman repository',
       navAria: 'Navegação principal',
       navMenu: 'Menu',
       navDocs: 'Documentação',
@@ -108,7 +110,7 @@ const t = isPT
       heroTitle1: 'Um ambiente de desktop modular, pronto para uso.',
       heroAccent: 'Focado em Hyprland.',
       heroLead:
-        'Mais do que dotfiles: sessão supervisionada, shell Quickshell, taskbar Waybar, configurações nativas e temas oficiais — integrados, leves e empacotados para Arch Linux. Feito para desenvolvedores, sem bloatware.',
+        'Mais do que dotfiles: sessão supervisionada, shell Quickshell, taskbar em QML, configurações nativas e temas oficiais — integrados, leves e empacotados para Arch Linux. Feito para desenvolvedores, sem bloatware.',
       versionBadge: `ARGVUS v${version}`,
       btnInstall: 'Instalar agora',
       btnDocs: 'Documentação',
@@ -136,33 +138,35 @@ const t = isPT
       componentDesc: {
         hyprland:
           'Compositor Wayland que dá vida ao ARGVUS: tiling, workspaces, animações suaves e atalhos completos.',
-        waybar: 'Barra de status com módulos de sistema, mídia, rede, armazenamento e atalhos.',
         quickshell:
           'Sidebar de informações em QML com clima, rede, calendário, brilho, volume e notificações.',
         rofi: 'Lançador de aplicativos, switcher de janelas e menus — tudo com temas unificados.',
         superfile: 'Gerenciador de arquivos em TUI, rápido e totalmente configurável, com atalhos dedicados.',
         btop: 'Monitor do sistema com CPU, memória, rede e processos em tempo real.',
         hyprlock: 'Bloqueador de tela integrado ao ecossistema Hyprland com tema sincronizado.',
-        storage: 'Módulo de armazenamento removível escrito em Rust para a barra do Waybar.',
+        storage: 'Módulo de armazenamento removível escrito em Rust para a taskbar do ARGVUS.',
       },
-      keyLabels: ['Prévias', 'Componentes', 'Taskbar', 'Window Mode', 'Apps', 'AI Agents', 'Temas'],
+      keyLabels: ['Prévias', 'Componentes', 'Taskbar', 'Dock', 'Window Mode', 'Apps', 'AI Agents', 'Temas'],
       keysAria: 'Navegação por seções',
-      waybarEyebrow: 'Taskbar',
-      waybarTitle: 'Barra de status no topo ou na parte inferior',
-      waybarSubtitle:
+      taskbarEyebrow: 'Taskbar',
+      taskbarTitle: 'Barra de status no topo ou na parte inferior',
+      taskbarSubtitle:
         'A barra principal do ARGVUS combina navegação, mídia, sistema e apps nativos — e pode ficar no topo ou na parte inferior da tela com um clique ou atalho. Posição lembrada entre sessões.',
-      waybarIntro:
+      taskbarIntro:
         'Construída com Quickshell, a barra agrupa os controles do dia a dia em um só lugar, com um visual unificado por todos os temas:',
-      waybarFeatures: [
+      taskbarFeatures: [
         { icon: 'fa-solid fa-star', text: 'Posição topo/inferior por atalho (SUPER + Alt + ↑/↓) ou pela sidebar.' },
         { icon: 'fa-solid fa-bars-staggered', text: 'Workspaces navegáveis e contexto da janela em foco.' },
         { icon: 'fa-solid fa-music', text: 'Controle de mídia (mpris) com player em destaque.' },
         { icon: 'fa-solid fa-gauge-high', text: 'Status de rede, CPU, memória, temperatura e perfil de energia.' },
-        { icon: 'fa-solid fa-calendar-days', text: 'ARGVUS Taskbar Calendar ao clicar na data.' },
+        { icon: 'fa-solid fa-calendar-days', text: 'ARGVUS Calendar ao clicar na data.' },
         { icon: 'fa-solid fa-bolt', text: 'ARGVUS Removable Devices, módulo de armazenamento removível em Rust.' },
         { icon: 'fa-solid fa-table-cells', text: 'Bandeja do sistema (tray) para apps com ícones de status.' },
         { icon: 'fa-solid fa-magnifying-glass', text: 'Busca rápida de aplicativos e comandos direto na barra.' },
       ],
+      dockEyebrow: 'Dock',
+      dockTitle: 'ARGVUS Dock',
+      dockDescription: 'O ARGVUS Dock funciona somente no modo Floating Windows. Ele reúne aplicativos fixados e abertos, exibe indicadores de janelas e amplia os ícones. Personalize sua posição e seu comportamento para combinar com seu fluxo de trabalho.',
       windowModeEyebrow: 'Window Mode',
       windowModeTitle: 'Janelas em mosaico ou flutuantes',
       windowModeSubtitle: 'Escolha como as janelas de aplicativos ocupam a área de trabalho. O modo é global, persiste entre sessões e pode ser alterado pelo Control Center ou pelo ícone na taskbar.',
@@ -175,17 +179,17 @@ const t = isPT
       appsSubtitle:
         'Além da configuração do ambiente, o ARGVUS inclui apps próprios para fluxos que precisam se integrar melhor à barra, ao painel e à sessão.',
       appStorageText:
-        'ARGVUS Removable Devices é o app de armazenamento removível do ARGVUS. Ele detecta dispositivos, expõe ações rápidas para montar, desmontar e ejetar unidades, e alimenta o módulo de armazenamento da Waybar com uma experiência consistente.',
+        'ARGVUS Removable Devices é o app de armazenamento removível do ARGVUS. Ele detecta dispositivos, expõe ações rápidas para montar, desmontar e ejetar unidades, e alimenta o módulo de armazenamento do ARGVUS com uma experiência consistente.',
       appCalendarText:
-        'ARGVUS Taskbar Calendar é o calendário nativo usado pelo desktop. Ele oferece uma visualização rápida do mês, navegação simples e integração com eventos para consultar compromissos sem sair do fluxo do Wayland.',
-      appCalendarEventsText:
-        'A visualização de eventos complementa o calendário com uma lista compacta de compromissos, mantendo datas importantes acessíveis direto pelo ecossistema ARGVUS.',
+        'ARGVUS Calendar é o calendário nativo usado pelo desktop. Ele oferece uma visualização rápida do mês, navegação simples e integração com eventos para consultar compromissos sem sair do fluxo do Wayland.',
+      appMorphingText: 'Este painel em QML se expande a partir da taskbar do Quickshell com uma animação de morphing.',
       appFocusText:
         'ARGVUS Focus ajuda você a manter a atenção em uma tarefa, com sessões de foco e pausas acessíveis diretamente no desktop.',
       appClockText:
         'ARGVUS Clock reúne relógio e temporizadores em uma ferramenta nativa para acompanhar o tempo sem sair do fluxo de trabalho.',
+      appWallpapersText: 'Escolha um papel de parede das coleções dos temas ou use um arquivo de imagem local.',
       appDefaultAppsText:
-        'ARGVUS Control Center é o centro nativo de configuração do ARGVUS. Em Apps você escolhe os aplicativos padrão, e em Fontes a tipografia é aplicada em GTK/Nautilus, Rofi, Waybar, Quickshell, Hyprland, tela de bloqueio e apps oficiais.',
+        'ARGVUS Control Center é o centro nativo de configuração do ARGVUS. Em Apps você escolhe os aplicativos padrão, e em Fontes a tipografia é aplicada em GTK/Nautilus, Rofi, Quickshell, Hyprland, tela de bloqueio e apps oficiais.',
       controlCenterFeatures: [
         { title: 'Aparência', text: 'Temas, modos Sticky/Float, acentos, wallpapers, efeitos, layout da taskbar e cards do Control Panel.' },
         { title: 'Fontes', text: 'Configure a tipografia da taskbar, telemetria, Control Panel, sistema, aplicativos, terminal e navegador.' },
@@ -197,7 +201,7 @@ const t = isPT
       aboutMaintainerLink: 'Perfil de William C. Canin no GitHub',
       aboutSupportPaypal: 'Ao contribuir via PayPal, a conta correta é exibida como',
       themesEyebrow: 'Temas',
-      themesTitle: '32 temas, dois modos, um só sistema',
+      themesTitle: '33 temas, dois modos, um só sistema',
       themesSubtitle:
         'Famílias visuais compartilhadas, cada uma com os modos Fixo e Espaçado. Todos disponíveis como pacotes Arch Linux no repositório oficial do ARGVUS.',
       themesAccentLabel: 'Acento independente',
@@ -313,9 +317,9 @@ const t = isPT
       htmlLang: 'en',
       title: 'ARGVUS — Modular Wayland desktop for Arch Linux',
       description:
-        'ARGVUS is a complete Hyprland and Wayland desktop with ARGVUS Removable Devices, Waybar, integrated themes and signed Arch Linux packages.',
+        'ARGVUS is a complete Hyprland and Wayland desktop with ARGVUS Removable Devices, Quickshell, integrated themes and signed Arch Linux packages.',
       keywords:
-        'argvus, argvus linux, hyprland, wayland, arch linux, desktop environment, argvus removable devices, waybar, linux desktop, pacman repository',
+        'argvus, argvus linux, hyprland, wayland, arch linux, desktop environment, argvus removable devices, linux desktop, pacman repository',
       navAria: 'Main navigation',
       navMenu: 'Menu',
       navDocs: 'Documentation',
@@ -343,7 +347,7 @@ const t = isPT
       heroTitle1: 'A modular desktop environment, ready to use.',
       heroAccent: 'Focused on Hyprland.',
       heroLead:
-        'More than dotfiles: a supervised session, Quickshell shell, Waybar taskbar, native settings and official themes — integrated, lightweight and packaged for Arch Linux. Built for developers, with no bloatware.',
+        'More than dotfiles: a supervised session, Quickshell shell, QML taskbar, native settings and official themes — integrated, lightweight and packaged for Arch Linux. Built for developers, with no bloatware.',
       versionBadge: `ARGVUS v${version}`,
       btnInstall: 'Install now',
       btnDocs: 'Documentation',
@@ -371,33 +375,35 @@ const t = isPT
       componentDesc: {
         hyprland:
           'The Wayland compositor that brings ARGVUS to life: tiling, workspaces, smooth animations and full keybindings.',
-        waybar: 'Status bar with system, media, network, storage and shortcut modules.',
         quickshell:
           'QML system sidebar with weather, network, calendar, brightness, volume and notifications.',
         rofi: 'Application launcher, window switcher and menus — all with unified themes.',
         superfile: 'A fast, fully configurable TUI file manager with dedicated keybindings.',
         btop: 'System monitor with real-time CPU, memory, network and processes.',
         hyprlock: 'Lock screen integrated with the Hyprland ecosystem and a synchronized theme.',
-        storage: 'Rust-powered removable storage module for the Waybar bar.',
+        storage: 'Rust-powered removable storage module for the ARGVUS taskbar.',
       },
-      keyLabels: ['Previews', 'Components', 'Taskbar', 'Window Mode', 'Apps', 'AI Agents', 'Themes'],
+      keyLabels: ['Previews', 'Components', 'Taskbar', 'Dock', 'Window Mode', 'Apps', 'AI Agents', 'Themes'],
       keysAria: 'Section navigation',
-      waybarEyebrow: 'Taskbar',
-      waybarTitle: 'Status bar at the top or the bottom',
-      waybarSubtitle:
+      taskbarEyebrow: 'Taskbar',
+      taskbarTitle: 'Status bar at the top or the bottom',
+      taskbarSubtitle:
         'The ARGVUS main bar combines navigation, media, system state and native apps — and can sit at the top or the bottom of the screen with a click or a shortcut. The position is remembered across sessions.',
-      waybarIntro:
+      taskbarIntro:
         'Built with Quickshell, the bar groups everyday controls in a single place, with a look unified across every theme:',
-      waybarFeatures: [
+      taskbarFeatures: [
         { icon: 'fa-solid fa-star', text: 'Top/bottom position via shortcut (SUPER + Alt + ↑/↓) or the sidebar.' },
         { icon: 'fa-solid fa-bars-staggered', text: 'Navigable workspaces with focused-window context.' },
         { icon: 'fa-solid fa-music', text: 'Media control (mpris) with the active player highlighted.' },
         { icon: 'fa-solid fa-gauge-high', text: 'Network, CPU, memory, temperature and power-profile status.' },
-        { icon: 'fa-solid fa-calendar-days', text: 'ARGVUS Taskbar Calendar on date click.' },
+        { icon: 'fa-solid fa-calendar-days', text: 'ARGVUS Calendar on date click.' },
         { icon: 'fa-solid fa-bolt', text: 'ARGVUS Removable Devices, a Rust-powered removable-storage module.' },
         { icon: 'fa-solid fa-table-cells', text: 'System tray for apps with status icons.' },
         { icon: 'fa-solid fa-magnifying-glass', text: 'Quick app and command search right from the bar.' },
       ],
+      dockEyebrow: 'Dock',
+      dockTitle: 'ARGVUS Dock',
+      dockDescription: 'ARGVUS Dock works only in Floating Windows mode. It brings together pinned and running applications, shows window indicators and magnifies icons. Customize its position and behavior to suit your workflow.',
       windowModeEyebrow: 'Window Mode',
       windowModeTitle: 'Tiled or floating windows',
       windowModeSubtitle: 'Choose how application windows use the desktop. The mode is global, persists across sessions, and can be changed in Control Center or from the taskbar icon.',
@@ -410,17 +416,17 @@ const t = isPT
       appsSubtitle:
         'Beyond environment configuration, ARGVUS includes first-party apps for workflows that need tighter integration with the bar, panel and session.',
       appStorageText:
-        'ARGVUS Removable Devices is the ARGVUS removable-storage app. It detects devices, exposes quick actions to mount, unmount and eject drives, and powers the Waybar storage module with a consistent experience.',
+        'ARGVUS Removable Devices is the ARGVUS removable-storage app. It detects devices, exposes quick actions to mount, unmount and eject drives, and powers the taskbar storage module with a consistent experience.',
       appCalendarText:
-        'ARGVUS Taskbar Calendar is the native calendar used by the desktop. It offers a quick month view, simple navigation and event integration for checking appointments without leaving the Wayland flow.',
-      appCalendarEventsText:
-        'The events view complements the calendar with a compact list of appointments, keeping important dates close at hand inside the ARGVUS ecosystem.',
+        'ARGVUS Calendar is the native calendar used by the desktop. It offers a quick month view, simple navigation and event integration for checking appointments without leaving the Wayland flow.',
+      appMorphingText: 'This QML panel expands from the Quickshell taskbar with a morphing animation.',
       appFocusText:
         'ARGVUS Focus helps you stay on task with focus sessions and breaks available directly from the desktop.',
       appClockText:
         'ARGVUS Clock brings a clock and timers together in a native tool, so you can keep track of time without leaving your workflow.',
+      appWallpapersText: 'Choose a wallpaper from the theme collections or use a local image file.',
       appDefaultAppsText:
-        'ARGVUS Control Center is the native ARGVUS configuration center. Apps sets the default applications, and Fonts applies typography to GTK/Nautilus, Rofi, Waybar, Quickshell, Hyprland, the lock screen and official apps.',
+        'ARGVUS Control Center is the native ARGVUS configuration center. Apps sets the default applications, and Fonts applies typography to GTK/Nautilus, Rofi, Quickshell, Hyprland, the lock screen and official apps.',
       controlCenterFeatures: [
         { title: 'Appearance', text: 'Themes, Sticky/Float modes, accents, wallpapers, effects, taskbar layout and Control Panel cards.' },
         { title: 'Fonts', text: 'Configure typography for the taskbar, telemetry, Control Panel, system, applications, terminal and browser.' },
@@ -432,7 +438,7 @@ const t = isPT
       aboutMaintainerLink: 'William C. Canin GitHub profile',
       aboutSupportPaypal: 'When contributing via PayPal, the correct account is shown as',
       themesEyebrow: 'Themes',
-      themesTitle: '32 themes, two modes, one system',
+      themesTitle: '33 themes, two modes, one system',
       themesSubtitle:
         'Shared visual families, each with Sticky and Spaced modes. All available as Arch Linux packages from the official ARGVUS repository.',
       themesAccentLabel: 'Independent accent',
@@ -594,7 +600,6 @@ const nativeToolGroups = [
 
 const components = [
   { key: 'hyprland', name: 'Hyprland' },
-  { key: 'waybar', name: 'Waybar' },
   { key: 'quickshell', name: 'Quickshell' },
   { key: 'superfile', name: 'superfile' },
   { key: 'btop', name: 'btop' },
@@ -605,6 +610,7 @@ const components = [
 const themes = [
   { name: 'ARGVUS Dark', shortName: 'ARGVUS Dark', id: 'argvus-dark', category: 'dark', foreground: '#3590BD', background: '#111316', default: true },
   { name: 'Amélie Dark', shortName: 'Amélie Dark', id: 'amelie-dark', category: 'dark', foreground: '#FAA2CA', background: '#382731', text: '#FFFCE5' },
+  { name: 'Doctor Doom Dark', shortName: 'Doctor Doom Dark', id: 'doctor-doom-dark', category: 'dark', foreground: '#4ADE80', background: '#0B1410', text: '#E0E8E2' },
   { name: 'Dracula', shortName: 'Dracula', id: 'dracula', category: 'dark', foreground: '#BD93F9', background: '#282A36' },
   { name: 'Gruvbox Dark', shortName: 'Gruvbox Dark', id: 'gruvbox-dark', category: 'dark', foreground: '#D4BE98', background: '#282828' },
   { name: 'Gruvbox High Dark', shortName: 'Gruvbox High Dark', id: 'gruvbox-high-dark', category: 'dark', foreground: '#D79921', background: '#282828' },
@@ -646,17 +652,17 @@ const apps = [
     text: t.appStorageText,
     carousel: [
       { image: argvusRemovableDevicesTaskbarImage, alt: 'ARGVUS Removable Devices na taskbar' },
-      { image: argvusRemovableDevicesRofiImage, alt: 'ARGVUS Removable Devices no Rofi' },
+      { image: argvusRemovableDevicesPickerImage, alt: 'ARGVUS Removable Devices' },
     ],
   },
   {
-    name: 'ARGVUS Taskbar Calendar',
+    name: 'ARGVUS Calendar',
     command: 'taskbar-calendar',
-    alt: 'ARGVUS Taskbar Calendar',
-    text: t.appCalendarText,
+    alt: 'ARGVUS Calendar',
+    text: `${t.appCalendarText} ${t.appMorphingText}`,
     carousel: [
-      { image: argvusCalendarImage, alt: 'ARGVUS Taskbar Calendar' },
-      { image: argvusCalendarEventsImage, alt: 'ARGVUS Taskbar Calendar events' },
+      { image: argvusCalendarImage, alt: 'ARGVUS Calendar' },
+      { image: argvusCalendarEventsImage, alt: 'ARGVUS Calendar events' },
     ],
   },
   {
@@ -664,14 +670,21 @@ const apps = [
     command: 'focus',
     image: argvusFocusImage,
     alt: 'ARGVUS Focus',
-    text: t.appFocusText,
+    text: `${t.appFocusText} ${t.appMorphingText}`,
   },
   {
     name: 'ARGVUS Clock',
     command: 'clock',
     image: argvusClockImage,
     alt: 'ARGVUS Clock',
-    text: t.appClockText,
+    text: `${t.appClockText} ${t.appMorphingText}`,
+  },
+  {
+    name: 'ARGVUS Wallpapers',
+    command: 'wallpapers',
+    image: argvusWallpapersImage,
+    alt: 'ARGVUS Wallpapers',
+    text: t.appWallpapersText,
   },
   {
     name: 'ARGVUS Control Center',
@@ -694,7 +707,7 @@ const heroKeycapsEnabled = homeConfig.effects.hero.keycaps
 const keyboardEasterEggEnabled = homeConfig.effects.keyboardEasterEgg
 const tiltEnabled = homeConfig.effects.tilt
 const keycapsNavEnabled = homeConfig.effects.hero.keycapsNav
-const keycapTargets = ['previews', 'components', 'waybar', 'window-mode', 'apps', 'ai-agents', 'themes']
+const keycapTargets = ['previews', 'components', 'taskbar', 'dock', 'window-mode', 'apps', 'ai-agents', 'themes']
 // Com a navegação ativa, o eyebrow das seções vira um espaço reservado para a keycap.
 const keycapSlots = heroKeycapsEnabled && keycapsNavEnabled
 const heroKeycaps = t.keyLabels.map((label: string, i: number) => ({
@@ -704,7 +717,7 @@ const heroKeycaps = t.keyLabels.map((label: string, i: number) => ({
   key: String(i + 1),
   pos: `k${i + 1}`,
 }))
-const heroStack = ['Hyprland', 'Wayland', 'Waybar', 'Quickshell', 'Rust', 'Arch Linux']
+const heroStack = ['Hyprland', 'Wayland', 'Quickshell', 'Rust', 'Arch Linux']
 // O accent do título é "digitado" letra a letra só com CSS (atraso por índice).
 const heroAccentChars = Array.from(t.heroAccent)
 const quickInstallCmd = 'curl -fsSL https://argvus.github.io/install.sh | sh'
@@ -965,46 +978,60 @@ const ccFirst = ccSteps[0].items[0]
         </div>
       </section>
 
-      <!-- Waybar -->
-      <section class="section section-alt" id="waybar">
+      <!-- Taskbar -->
+      <section class="section section-alt" id="taskbar">
         <div class="container">
           <div class="section-head" data-reveal>
-            {keycapSlots ? <span class="keycap-slot" data-keycap-slot="waybar" /> : <span class="eyebrow">{t.waybarEyebrow}</span>}
-            <h2>{t.waybarTitle}</h2>
-            <p>{t.waybarSubtitle}</p>
+            {keycapSlots ? <span class="keycap-slot" data-keycap-slot="taskbar" /> : <span class="eyebrow">{t.taskbarEyebrow}</span>}
+            <h2>{t.taskbarTitle}</h2>
+            <p>{t.taskbarSubtitle}</p>
           </div>
 
-          <div class="waybar-panel" data-panel-title="taskbar" data-reveal>
-            <div class="waybar-visual">
-              <div class="waybar-bar waybar-bar-top">
-                <div class="waybar-mini group-a"></div>
-                <div class="waybar-mini group-b"></div>
-                <div class="waybar-mini group-c"></div>
+          <div class="taskbar-panel" data-panel-title="taskbar" data-reveal>
+            <div class="taskbar-visual">
+              <div class="taskbar-bar taskbar-bar-top">
+                <div class="taskbar-mini group-a"></div>
+                <div class="taskbar-mini group-b"></div>
+                <div class="taskbar-mini group-c"></div>
               </div>
-              <div class="waybar-screen">
-                <span class="waybar-screen-hint">{t.waybarEyebrow}</span>
+              <div class="taskbar-screen">
+                <span class="taskbar-screen-hint">{t.taskbarEyebrow}</span>
               </div>
-              <div class="waybar-bar waybar-bar-bottom">
-                <div class="waybar-mini group-a"></div>
-                <div class="waybar-mini group-b"></div>
-                <div class="waybar-mini group-c"></div>
+              <div class="taskbar-bar taskbar-bar-bottom">
+                <div class="taskbar-mini group-a"></div>
+                <div class="taskbar-mini group-b"></div>
+                <div class="taskbar-mini group-c"></div>
               </div>
             </div>
 
-            <div class="waybar-copy">
-              <p class="waybar-lead">{t.waybarIntro}</p>
+            <div class="taskbar-copy">
+              <p class="taskbar-lead">{t.taskbarIntro}</p>
               <div class="morphing-tooltip-demo">
                 <strong>Morphing Tooltips</strong>
                 <p>{isPT ? 'Passe o cursor sobre a barra para revelar informações contextuais em uma extensão animada. Os cliques mantêm suas ações habituais.' : 'Hover over the bar to reveal contextual information in an animated extension. Clicks keep their usual actions.'}</p>
                 <img src={morphingTooltipsImage.src} alt={isPT ? 'Demonstração dos tooltips animados na taskbar' : 'Animated taskbar tooltips demonstration'} loading="lazy" />
               </div>
-              <ul class="waybar-features">
-                {t.waybarFeatures.map((f) => (
+              <ul class="taskbar-features">
+                {t.taskbarFeatures.map((f) => (
                   <li data-reveal><i class={f.icon}></i><span>{f.text}</span></li>
                 ))}
               </ul>
             </div>
           </div>
+        </div>
+      </section>
+
+      <!-- Dock -->
+      <section class="section" id="dock">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            {keycapSlots ? <span class="keycap-slot" data-keycap-slot="dock" /> : <span class="eyebrow">{t.dockEyebrow}</span>}
+            <h2>{t.dockTitle}</h2>
+            <p>{t.dockDescription}</p>
+          </div>
+          <figure class="dock-showcase" data-reveal>
+            <Image src={argvusDockImage} alt="ARGVUS Dock com aplicativos fixados e indicadores de janelas" />
+          </figure>
         </div>
       </section>
 

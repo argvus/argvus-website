@@ -3,8 +3,8 @@
     "landing": {
       "htmlLang": "es",
       "title": "ARGVUS — Escritorio Wayland modular para Arch Linux",
-      "description": "ARGVUS es un escritorio completo Hyprland y Wayland con dispositivos extraíbles ARGVUS, Waybar, temas integrados y paquetes Arch Linux firmados.",
-      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, entorno de escritorio, dispositivos extraíbles argvus, waybar, escritorio linux, repositorio pacman",
+      "description": "ARGVUS es un escritorio completo Hyprland y Wayland con dispositivos extraíbles ARGVUS, Quickshell, temas integrados y paquetes Arch Linux firmados.",
+      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, entorno de escritorio, dispositivos extraíbles argvus, escritorio linux, repositorio pacman",
       "navAria": "Navegación principal",
       "navMenu": "Menú",
       "navDocs": "Documentación",
@@ -32,7 +32,7 @@
       "themeSystem": "Sistema",
       "heroTitle1": "Un entorno de escritorio modular, listo para usar.",
       "heroAccent": "Centrado en Hyprland.",
-      "heroLead": "Más que archivos de puntos: una sesión supervisada, shell Quickshell, barra de tareas Waybar, configuraciones nativas y temas oficiales: integrados, livianos y empaquetados para Arch Linux. Creado para desarrolladores, sin bloatware.",
+      "heroLead": "Más que archivos de puntos: una sesión supervisada, shell QML, barra de tareas Quickshell, configuraciones nativas y temas oficiales: integrados, livianos y empaquetados para Arch Linux. Creado para desarrolladores, sin bloatware.",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "Instalar ahora",
       "btnDocs": "Documentación",
@@ -56,29 +56,29 @@
       "componentsSubtitle": "ARGVUS divide la experiencia en paquetes oficiales más pequeños, todos preconfigurados y coordinados por el metapaquete argvus.",
       "componentDesc": {
         "hyprland": "El compositor Wayland que da vida a ARGVUS: mosaicos, espacios de trabajo, animaciones fluidas y combinaciones de teclas completas.",
-        "waybar": "Barra de estado con módulos de sistema, medios, red, almacenamiento y accesos directos.",
         "quickshell": "Barra lateral del sistema QML con clima, red, calendario, brillo, volumen y notificaciones.",
         "rofi": "Lanzador de aplicaciones, selector de ventanas y menús, todos con temas unificados.",
         "superfile": "Un administrador de archivos TUI rápido y totalmente configurable con combinaciones de teclas dedicadas.",
         "btop": "Monitor de sistema con CPU, memoria, red y procesos en tiempo real.",
         "hyprlock": "Pantalla de bloqueo integrada con el ecosistema Hyprland y un tema sincronizado.",
-        "storage": "Módulo de almacenamiento extraíble de óxido para la barra Waybar."
+        "storage": "Módulo de almacenamiento extraíble de óxido para la barra Quickshell."
       },
       "keyLabels": [
         "Vistas previas",
         "Componentes",
         "Barra de tareas",
+        "Dock",
         "Modo Ventana",
         "Aplicaciones",
         "Agentes de IA",
         "Temas"
       ],
       "keysAria": "Navegación de sección",
-      "waybarEyebrow": "Barra de tareas",
-      "waybarTitle": "Barra de estado en la parte superior o inferior",
-      "waybarSubtitle": "La barra principal de ARGVUS combina navegación, medios, estado del sistema y aplicaciones nativas, y puede ubicarse en la parte superior o inferior de la pantalla con un clic o un acceso directo. La posición se recuerda a lo largo de las sesiones.",
-      "waybarIntro": "Construida en Waybar, la barra agrupa los controles cotidianos en un solo lugar, con una apariencia unificada en cada tema:",
-      "waybarFeatures": [
+      "taskbarEyebrow": "Barra de tareas",
+      "taskbarTitle": "Barra de estado en la parte superior o inferior",
+      "taskbarSubtitle": "La barra principal de ARGVUS combina navegación, medios, estado del sistema y aplicaciones nativas, y puede ubicarse en la parte superior o inferior de la pantalla con un clic o un acceso directo. La posición se recuerda a lo largo de las sesiones.",
+      "taskbarIntro": "Construida en Quickshell, la barra agrupa los controles cotidianos en un solo lugar, con una apariencia unificada en cada tema:",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "Posición superior/inferior mediante el atajo (SUPER + Alt + ↑/↓) o la barra lateral."
@@ -122,12 +122,13 @@
       "appsEyebrow": "Aplicaciones",
       "appsTitle": "Herramientas nativas para el escritorio",
       "appsSubtitle": "Más allá de la configuración del entorno, ARGVUS incluye aplicaciones propias para flujos de trabajo que necesitan una integración más estrecha con la barra, el panel y la sesión.",
-      "appStorageText": "ARGVUS Dispositivos extraíbles es la aplicación de almacenamiento extraíble de ARGVUS. Detecta dispositivos, expone acciones rápidas para montar, desmontar y expulsar unidades y potencia el módulo de almacenamiento Waybar con una experiencia consistente.",
+      "appStorageText": "ARGVUS Dispositivos extraíbles es la aplicación de almacenamiento extraíble de ARGVUS. Detecta dispositivos, expone acciones rápidas para montar, desmontar y expulsar unidades y potencia el módulo de almacenamiento Quickshell con una experiencia consistente.",
       "appCalendarText": "El calendario de la barra de tareas de ARGVUS es el calendario nativo utilizado por el escritorio. Ofrece una vista mensual rápida, navegación sencilla e integración de eventos para consultar citas sin salir del flujo de Wayland.",
-      "appCalendarEventsText": "La vista de eventos complementa el calendario con una lista compacta de citas, manteniendo las fechas importantes a mano dentro del ecosistema ARGVUS.",
       "appFocusText": "ARGVUS Focus le ayuda a concentrarse en su tarea con sesiones de concentración y descansos disponibles directamente desde el escritorio.",
       "appClockText": "ARGVUS Clock reúne un reloj y temporizadores en una herramienta nativa, para que pueda realizar un seguimiento del tiempo sin salir de su flujo de trabajo.",
-      "appDefaultAppsText": "ARGVUS Control Center es el centro de configuración nativo de ARGVUS. Apps establece las aplicaciones predeterminadas y Fonts aplica la tipografía a GTK/Nautilus, Rofi, Waybar, Quickshell, Hyprland, la pantalla de bloqueo y las aplicaciones oficiales.",
+      "appMorphingText": "Este panel QML se despliega desde la barra de Quickshell con una animación de morphing.",
+      "appWallpapersText": "Elige un fondo de pantalla de las colecciones de los temas o usa una imagen local.",
+      "appDefaultAppsText": "ARGVUS Control Center es el centro de configuración nativo de ARGVUS. Apps establece las aplicaciones predeterminadas y Fonts aplica la tipografía a GTK/Nautilus, Rofi, Quickshell, Hyprland, la pantalla de bloqueo y las aplicaciones oficiales.",
       "controlCenterFeatures": [
         {
           "title": "Apariencia",
@@ -327,7 +328,10 @@
       "themesCustomTitle": "Crea e instala tus propios temas",
       "themesCustomText": "Crea un tema con el skeleton, publícalo en un servidor Git e instálalo en ARGVUS. Tus temas aparecen en Custom themes en el Centro de control.",
       "themesCustomSkeleton": "Crear un tema →",
-      "themesCustomGuide": "Cómo instalar temas →"
+      "themesCustomGuide": "Cómo instalar temas →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "Un dock para aplicaciones fijadas y abiertas, con indicadores de ventanas y ampliación de iconos. Su posición y comportamiento se pueden personalizar. El dock solo funciona en el modo Floating Windows."
     },
     "about": {
       "htmlLang": "es",
@@ -468,8 +472,8 @@
     "landing": {
       "htmlLang": "fr",
       "title": "ARGVUS — Bureau Wayland modulaire pour Arch Linux",
-      "description": "ARGVUS est un bureau complet Hyprland et Wayland avec des périphériques amovibles ARGVUS, Waybar, des thèmes intégrés et des packages Arch Linux signés.",
-      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, environnement de bureau, périphériques amovibles argvus, waybar, bureau Linux, référentiel pacman",
+      "description": "ARGVUS est un bureau complet Hyprland et Wayland avec des périphériques amovibles ARGVUS, Quickshell, des thèmes intégrés et des packages Arch Linux signés.",
+      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, environnement de bureau, périphériques amovibles argvus, bureau Linux, référentiel pacman",
       "navAria": "Navigation principale",
       "navMenu": "Menu",
       "navDocs": "Documentations",
@@ -497,7 +501,7 @@
       "themeSystem": "",
       "heroTitle1": "Un environnement de bureau modulaire, prêt à l'emploi.",
       "heroAccent": "Concentré sur Hyprland.",
-      "heroLead": "Plus que des dotfiles : une session supervisée, un shell Quickshell, une barre des tâches Waybar, des paramètres natifs et des thèmes officiels - intégrés, légers et packagés pour Arch Linux. Conçu pour les développeurs, sans bloatware.",
+      "heroLead": "Plus que des dotfiles : une session supervisée, un shell QML, une barre des tâches Quickshell, des paramètres natifs et des thèmes officiels - intégrés, légers et packagés pour Arch Linux. Conçu pour les développeurs, sans bloatware.",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "Installer maintenant",
       "btnDocs": "Documentations",
@@ -521,29 +525,29 @@
       "componentsSubtitle": "ARGVUS divise l'expérience en packages officiels plus petits, tous préconfigurés et coordonnés par le métapaquet argvus.",
       "componentDesc": {
         "hyprland": "Le compositeur Wayland qui donne vie à ARGVUS : mosaïque, espaces de travail, animations fluides et raccourcis clavier complets.",
-        "waybar": "Barre d'état avec modules système, média, réseau, stockage et raccourcis.",
         "quickshell": "Barre latérale du système QML avec météo, réseau, calendrier, luminosité, volume et notifications.",
         "rofi": "Lanceur d'applications, sélecteur de fenêtres et menus, le tout avec des thèmes unifiés.",
         "superfile": "Un gestionnaire de fichiers TUI rapide et entièrement configurable avec des raccourcis clavier dédiés.",
         "btop": "Moniteur système avec CPU, mémoire, réseau et processus en temps réel.",
         "hyprlock": "Écran de verrouillage intégré à l'écosystème Hyprland et un thème synchronisé.",
-        "storage": "Module de stockage amovible alimenté par rouille pour la barre Waybar."
+        "storage": "Module de stockage amovible alimenté par rouille pour la barre Quickshell."
       },
       "keyLabels": [
         "Aperçus",
         "Composants",
         "Barre des tâches",
+        "Dock",
         "Mode fenêtre",
         "Applications",
         "Agents IA",
         "Thèmes"
       ],
       "keysAria": "Navigation dans les sections",
-      "waybarEyebrow": "Barre des tâches",
-      "waybarTitle": "Barre d'état en haut ou en bas",
-      "waybarSubtitle": "La barre principale d'ARGVUS combine la navigation, les médias, l'état du système et les applications natives - et peut s'afficher en haut ou en bas de l'écran d'un simple clic ou d'un raccourci. La position est mémorisée au fil des sessions.",
-      "waybarIntro": "Construite sur Waybar, la barre regroupe les commandes quotidiennes en un seul endroit, avec une apparence unifiée pour chaque thème :",
-      "waybarFeatures": [
+      "taskbarEyebrow": "Barre des tâches",
+      "taskbarTitle": "Barre d'état en haut ou en bas",
+      "taskbarSubtitle": "La barre principale d'ARGVUS combine la navigation, les médias, l'état du système et les applications natives - et peut s'afficher en haut ou en bas de l'écran d'un simple clic ou d'un raccourci. La position est mémorisée au fil des sessions.",
+      "taskbarIntro": "Construite sur Quickshell, la barre regroupe les commandes quotidiennes en un seul endroit, avec une apparence unifiée pour chaque thème :",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "Position en haut ou en bas via le raccourci (SUPER + Alt + ↑/↓) ou la barre latérale."
@@ -587,12 +591,13 @@
       "appsEyebrow": "Applications",
       "appsTitle": "Outils natifs pour le bureau",
       "appsSubtitle": "Au-delà de la configuration de l'environnement, ARGVUS comprend des applications propriétaires pour les flux de travail qui nécessitent une intégration plus étroite avec la barre, le panneau et la session.",
-      "appStorageText": "ARGVUS Amovible Devices est l'application de stockage amovible ARGVUS. Il détecte les appareils, expose des actions rapides pour monter, démonter et éjecter des disques, et alimente le module de stockage Waybar avec une expérience cohérente.",
+      "appStorageText": "ARGVUS Amovible Devices est l'application de stockage amovible ARGVUS. Il détecte les appareils, expose des actions rapides pour monter, démonter et éjecter des disques, et alimente le module de stockage Quickshell avec une expérience cohérente.",
       "appCalendarText": "Le calendrier de la barre des tâches ARGVUS est le calendrier natif utilisé par le bureau. Il offre une vue mensuelle rapide, une navigation simple et une intégration d'événements pour vérifier les rendez-vous sans quitter le flux Wayland.",
-      "appCalendarEventsText": "La vue des événements complète le calendrier avec une liste compacte de rendez-vous, gardant les dates importantes à portée de main au sein de l'écosystème ARGVUS.",
       "appFocusText": "ARGVUS Focus vous aide à rester concentré sur votre tâche avec des sessions de concentration et des pauses disponibles directement depuis le bureau.",
       "appClockText": "ARGVUS Clock rassemble une horloge et des minuteries dans un outil natif, afin que vous puissiez suivre le temps sans quitter votre flux de travail.",
-      "appDefaultAppsText": "ARGVUS Control Center est le centre de configuration natif d’ARGVUS. Apps définit les applications par défaut et Fonts applique la typographie à GTK/Nautilus, Rofi, Waybar, Quickshell, Hyprland, l’écran de verrouillage et les applications officielles.",
+      "appMorphingText": "Ce panneau QML se déploie depuis la barre des tâches de Quickshell avec une animation de morphing.",
+      "appWallpapersText": "Choisissez un fond d’écran parmi les collections des thèmes ou utilisez une image locale.",
+      "appDefaultAppsText": "ARGVUS Control Center est le centre de configuration natif d’ARGVUS. Apps définit les applications par défaut et Fonts applique la typographie à GTK/Nautilus, Rofi, Quickshell, Hyprland, l’écran de verrouillage et les applications officielles.",
       "controlCenterFeatures": [
         {
           "title": "Apparence",
@@ -792,7 +797,10 @@
       "themesCustomTitle": "Créez et installez vos propres thèmes",
       "themesCustomText": "Créez un thème avec le skeleton, publiez-le sur un serveur Git et installez-le dans ARGVUS. Vos thèmes apparaissent dans Custom themes du Centre de contrôle.",
       "themesCustomSkeleton": "Créer un thème →",
-      "themesCustomGuide": "Installer des thèmes →"
+      "themesCustomGuide": "Installer des thèmes →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "Un dock pour les applications épinglées et ouvertes, avec indicateurs de fenêtres et agrandissement des icônes. Sa position et son comportement sont personnalisables. Le dock fonctionne uniquement en mode Floating Windows."
     },
     "about": {
       "htmlLang": "fr",
@@ -933,8 +941,8 @@
     "landing": {
       "htmlLang": "it",
       "title": "ARGVUS — Desktop Wayland modulare per Arch Linux",
-      "description": "ARGVUS è un desktop Hyprland e Wayland completo con dispositivi rimovibili ARGVUS, Waybar, temi integrati e pacchetti Arch Linux firmati.",
-      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, ambiente desktop, dispositivi rimovibili argvus, waybar, desktop linux, repository pacman",
+      "description": "ARGVUS è un desktop Hyprland e Wayland completo con dispositivi rimovibili ARGVUS, Quickshell, temi integrati e pacchetti Arch Linux firmati.",
+      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, ambiente desktop, dispositivi rimovibili argvus, desktop linux, repository pacman",
       "navAria": "Navigazione principale",
       "navMenu": "Menù",
       "navDocs": "Documentazione",
@@ -962,7 +970,7 @@
       "themeSystem": "Sistema",
       "heroTitle1": "Un ambiente desktop modulare, pronto all'uso.",
       "heroAccent": "Incentrato su Hyprland.",
-      "heroLead": "Molto più che dotfile: sessione supervisionata, shell Quickshell, barra delle applicazioni Waybar, impostazioni native e temi ufficiali: integrati, leggeri e pacchettizzati per Arch Linux. Costruito per gli sviluppatori, senza bloatware.",
+      "heroLead": "Molto più che dotfile: sessione supervisionata, shell QML, barra delle applicazioni Quickshell, impostazioni native e temi ufficiali: integrati, leggeri e pacchettizzati per Arch Linux. Costruito per gli sviluppatori, senza bloatware.",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "Installa ora",
       "btnDocs": "Documentazione",
@@ -986,29 +994,29 @@
       "componentsSubtitle": "ARGVUS suddivide l'esperienza in pacchetti ufficiali più piccoli, tutti preconfigurati e coordinati dal metapacchetto argvus.",
       "componentDesc": {
         "hyprland": "Il compositore Wayland che dà vita ad ARGVUS: piastrellatura, spazi di lavoro, animazioni fluide e combinazioni di tasti complete.",
-        "waybar": "Barra di stato con moduli di sistema, multimediali, di rete, di archiviazione e di collegamento.",
         "quickshell": "Barra laterale del sistema QML con meteo, rete, calendario, luminosità, volume e notifiche.",
         "rofi": "Lanciatore di applicazioni, commutatore di finestre e menu: il tutto con temi unificati.",
         "superfile": "Un file manager TUI veloce e completamente configurabile con combinazioni di tasti dedicate.",
         "btop": "Monitor di sistema con CPU, memoria, rete e processi in tempo reale.",
         "hyprlock": "Schermata di blocco integrata con l'ecosistema Hyprland e un tema sincronizzato.",
-        "storage": "Modulo portaoggetti rimovibile con trattamento antiruggine per la barra Waybar."
+        "storage": "Modulo portaoggetti rimovibile con trattamento antiruggine per la barra Quickshell."
       },
       "keyLabels": [
         "Anteprime",
         "Componenti",
         "Barra delle applicazioni",
+        "Dock",
         "Modalità finestra",
         "App",
         "Agenti IA",
         "Temi"
       ],
       "keysAria": "Navigazione nelle sezioni",
-      "waybarEyebrow": "Barra delle applicazioni",
-      "waybarTitle": "Barra di stato in alto o in basso",
-      "waybarSubtitle": "La barra principale di ARGVUS combina navigazione, contenuti multimediali, stato del sistema e app native e può essere posizionata nella parte superiore o inferiore dello schermo con un clic o una scorciatoia. La posizione viene ricordata durante le sessioni.",
-      "waybarIntro": "Costruita su Waybar, la barra raggruppa i controlli quotidiani in un unico posto, con un aspetto unificato per ogni tema:",
-      "waybarFeatures": [
+      "taskbarEyebrow": "Barra delle applicazioni",
+      "taskbarTitle": "Barra di stato in alto o in basso",
+      "taskbarSubtitle": "La barra principale di ARGVUS combina navigazione, contenuti multimediali, stato del sistema e app native e può essere posizionata nella parte superiore o inferiore dello schermo con un clic o una scorciatoia. La posizione viene ricordata durante le sessioni.",
+      "taskbarIntro": "Costruita su Quickshell, la barra raggruppa i controlli quotidiani in un unico posto, con un aspetto unificato per ogni tema:",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "Posizione in alto/in basso tramite la scorciatoia (SUPER + Alt + ↑/↓) o la barra laterale."
@@ -1052,12 +1060,13 @@
       "appsEyebrow": "App",
       "appsTitle": "Strumenti nativi per desktop",
       "appsSubtitle": "Oltre alla configurazione dell'ambiente, ARGVUS include app proprietarie per flussi di lavoro che richiedono una più stretta integrazione con la barra, il pannello e la sessione.",
-      "appStorageText": "ARGVUS Removal Devices è l'app di archiviazione rimovibile ARGVUS. Rileva i dispositivi, espone azioni rapide per montare, smontare ed espellere le unità e alimenta il modulo di archiviazione Waybar con un'esperienza coerente.",
-      "appCalendarText": "ARGVUS Taskbar Calendar è il calendario nativo utilizzato dal desktop. Offre una visualizzazione mensile rapida, una navigazione semplice e l'integrazione degli eventi per controllare gli appuntamenti senza uscire dal flusso Wayland.",
-      "appCalendarEventsText": "La vista eventi completa il calendario con un elenco compatto di appuntamenti, mantenendo le date importanti a portata di mano all'interno dell'ecosistema ARGVUS.",
+      "appStorageText": "ARGVUS Removal Devices è l'app di archiviazione rimovibile ARGVUS. Rileva i dispositivi, espone azioni rapide per montare, smontare ed espellere le unità e alimenta il modulo di archiviazione Quickshell con un'esperienza coerente.",
+      "appCalendarText": "ARGVUS Calendar è il calendario nativo utilizzato dal desktop. Offre una visualizzazione mensile rapida, una navigazione semplice e l'integrazione degli eventi per controllare gli appuntamenti senza uscire dal flusso Wayland.",
       "appFocusText": "ARGVUS Focus ti aiuta a rimanere concentrato sull'attività con sessioni di focus e pause disponibili direttamente dal desktop.",
       "appClockText": "ARGVUS Clock riunisce orologio e timer in uno strumento nativo, così puoi tenere traccia del tempo senza abbandonare il flusso di lavoro.",
-      "appDefaultAppsText": "ARGVUS Control Center è il centro di configurazione nativo di ARGVUS. Apps imposta le applicazioni predefinite e Fonts applica la tipografia a GTK/Nautilus, Rofi, Waybar, Quickshell, Hyprland, alla schermata di blocco e alle app ufficiali.",
+      "appMorphingText": "Questo pannello QML si espande dalla barra delle applicazioni di Quickshell con un’animazione di morphing.",
+      "appWallpapersText": "Scegli uno sfondo dalle raccolte dei temi o usa un’immagine locale.",
+      "appDefaultAppsText": "ARGVUS Control Center è il centro di configurazione nativo di ARGVUS. Apps imposta le applicazioni predefinite e Fonts applica la tipografia a GTK/Nautilus, Rofi, Quickshell, Hyprland, alla schermata di blocco e alle app ufficiali.",
       "controlCenterFeatures": [
         {
           "title": "Aspetto",
@@ -1257,7 +1266,10 @@
       "themesCustomTitle": "Crea e installa i tuoi temi",
       "themesCustomText": "Crea un tema con lo skeleton, pubblicalo su un server Git e installalo in ARGVUS. I tuoi temi appaiono in Custom themes nel Centro di controllo.",
       "themesCustomSkeleton": "Crea un tema →",
-      "themesCustomGuide": "Come installare i temi →"
+      "themesCustomGuide": "Come installare i temi →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "Un dock per le applicazioni fissate e aperte, con indicatori delle finestre e ingrandimento delle icone. Posizione e comportamento sono personalizzabili. Il dock funziona solo in modalità Floating Windows."
     },
     "about": {
       "htmlLang": "it",
@@ -1398,8 +1410,8 @@
     "landing": {
       "htmlLang": "zh",
       "title": "ARGVUS — 面向 Arch Linux 的 Wayland 模块化桌面",
-      "description": "ARGVUS 是一个完整的 Hyprland 和 Wayland 桌面，带有 ARGVUS 可移动设备、Waybar、集成主题和签名的 Arch Linux 软件包。",
-      "keywords": "argvus、argvus linux、hyprland、wayland、arch linux、桌面环境、argvus 可移动设备、waybar、linux 桌面、pacman 存储库",
+      "description": "ARGVUS 是一个完整的 Hyprland 和 Wayland 桌面，带有 ARGVUS 可移动设备、Quickshell、集成主题和签名的 Arch Linux 软件包。",
+      "keywords": "argvus、argvus linux、hyprland、wayland、arch linux、桌面环境、argvus 可移动设备、linux 桌面、pacman 存储库",
       "navAria": "主导航",
       "navMenu": "菜单",
       "navDocs": "文档",
@@ -1427,7 +1439,7 @@
       "themeSystem": "系统",
       "heroTitle1": "模块化桌面环境，随时可用。",
       "heroAccent": "专注于 Hyprland。",
-      "heroLead": "不仅仅是点文件：受监督的会话、Quickshell shell、Waybar 任务栏、本机设置和官方主题 — 为 Arch Linux 集成、轻量级和打包。专为开发人员打造，没有臃肿软件。",
+      "heroLead": "不仅仅是点文件：受监督的会话、Quickshell shell、Quickshell 任务栏、本机设置和官方主题 — 为 Arch Linux 集成、轻量级和打包。专为开发人员打造，没有臃肿软件。",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "立即安装",
       "btnDocs": "文档",
@@ -1451,29 +1463,29 @@
       "componentsSubtitle": "ARGVUS 将体验分成较小的官方包，所有包均由 argvus 元包预先配置和协调。",
       "componentDesc": {
         "hyprland": "Wayland 合成器让 ARGVUS 栩栩如生：平铺、工作区、流畅的动画和完整的按键绑定。",
-        "waybar": "带有系统、媒体、网络、存储和快捷模块的状态栏。",
         "quickshell": "QML 系统侧边栏，包含天气、网络、日历、亮度、音量和通知。",
         "rofi": "应用程序启动器、窗口切换器和菜单 - 全部具有统一的主题。",
         "superfile": "具有专用键绑定的快速、完全可配置的 TUI 文件管理器。",
         "btop": "实时CPU、内存、网络和进程的系统监控。",
         "hyprlock": "锁屏与Hyprland生态系统集成并同步主题。",
-        "storage": "用于 Waybar 栏的 Rust 驱动的可移动存储模块。"
+        "storage": "用于 Quickshell 栏的 Rust 驱动的可移动存储模块。"
       },
       "keyLabels": [
         "预览",
         "组件",
         "任务栏",
+        "Dock",
         "窗口模式",
         "应用程序",
         "人工智能代理",
         "主题"
       ],
       "keysAria": "章节导航",
-      "waybarEyebrow": "任务栏",
-      "waybarTitle": "状态栏位于顶部或底部",
-      "waybarSubtitle": "ARGVUS 主栏结合了导航、媒体、系统状态和本机应用程序，并且可以通过单击或快捷方式位于屏幕的顶部或底部。该位置在各个会话中都会被记住。",
-      "waybarIntro": "该栏基于 Waybar 构建，将日常控件集中在一个位置，每个主题的外观统一：",
-      "waybarFeatures": [
+      "taskbarEyebrow": "任务栏",
+      "taskbarTitle": "状态栏位于顶部或底部",
+      "taskbarSubtitle": "ARGVUS 主栏结合了导航、媒体、系统状态和本机应用程序，并且可以通过单击或快捷方式位于屏幕的顶部或底部。该位置在各个会话中都会被记住。",
+      "taskbarIntro": "该栏基于 Quickshell 构建，将日常控件集中在一个位置，每个主题的外观统一：",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "通过快捷键（SUPER + Alt + ↑/↓）或侧边栏将位置切换到顶部/底部。"
@@ -1517,12 +1529,13 @@
       "appsEyebrow": "应用程序",
       "appsTitle": "桌面本机工具",
       "appsSubtitle": "除了环境配置之外，ARGVUS 还包括用于需要与栏、面板和会话更紧密集成的工作流程的第一方应用程序。",
-      "appStorageText": "ARGVUS 可移动设备是 ARGVUS 可移动存储应用程序。它可以检测设备，提供安装、卸载和弹出驱动器的快速操作，并为 Waybar 存储模块提供一致的体验。",
+      "appStorageText": "ARGVUS 可移动设备是 ARGVUS 可移动存储应用程序。它可以检测设备，提供安装、卸载和弹出驱动器的快速操作，并为 Quickshell 存储模块提供一致的体验。",
       "appCalendarText": "ARGVUS 任务栏日历是桌面使用的本机日历。它提供快速的月视图、简单的导航和事件集成，以便在不离开 Wayland 流程的情况下检查约会。",
-      "appCalendarEventsText": "事件视图通过紧凑的约会列表补充了日历，使 ARGVUS 生态系统中的重要日期触手可及。",
       "appFocusText": "ARGVUS Focus 通过直接从桌面提供的焦点会话和休息来帮助您专注于任务。",
       "appClockText": "ARGVUS Clock 将时钟和计时器集成在本机工具中，因此您可以在不离开工作流程的情况下跟踪时间。",
-      "appDefaultAppsText": "ARGVUS Control Center 是 ARGVUS 的原生配置中心。Apps 用于设置默认应用，Fonts 则为 GTK/Nautilus、Rofi、Waybar、Quickshell、Hyprland、锁屏和官方应用配置字体。",
+      "appMorphingText": "此 QML 面板通过变形动画从 Quickshell 任务栏展开。",
+      "appWallpapersText": "从主题壁纸集中选择壁纸，或使用本地图片。",
+      "appDefaultAppsText": "ARGVUS Control Center 是 ARGVUS 的原生配置中心。Apps 用于设置默认应用，Fonts 则为 GTK/Nautilus、Rofi、Quickshell、Quickshell、Hyprland、锁屏和官方应用配置字体。",
       "controlCenterFeatures": [
         {
           "title": "外观",
@@ -1722,7 +1735,10 @@
       "themesCustomTitle": "创建并安装自己的主题",
       "themesCustomText": "使用 skeleton 创建主题，将其发布到 Git 服务器并安装到 ARGVUS。主题会显示在控制中心的 Custom themes 中。",
       "themesCustomSkeleton": "创建主题 →",
-      "themesCustomGuide": "如何安装主题 →"
+      "themesCustomGuide": "如何安装主题 →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "集中显示已固定和正在运行的应用，提供窗口指示器与图标放大效果。位置和行为均可自定义。 Dock 仅在 Floating Windows（浮动窗口）模式下运行。"
     },
     "about": {
       "htmlLang": "zh",
@@ -1863,8 +1879,8 @@
     "landing": {
       "htmlLang": "ja",
       "title": "ARGVUS — Arch Linux 向け Wayland モジュール型デスクトップ",
-      "description": "ARGVUS は、ARGVUS リムーバブル デバイス、Waybar、統合テーマ、署名付き Arch Linux パッケージを備えた完全な Hyprland および Wayland デスクトップです。",
-      "keywords": "argvus、argvus linux、hyprland、wayland、arch linux、デスクトップ環境、argvus リムーバブル デバイス、waybar、linux デスクトップ、pacman リポジトリ",
+      "description": "ARGVUS は、ARGVUS リムーバブル デバイス、Quickshell、統合テーマ、署名付き Arch Linux パッケージを備えた完全な Hyprland および Wayland デスクトップです。",
+      "keywords": "argvus、argvus linux、hyprland、wayland、arch linux、デスクトップ環境、argvus リムーバブル デバイス、linux デスクトップ、pacman リポジトリ",
       "navAria": "メインナビゲーション",
       "navMenu": "メニュー",
       "navDocs": "ドキュメント",
@@ -1892,7 +1908,7 @@
       "themeSystem": "システム",
       "heroTitle1": "すぐに使用できるモジュール式デスクトップ環境。",
       "heroAccent": "ハイプラランドに焦点を当てています。",
-      "heroLead": "単なるドットファイルではありません: 監視付きセッション、クイックシェル シェル、Waybar タスクバー、ネイティブ設定、公式テーマ - Arch Linux 用に統合され、軽量でパッケージ化されています。ブロートウェアを使用せず、開発者向けに構築されています。",
+      "heroLead": "単なるドットファイルではありません: 監視付きセッション、クイックシェル シェル、Quickshell タスクバー、ネイティブ設定、公式テーマ - Arch Linux 用に統合され、軽量でパッケージ化されています。ブロートウェアを使用せず、開発者向けに構築されています。",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "今すぐインストール",
       "btnDocs": "ドキュメント",
@@ -1916,29 +1932,29 @@
       "componentsSubtitle": "ARGVUS はエクスペリエンスを小さな公式パッケージに分割し、すべて事前に構成され、argvus メタパッケージによって調整されます。",
       "componentDesc": {
         "hyprland": "ARGVUS に命を吹き込む Wayland コンポジター: タイリング、ワークスペース、スムーズなアニメーション、完全なキーバインド。",
-        "waybar": "システム、メディア、ネットワーク、ストレージ、ショートカット モジュールを含むステータス バー。",
         "quickshell": "天気、ネットワーク、カレンダー、明るさ、音量、通知を備えた QML システム サイドバー。",
         "rofi": "アプリケーション ランチャー、ウィンドウ スイッチャー、メニュー - すべて統一されたテーマを備えています。",
         "superfile": "専用のキーバインドを備えた、高速で完全に構成可能な TUI ファイル マネージャー。",
         "btop": "リアルタイム CPU、メモリ、ネットワーク、プロセスを備えたシステム モニター。",
         "hyprlock": "Hyprland エコシステムと同期されたテーマと統合されたロック画面。",
-        "storage": "Rust を使用した Waybar バー用のリムーバブル ストレージ モジュール。"
+        "storage": "Rust を使用した Quickshell バー用のリムーバブル ストレージ モジュール。"
       },
       "keyLabels": [
         "プレビュー",
         "コンポーネント",
         "タスクバー",
+        "Dock",
         "ウィンドウモード",
         "アプリ",
         "AI エージェント",
         "テーマ"
       ],
       "keysAria": "セクションのナビゲーション",
-      "waybarEyebrow": "タスクバー",
-      "waybarTitle": "上部または下部のステータス バー",
-      "waybarSubtitle": "ARGVUS メイン バーは、ナビゲーション、メディア、システム状態、ネイティブ アプリを組み合わせたもので、クリックまたはショートカットで画面の上部または下部に配置できます。位置はセッションをまたいで記憶されます。",
-      "waybarIntro": "Waybar 上に構築されたバーは、毎日のコントロールを 1 か所にグループ化し、すべてのテーマにわたって統一された外観を備えています。",
-      "waybarFeatures": [
+      "taskbarEyebrow": "タスクバー",
+      "taskbarTitle": "上部または下部のステータス バー",
+      "taskbarSubtitle": "ARGVUS メイン バーは、ナビゲーション、メディア、システム状態、ネイティブ アプリを組み合わせたもので、クリックまたはショートカットで画面の上部または下部に配置できます。位置はセッションをまたいで記憶されます。",
+      "taskbarIntro": "Quickshell 上に構築されたバーは、毎日のコントロールを 1 か所にグループ化し、すべてのテーマにわたって統一された外観を備えています。",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "ショートカット（SUPER + Alt + ↑/↓）またはサイドバーから、上部/下部の位置を切り替えられます。"
@@ -1982,12 +1998,13 @@
       "appsEyebrow": "アプリ",
       "appsTitle": "デスクトップ用のネイティブ ツール",
       "appsSubtitle": "ARGVUS には、環境構成以外にも、バー、パネル、セッションとの緊密な統合が必要なワークフロー用のファーストパーティ アプリが含まれています。",
-      "appStorageText": "ARGVUS リムーバブル デバイスは、ARGVUS リムーバブル ストレージ アプリです。デバイスを検出し、ドライブのマウント、アンマウント、イジェクトのための素早いアクションを公開し、一貫したエクスペリエンスで Waybar ストレージ モジュールに電力を供給します。",
+      "appStorageText": "ARGVUS リムーバブル デバイスは、ARGVUS リムーバブル ストレージ アプリです。デバイスを検出し、ドライブのマウント、アンマウント、イジェクトのための素早いアクションを公開し、一貫したエクスペリエンスで Quickshell ストレージ モジュールに電力を供給します。",
       "appCalendarText": "ARGVUS タスクバー カレンダーは、デスクトップで使用されるネイティブ カレンダーです。 Wayland フローを離れることなく、予定を確認するためのクイック月ビュー、シンプルなナビゲーション、およびイベント統合が提供されます。",
-      "appCalendarEventsText": "イベント ビューは、予定のコンパクトなリストでカレンダーを補完し、ARGVUS エコシステム内で重要な日付をすぐに把握できるようにします。",
       "appFocusText": "ARGVUS Focus は、デスクトップから直接利用できるフォーカス セッションと休憩により、タスクを継続するのに役立ちます。",
       "appClockText": "ARGVUS Clock は、クロックとタイマーをネイティブ ツールに統合するため、ワークフローを離れることなく時間を追跡できます。",
-      "appDefaultAppsText": "ARGVUS Control Center は ARGVUS のネイティブ設定センターです。Apps では既定のアプリを設定し、Fonts では GTK/Nautilus、Rofi、Waybar、Quickshell、Hyprland、ロック画面、公式アプリに適用するフォントを設定します。",
+      "appMorphingText": "この QML パネルは、モーフィングアニメーションで Quickshell のタスクバーから展開します。",
+      "appWallpapersText": "テーマの壁紙コレクションから選ぶか、ローカルの画像ファイルを使用できます。",
+      "appDefaultAppsText": "ARGVUS Control Center は ARGVUS のネイティブ設定センターです。Apps では既定のアプリを設定し、Fonts では GTK/Nautilus、Rofi、Quickshell、Quickshell、Hyprland、ロック画面、公式アプリに適用するフォントを設定します。",
       "controlCenterFeatures": [
         {
           "title": "外観",
@@ -2187,7 +2204,10 @@
       "themesCustomTitle": "自分のテーマを作成してインストール",
       "themesCustomText": "skeleton でテーマを作成し、Git サーバーに公開して ARGVUS にインストールできます。テーマはコントロールセンターの Custom themes に表示されます。",
       "themesCustomSkeleton": "テーマを作成 →",
-      "themesCustomGuide": "テーマのインストール方法 →"
+      "themesCustomGuide": "テーマのインストール方法 →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "ピン留めしたアプリと起動中のアプリをまとめ、ウィンドウ表示とアイコン拡大に対応します。位置や動作もカスタマイズできます。 Dock は Floating Windows モードでのみ動作します。"
     },
     "about": {
       "htmlLang": "ja",
@@ -2328,8 +2348,8 @@
     "landing": {
       "htmlLang": "de",
       "title": "ARGVUS — Modulare Wayland-Desktopumgebung für Arch Linux",
-      "description": "ARGVUS ist ein vollständiger Hyprland- und Wayland-Desktop mit ARGVUS-Wechseldatenträgern, Waybar, integrierten Themes und signierten Arch Linux-Paketen.",
-      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, Desktop-Umgebung, argvus-Wechseldatenträger, Waybar, Linux-Desktop, Pacman-Repository",
+      "description": "ARGVUS ist ein vollständiger Hyprland- und Wayland-Desktop mit ARGVUS-Wechseldatenträgern, Quickshell, integrierten Themes und signierten Arch Linux-Paketen.",
+      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, Desktop-Umgebung, argvus-Wechseldatenträger, Linux-Desktop, Pacman-Repository",
       "navAria": "Hauptnavigation",
       "navMenu": "Menü",
       "navDocs": "Dokumentation",
@@ -2357,7 +2377,7 @@
       "themeSystem": "System",
       "heroTitle1": "Eine modulare Desktop-Umgebung, sofort einsatzbereit.",
       "heroAccent": "Fokussiert auf Hyprland.",
-      "heroLead": "Mehr als Dotfiles: eine überwachte Sitzung, Quickshell-Shell, Waybar-Taskleiste, native Einstellungen und offizielle Themes – integriert, leichtgewichtig und verpackt für Arch Linux. Entwickelt für Entwickler, ohne Bloatware.",
+      "heroLead": "Mehr als Dotfiles: eine überwachte Sitzung, Quickshell-Shell, Quickshell-Taskleiste, native Einstellungen und offizielle Themes – integriert, leichtgewichtig und verpackt für Arch Linux. Entwickelt für Entwickler, ohne Bloatware.",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "Jetzt installieren",
       "btnDocs": "Dokumentation",
@@ -2381,29 +2401,29 @@
       "componentsSubtitle": "ARGVUS teilt das Erlebnis in kleinere offizielle Pakete auf, die alle vom argvus-Metapaket vorkonfiguriert und koordiniert werden.",
       "componentDesc": {
         "hyprland": "Der Wayland-Compositor, der ARGVUS zum Leben erweckt: Kacheln, Arbeitsbereiche, flüssige Animationen und vollständige Tastenkombinationen.",
-        "waybar": "Statusleiste mit System-, Medien-, Netzwerk-, Speicher- und Verknüpfungsmodulen.",
         "quickshell": "QML-Systemseitenleiste mit Wetter, Netzwerk, Kalender, Helligkeit, Lautstärke und Benachrichtigungen.",
         "rofi": "Anwendungsstarter, Fensterumschalter und Menüs – alle mit einheitlichen Themen.",
         "superfile": "Ein schneller, vollständig konfigurierbarer TUI-Dateimanager mit dedizierten Tastenkombinationen.",
         "btop": "Systemmonitor mit Echtzeit-CPU, Speicher, Netzwerk und Prozessen.",
         "hyprlock": "Sperrbildschirm integriert in das Hyprland-Ökosystem und ein synchronisiertes Thema.",
-        "storage": "Rostbetriebenes, herausnehmbares Aufbewahrungsmodul für die Waybar-Leiste."
+        "storage": "Rostbetriebenes, herausnehmbares Aufbewahrungsmodul für die Quickshell-Leiste."
       },
       "keyLabels": [
         "Vorschauen",
         "Komponenten",
         "Taskleiste",
+        "Dock",
         "Fenstermodus",
         "Apps",
         "KI-Agenten",
         "Themen"
       ],
       "keysAria": "Abschnittsnavigation",
-      "waybarEyebrow": "Taskleiste",
-      "waybarTitle": "Statusleiste oben oder unten",
-      "waybarSubtitle": "Die ARGVUS-Hauptleiste kombiniert Navigation, Medien, Systemstatus und native Apps – und kann mit einem Klick oder einer Verknüpfung am oberen oder unteren Bildschirmrand platziert werden. Die Position wird sitzungsübergreifend gespeichert.",
-      "waybarIntro": "Die auf Waybar basierende Leiste fasst alltägliche Bedienelemente an einem einzigen Ort zusammen und weist für jedes Thema ein einheitliches Erscheinungsbild auf:",
-      "waybarFeatures": [
+      "taskbarEyebrow": "Taskleiste",
+      "taskbarTitle": "Statusleiste oben oder unten",
+      "taskbarSubtitle": "Die ARGVUS-Hauptleiste kombiniert Navigation, Medien, Systemstatus und native Apps – und kann mit einem Klick oder einer Verknüpfung am oberen oder unteren Bildschirmrand platziert werden. Die Position wird sitzungsübergreifend gespeichert.",
+      "taskbarIntro": "Die auf Quickshell basierende Leiste fasst alltägliche Bedienelemente an einem einzigen Ort zusammen und weist für jedes Thema ein einheitliches Erscheinungsbild auf:",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "Position oben/unten per Tastenkürzel (SUPER + Alt + ↑/↓) oder über die Seitenleiste."
@@ -2447,12 +2467,13 @@
       "appsEyebrow": "Apps",
       "appsTitle": "Native Tools für den Desktop",
       "appsSubtitle": "Über die Umgebungskonfiguration hinaus umfasst ARGVUS Erstanbieter-Apps für Arbeitsabläufe, die eine engere Integration mit der Leiste, dem Panel und der Sitzung erfordern.",
-      "appStorageText": "ARGVUS-Wechselspeichergeräte ist die ARGVUS-Wechselspeicher-App. Es erkennt Geräte, bietet schnelle Aktionen zum Mounten, Unmounten und Auswerfen von Laufwerken und versorgt das Waybar-Speichermodul mit einem konsistenten Erlebnis.",
+      "appStorageText": "ARGVUS-Wechselspeichergeräte ist die ARGVUS-Wechselspeicher-App. Es erkennt Geräte, bietet schnelle Aktionen zum Mounten, Unmounten und Auswerfen von Laufwerken und versorgt das Quickshell-Speichermodul mit einem konsistenten Erlebnis.",
       "appCalendarText": "Der ARGVUS-Taskleistenkalender ist der native Kalender, der vom Desktop verwendet wird. Es bietet eine schnelle Monatsansicht, einfache Navigation und Ereignisintegration zum Überprüfen von Terminen, ohne den Wayland-Ablauf zu verlassen.",
-      "appCalendarEventsText": "Die Ereignisansicht ergänzt den Kalender mit einer kompakten Terminliste und hält wichtige Termine innerhalb des ARGVUS-Ökosystems immer griffbereit.",
       "appFocusText": "ARGVUS Focus hilft Ihnen, mit Fokussitzungen und Pausen, die direkt vom Desktop aus verfügbar sind, bei der Sache zu bleiben.",
       "appClockText": "ARGVUS Clock vereint eine Uhr und Timer in einem nativen Tool, sodass Sie die Zeit im Auge behalten können, ohne Ihren Workflow zu verlassen.",
-      "appDefaultAppsText": "ARGVUS Control Center ist das native Konfigurationszentrum von ARGVUS. Apps legt die Standardanwendungen fest und Fonts wendet Typografie auf GTK/Nautilus, Rofi, Waybar, Quickshell, Hyprland, den Sperrbildschirm und offizielle Apps an.",
+      "appMorphingText": "Dieses QML-Panel klappt mit einer Morphing-Animation aus der Quickshell-Taskleiste aus.",
+      "appWallpapersText": "Wähle ein Hintergrundbild aus den Themensammlungen oder verwende eine lokale Bilddatei.",
+      "appDefaultAppsText": "ARGVUS Control Center ist das native Konfigurationszentrum von ARGVUS. Apps legt die Standardanwendungen fest und Fonts wendet Typografie auf GTK/Nautilus, Rofi, Quickshell, Hyprland, den Sperrbildschirm und offizielle Apps an.",
       "controlCenterFeatures": [
         {
           "title": "Aussehen",
@@ -2652,7 +2673,10 @@
       "themesCustomTitle": "Eigene Designs erstellen und installieren",
       "themesCustomText": "Erstellen Sie ein Design mit dem Skeleton, veröffentlichen Sie es auf einem Git-Server und installieren Sie es in ARGVUS. Ihre Designs erscheinen im Kontrollzentrum unter Custom themes.",
       "themesCustomSkeleton": "Design erstellen →",
-      "themesCustomGuide": "Designs installieren →"
+      "themesCustomGuide": "Designs installieren →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "Ein Dock für angeheftete und geöffnete Anwendungen mit Fensterindikatoren und vergrößerten Symbolen. Position und Verhalten lassen sich anpassen. Das Dock funktioniert nur im Modus Floating Windows."
     },
     "about": {
       "htmlLang": "de",
@@ -2793,8 +2817,8 @@
     "landing": {
       "htmlLang": "ru",
       "title": "ARGVUS — модульный рабочий стол Wayland для Arch Linux",
-      "description": "ARGVUS — это полноценный рабочий стол Hyprland и Wayland со съемными устройствами ARGVUS, Waybar, интегрированными темами и подписанными пакетами Arch Linux.",
-      "keywords": "argvus, argvus linux, hyprland, wayland, Arch Linux, среда рабочего стола, съемные устройства argvus, waybar, рабочий стол Linux, репозиторий pacman",
+      "description": "ARGVUS — это полноценный рабочий стол Hyprland и Wayland со съемными устройствами ARGVUS, Quickshell, интегрированными темами и подписанными пакетами Arch Linux.",
+      "keywords": "argvus, argvus linux, hyprland, wayland, Arch Linux, среда рабочего стола, съемные устройства argvus, рабочий стол Linux, репозиторий pacman",
       "navAria": "Основная навигация",
       "navMenu": "Меню",
       "navDocs": "Документация",
@@ -2822,7 +2846,7 @@
       "themeSystem": "Система",
       "heroTitle1": "Модульная среда рабочего стола, готовая к использованию.",
       "heroAccent": "Ориентирован на Хайпрланд.",
-      "heroLead": "Больше, чем точечные файлы: контролируемый сеанс, оболочка Quickshell, панель задач Waybar, встроенные настройки и официальные темы — интегрированные, облегченные и упакованные для Arch Linux. Создан для разработчиков, без лишнего ПО.",
+      "heroLead": "Больше, чем точечные файлы: контролируемый сеанс, оболочка QML, панель задач Quickshell, встроенные настройки и официальные темы — интегрированные, облегченные и упакованные для Arch Linux. Создан для разработчиков, без лишнего ПО.",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "Установить сейчас",
       "btnDocs": "Документация",
@@ -2846,29 +2870,29 @@
       "componentsSubtitle": "ARGVUS разделяет интерфейс на более мелкие официальные пакеты, все из которых предварительно настроены и координируются метапакетом argvus.",
       "componentDesc": {
         "hyprland": "Наборщик Wayland, который воплощает в жизнь ARGVUS: мозаику, рабочие пространства, плавную анимацию и полноценные сочетания клавиш.",
-        "waybar": "Строка состояния с модулями системы, мультимедиа, сети, хранилища и ярлыков.",
         "quickshell": "Боковая панель системы QML с погодой, сетью, календарем, яркостью, громкостью и уведомлениями.",
         "rofi": "Панель запуска приложений, переключатель окон и меню — все с унифицированными темами.",
         "superfile": "Быстрый, полностью настраиваемый файловый менеджер TUI со специальными сочетаниями клавиш.",
         "btop": "Системный монитор с отображением ЦП, памяти, сети и процессов в реальном времени.",
         "hyprlock": "Экран блокировки интегрирован с экосистемой Hyprland и синхронизированной темой.",
-        "storage": "Съемный модуль хранения данных на базе ржавчины для панели Waybar."
+        "storage": "Съемный модуль хранения данных на базе ржавчины для панели Quickshell."
       },
       "keyLabels": [
         "Превью",
         "Компоненты",
         "Панель задач",
+        "Dock",
         "Оконный режим",
         "Приложения",
         "ИИ-агенты",
         "Темы"
       ],
       "keysAria": "Навигация по разделам",
-      "waybarEyebrow": "Панель задач",
-      "waybarTitle": "Строка состояния вверху или внизу",
-      "waybarSubtitle": "Главная панель ARGVUS сочетает в себе навигацию, мультимедиа, состояние системы и встроенные приложения — и может располагаться в верхней или нижней части экрана одним щелчком мыши или ярлыком. Позиция запоминается на протяжении всего сеанса.",
-      "waybarIntro": "Созданная на основе Waybar, панель группирует повседневные элементы управления в одном месте и имеет единый внешний вид для каждой темы:",
-      "waybarFeatures": [
+      "taskbarEyebrow": "Панель задач",
+      "taskbarTitle": "Строка состояния вверху или внизу",
+      "taskbarSubtitle": "Главная панель ARGVUS сочетает в себе навигацию, мультимедиа, состояние системы и встроенные приложения — и может располагаться в верхней или нижней части экрана одним щелчком мыши или ярлыком. Позиция запоминается на протяжении всего сеанса.",
+      "taskbarIntro": "Созданная на основе Quickshell, панель группирует повседневные элементы управления в одном месте и имеет единый внешний вид для каждой темы:",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "Переключение верхнего/нижнего положения с помощью сочетания клавиш (SUPER + Alt + ↑/↓) или боковой панели."
@@ -2912,12 +2936,13 @@
       "appsEyebrow": "Приложения",
       "appsTitle": "Собственные инструменты для рабочего стола",
       "appsSubtitle": "Помимо настройки среды, ARGVUS включает в себя сторонние приложения для рабочих процессов, требующих более тесной интеграции с панелью, панелью и сеансом.",
-      "appStorageText": "ARGVUS Removable Devices — это приложение для съемных носителей ARGVUS. Он обнаруживает устройства, предоставляет быстрые действия по подключению, отключению и извлечению дисков, а также обеспечивает единообразную работу модуля хранения Waybar.",
+      "appStorageText": "ARGVUS Removable Devices — это приложение для съемных носителей ARGVUS. Он обнаруживает устройства, предоставляет быстрые действия по подключению, отключению и извлечению дисков, а также обеспечивает единообразную работу модуля хранения Quickshell.",
       "appCalendarText": "Календарь панели задач ARGVUS — это собственный календарь, используемый на рабочем столе. Он предлагает быстрый просмотр месяца, простую навигацию и интеграцию событий для проверки встреч, не выходя из потока Wayland.",
-      "appCalendarEventsText": "Просмотр событий дополняет календарь компактным списком встреч, сохраняя важные даты под рукой внутри экосистемы ARGVUS.",
       "appFocusText": "ARGVUS Focus помогает вам сосредоточиться на задаче благодаря сеансам фокусировки и перерывам, доступным прямо с рабочего стола.",
       "appClockText": "ARGVUS Clock объединяет часы и таймеры в едином инструменте, поэтому вы можете отслеживать время, не выходя из рабочего процесса.",
-      "appDefaultAppsText": "ARGVUS Control Center — встроенный центр настройки ARGVUS. Apps задаёт приложения по умолчанию, а Fonts настраивает шрифты для GTK/Nautilus, Rofi, Waybar, Quickshell, Hyprland, экрана блокировки и официальных приложений.",
+      "appMorphingText": "Эта панель QML раскрывается из панели задач Quickshell с анимацией морфинга.",
+      "appWallpapersText": "Выберите обои из коллекций тем или используйте локальное изображение.",
+      "appDefaultAppsText": "ARGVUS Control Center — встроенный центр настройки ARGVUS. Apps задаёт приложения по умолчанию, а Fonts настраивает шрифты для GTK/Nautilus, Rofi, Quickshell, Hyprland, экрана блокировки и официальных приложений.",
       "controlCenterFeatures": [
         {
           "title": "Внешний вид",
@@ -3117,7 +3142,10 @@
       "themesCustomTitle": "Создавайте и устанавливайте свои темы",
       "themesCustomText": "Создайте тему с помощью skeleton, опубликуйте её на Git-сервере и установите в ARGVUS. Ваши темы появятся в разделе Custom themes Центра управления.",
       "themesCustomSkeleton": "Создать тему →",
-      "themesCustomGuide": "Как установить тему →"
+      "themesCustomGuide": "Как установить тему →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "Панель закреплённых и запущенных приложений с индикаторами окон и увеличением значков. Положение и поведение можно настроить. Dock работает только в режиме Floating Windows."
     },
     "about": {
       "htmlLang": "ru",
@@ -3258,8 +3286,8 @@
     "landing": {
       "htmlLang": "ko",
       "title": "ARGVUS — Arch Linux용 모듈형 Wayland 데스크톱",
-      "description": "ARGVUS는 ARGVUS 이동식 장치, Waybar, 통합 테마 및 서명된 Arch Linux 패키지를 갖춘 완전한 Hyprland 및 Wayland 데스크탑입니다.",
-      "keywords": "argvus, argvus linux, hiprland, wayland, arch linux, 데스크탑 환경, argvus 이동식 장치, waybar, linux 데스크탑, pacman 저장소",
+      "description": "ARGVUS는 ARGVUS 이동식 장치, Quickshell, 통합 테마 및 서명된 Arch Linux 패키지를 갖춘 완전한 Hyprland 및 Wayland 데스크탑입니다.",
+      "keywords": "argvus, argvus linux, hiprland, wayland, arch linux, 데스크탑 환경, argvus 이동식 장치, linux 데스크탑, pacman 저장소",
       "navAria": "기본 탐색",
       "navMenu": "메뉴",
       "navDocs": "문서",
@@ -3287,7 +3315,7 @@
       "themeSystem": "시스템",
       "heroTitle1": "바로 사용할 수 있는 모듈식 데스크탑 환경입니다.",
       "heroAccent": "하이프랜드를 중심으로.",
-      "heroLead": "도트파일 그 이상: 관리되는 세션, Quickshell 셸, Waybar 작업 표시줄, 기본 설정 및 공식 테마 — Arch Linux용으로 통합되고 경량이며 패키지되어 있습니다. 블로트웨어 없이 개발자를 위해 제작되었습니다.",
+      "heroLead": "도트파일 그 이상: 관리되는 세션, Quickshell 셸, Quickshell 작업 표시줄, 기본 설정 및 공식 테마 — Arch Linux용으로 통합되고 경량이며 패키지되어 있습니다. 블로트웨어 없이 개발자를 위해 제작되었습니다.",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "지금 설치",
       "btnDocs": "문서",
@@ -3311,29 +3339,29 @@
       "componentsSubtitle": "ARGVUS는 경험을 더 작은 공식 패키지로 분할하며 모두 argvus 메타패키지에 의해 사전 구성되고 조정됩니다.",
       "componentDesc": {
         "hyprland": "ARGVUS에 생명을 불어넣는 Wayland 컴포지터: 타일링, 작업 공간, 부드러운 애니메이션 및 전체 키 바인딩.",
-        "waybar": "시스템, 미디어, 네트워크, 스토리지 및 바로가기 모듈이 포함된 상태 표시줄입니다.",
         "quickshell": "날씨, 네트워크, 달력, 밝기, 볼륨 및 알림이 포함된 QML 시스템 사이드바.",
         "rofi": "응용프로그램 실행기, 창 전환기 및 메뉴 — 모두 통합된 테마를 사용합니다.",
         "superfile": "전용 키 바인딩을 갖춘 빠르고 완벽하게 구성 가능한 TUI 파일 관리자입니다.",
         "btop": "실시간 CPU, 메모리, 네트워크 및 프로세스를 갖춘 시스템 모니터입니다.",
         "hyprlock": "Hyprland 생태계와 동기화된 테마가 통합된 잠금화면입니다.",
-        "storage": "Waybar 바용 Rust 기반 이동식 저장 모듈입니다."
+        "storage": "Quickshell 바용 Rust 기반 이동식 저장 모듈입니다."
       },
       "keyLabels": [
         "미리보기",
         "구성요소",
         "작업 표시줄",
+        "Dock",
         "창 모드",
         "앱",
         "AI 에이전트",
         "테마"
       ],
       "keysAria": "섹션 탐색",
-      "waybarEyebrow": "작업 표시줄",
-      "waybarTitle": "상단 또는 하단의 상태 표시줄",
-      "waybarSubtitle": "ARGVUS 메인 바는 탐색, 미디어, 시스템 상태 및 기본 앱을 결합하며 클릭이나 바로가기를 통해 화면 상단이나 하단에 위치할 수 있습니다. 위치는 세션 전반에 걸쳐 기억됩니다.",
-      "waybarIntro": "Waybar를 기반으로 구축된 바는 모든 테마에 걸쳐 통일된 모양으로 일상적인 컨트롤을 한 곳에 그룹화합니다.",
-      "waybarFeatures": [
+      "taskbarEyebrow": "작업 표시줄",
+      "taskbarTitle": "상단 또는 하단의 상태 표시줄",
+      "taskbarSubtitle": "ARGVUS 메인 바는 탐색, 미디어, 시스템 상태 및 기본 앱을 결합하며 클릭이나 바로가기를 통해 화면 상단이나 하단에 위치할 수 있습니다. 위치는 세션 전반에 걸쳐 기억됩니다.",
+      "taskbarIntro": "Quickshell를 기반으로 구축된 바는 모든 테마에 걸쳐 통일된 모양으로 일상적인 컨트롤을 한 곳에 그룹화합니다.",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "단축키(SUPER + Alt + ↑/↓) 또는 사이드바에서 위쪽/아래쪽 위치를 전환합니다."
@@ -3377,12 +3405,13 @@
       "appsEyebrow": "앱",
       "appsTitle": "데스크탑용 기본 도구",
       "appsSubtitle": "환경 구성 외에도 ARGVUS에는 바, 패널 및 세션과의 긴밀한 통합이 필요한 워크플로를 위한 자사 앱이 포함되어 있습니다.",
-      "appStorageText": "ARGVUS 이동식 장치는 ARGVUS 이동식 저장 앱입니다. 장치를 감지하고 드라이브를 마운트, 마운트 해제 및 꺼내기 위한 빠른 작업을 제공하며 일관된 경험으로 Waybar 스토리지 모듈에 전원을 공급합니다.",
+      "appStorageText": "ARGVUS 이동식 장치는 ARGVUS 이동식 저장 앱입니다. 장치를 감지하고 드라이브를 마운트, 마운트 해제 및 꺼내기 위한 빠른 작업을 제공하며 일관된 경험으로 Quickshell 스토리지 모듈에 전원을 공급합니다.",
       "appCalendarText": "ARGVUS 작업 표시줄 달력은 데스크탑에서 사용되는 기본 달력입니다. Wayland 흐름을 벗어나지 않고도 약속을 확인할 수 있는 빠른 월별 보기, 간단한 탐색 및 이벤트 통합을 제공합니다.",
-      "appCalendarEventsText": "이벤트 보기는 간단한 약속 목록으로 달력을 보완하여 ARGVUS 생태계 내에서 중요한 날짜를 가까이에 유지합니다.",
       "appFocusText": "ARGVUS Focus는 데스크톱에서 직접 사용할 수 있는 집중 세션과 휴식 시간을 통해 작업에 집중할 수 있도록 도와줍니다.",
       "appClockText": "ARGVUS 시계는 기본 도구에 시계와 타이머를 함께 제공하므로 작업 흐름을 벗어나지 않고도 시간을 추적할 수 있습니다.",
-      "appDefaultAppsText": "ARGVUS Control Center는 ARGVUS의 기본 설정 센터입니다. Apps에서는 기본 애플리케이션을 설정하고, Fonts에서는 GTK/Nautilus, Rofi, Waybar, Quickshell, Hyprland, 잠금 화면 및 공식 앱에 적용할 글꼴을 설정합니다.",
+      "appMorphingText": "이 QML 패널은 모핑 애니메이션과 함께 Quickshell 작업 표시줄에서 펼쳐집니다.",
+      "appWallpapersText": "테마 컬렉션에서 배경 화면을 고르거나 로컬 이미지 파일을 사용하세요.",
+      "appDefaultAppsText": "ARGVUS Control Center는 ARGVUS의 기본 설정 센터입니다. Apps에서는 기본 애플리케이션을 설정하고, Fonts에서는 GTK/Nautilus, Rofi, Quickshell, Hyprland, 잠금 화면 및 공식 앱에 적용할 글꼴을 설정합니다.",
       "controlCenterFeatures": [
         {
           "title": "외관",
@@ -3582,7 +3611,10 @@
       "themesCustomTitle": "나만의 테마 만들고 설치하기",
       "themesCustomText": "skeleton으로 테마를 만들고 Git 서버에 게시한 뒤 ARGVUS에 설치하세요. 테마는 제어 센터의 Custom themes에 표시됩니다.",
       "themesCustomSkeleton": "테마 만들기 →",
-      "themesCustomGuide": "테마 설치 방법 →"
+      "themesCustomGuide": "테마 설치 방법 →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "고정 및 실행 중인 앱을 모아 창 표시기와 아이콘 확대 기능을 제공합니다. 위치와 동작을 설정할 수 있습니다. Dock은 Floating Windows 모드에서만 작동합니다."
     },
     "about": {
       "htmlLang": "ko",
@@ -3723,8 +3755,8 @@
     "landing": {
       "htmlLang": "hi-IN",
       "title": "ARGVUS — Arch Linux के लिए मॉड्यूलर Wayland डेस्कटॉप",
-      "description": "ARGVUS एक पूर्ण Hyprland और Wayland डेस्कटॉप है जिसमें रिमूवेबल डिवाइस ARGVUS, Waybar, बिल्ट-इन थीम और हस्ताक्षरित Arch Linux पैकेज हैं।",
-      "keywords": "argvus, argvus लिनक्स, hyprland, wayland, arch linux, डेस्कटॉप वातावरण, हटाने योग्य डिवाइस argvus, waybar, लिनक्स डेस्कटॉप, रिपॉजिटरी pacman",
+      "description": "ARGVUS एक पूर्ण Hyprland और Wayland डेस्कटॉप है जिसमें रिमूवेबल डिवाइस ARGVUS, Quickshell, बिल्ट-इन थीम और हस्ताक्षरित Arch Linux पैकेज हैं।",
+      "keywords": "argvus, argvus लिनक्स, hyprland, wayland, arch linux, डेस्कटॉप वातावरण, हटाने योग्य डिवाइस argvus, लिनक्स डेस्कटॉप, रिपॉजिटरी pacman",
       "navAria": "मुख्य नेविगेशन",
       "navMenu": "मेनू",
       "navDocs": "दस्तावेज़ीकरण",
@@ -3752,7 +3784,7 @@
       "themeSystem": "सिस्टम",
       "heroTitle1": "एक मॉड्यूलर, उपयोग के लिए तैयार डेस्कटॉप वातावरण।",
       "heroAccent": "Hyprland पर ध्यान केंद्रित किया।",
-      "heroLead": "डॉट फ़ाइलों से अधिक: एक मॉनिटर किया गया सत्र, शेल Quickshell, टास्कबार Waybar, मूल सेटिंग्स और आधिकारिक थीम - एकीकृत, हल्का और Arch Linux के लिए पैक किया गया। डेवलपर्स के लिए निर्मित, कोई ब्लोटवेयर नहीं।",
+      "heroLead": "डॉट फ़ाइलों से अधिक: एक मॉनिटर किया गया सत्र, शेल QML, टास्कबार Quickshell, मूल सेटिंग्स और आधिकारिक थीम - एकीकृत, हल्का और Arch Linux के लिए पैक किया गया। डेवलपर्स के लिए निर्मित, कोई ब्लोटवेयर नहीं।",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "अब स्थापित करें",
       "btnDocs": "दस्तावेज़ीकरण",
@@ -3776,29 +3808,29 @@
       "componentsSubtitle": "ARGVUS अनुभव को छोटे-छोटे आधिकारिक पैकेजों में विभाजित करता है, सभी पूर्व-कॉन्फ़िगर और argvus मेटापैकेज द्वारा समन्वित होते हैं।",
       "componentDesc": {
         "hyprland": "Wayland संगीतकार जो ARGVUS को जीवंत बनाता है: टाइलें, कार्यस्थान, तरल एनिमेशन और पूर्ण कीबाइंड।",
-        "waybar": "सिस्टम, मीडिया, नेटवर्क, स्टोरेज और शॉर्टकट मॉड्यूल के साथ स्टेटस बार।",
         "quickshell": "मौसम, नेटवर्क, कैलेंडर, चमक, वॉल्यूम और सूचनाओं के साथ सिस्टम साइडबार QML।",
         "rofi": "एप्लिकेशन लॉन्चर, विंडो लॉन्चर और मेनू, सभी एकीकृत थीम के साथ।",
         "superfile": "समर्पित कुंजी संयोजनों के साथ एक तेज़ और पूरी तरह से कॉन्फ़िगर करने योग्य TUI फ़ाइल प्रबंधक।",
         "btop": "वास्तविक समय में सीपीयू, मेमोरी, नेटवर्क और प्रक्रियाओं के साथ सिस्टम मॉनिटर।",
         "hyprlock": "लॉक स्क्रीन Hyprland पारिस्थितिकी तंत्र और एक सिंक्रनाइज़ थीम के साथ एकीकृत है।",
-        "storage": "Waybar बार के लिए जंग हटाने योग्य भंडारण मॉड्यूल।"
+        "storage": "Quickshell बार के लिए जंग हटाने योग्य भंडारण मॉड्यूल।"
       },
       "keyLabels": [
         "झलकियां",
         "अवयव",
         "टास्कबार",
+        "Dock",
         "विंडो मोड",
         "अनुप्रयोग",
         "एआई एजेंट",
         "विषय"
       ],
       "keysAria": "अनुभाग नेविगेशन",
-      "waybarEyebrow": "टास्कबार",
-      "waybarTitle": "स्टेटस बार ऊपर या नीचे",
-      "waybarSubtitle": "ARGVUS का मुख्य बार नेविगेशन, मीडिया, सिस्टम स्थिति और मूल ऐप्स को जोड़ता है, और इसे एक क्लिक या शॉर्टकट के साथ स्क्रीन के ऊपर या नीचे स्थित किया जा सकता है। पूरे सत्र में स्थिति को याद रखा जाता है।",
-      "waybarIntro": "Waybar में निर्मित, बार समूह प्रतिदिन एक ही स्थान पर नियंत्रण करते हैं, प्रत्येक विषय पर एक एकीकृत रूप और अनुभव के साथ:",
-      "waybarFeatures": [
+      "taskbarEyebrow": "टास्कबार",
+      "taskbarTitle": "स्टेटस बार ऊपर या नीचे",
+      "taskbarSubtitle": "ARGVUS का मुख्य बार नेविगेशन, मीडिया, सिस्टम स्थिति और मूल ऐप्स को जोड़ता है, और इसे एक क्लिक या शॉर्टकट के साथ स्क्रीन के ऊपर या नीचे स्थित किया जा सकता है। पूरे सत्र में स्थिति को याद रखा जाता है।",
+      "taskbarIntro": "Quickshell में निर्मित, बार समूह प्रतिदिन एक ही स्थान पर नियंत्रण करते हैं, प्रत्येक विषय पर एक एकीकृत रूप और अनुभव के साथ:",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "Posición superior/inferior mediante el atajo (SUPER + Alt + ↑/↓) o la barra lateral."
@@ -3842,12 +3874,13 @@
       "appsEyebrow": "अनुप्रयोग",
       "appsTitle": "मूल डेस्कटॉप उपकरण",
       "appsSubtitle": "पर्यावरण कॉन्फ़िगरेशन से परे, ARGVUS में वर्कफ़्लो के लिए मालिकाना एप्लिकेशन शामिल हैं जिन्हें बार, डैशबोर्ड और सत्र के साथ सख्त एकीकरण की आवश्यकता होती है।",
-      "appStorageText": "ARGVUS रिमूवेबल डिवाइसेस ARGVUS का रिमूवेबल स्टोरेज एप्लिकेशन है। उपकरणों का पता लगाता है, ड्राइव को माउंट, अनमाउंट और इजेक्ट करने के लिए त्वरित कार्रवाई करता है, और लगातार अनुभव के साथ Waybar स्टोरेज मॉड्यूल को पावर देता है।",
+      "appStorageText": "ARGVUS रिमूवेबल डिवाइसेस ARGVUS का रिमूवेबल स्टोरेज एप्लिकेशन है। उपकरणों का पता लगाता है, ड्राइव को माउंट, अनमाउंट और इजेक्ट करने के लिए त्वरित कार्रवाई करता है, और लगातार अनुभव के साथ Quickshell स्टोरेज मॉड्यूल को पावर देता है।",
       "appCalendarText": "ARGVUS टास्कबार कैलेंडर डेस्कटॉप द्वारा उपयोग किया जाने वाला मूल कैलेंडर है। यह Wayland प्रवाह को छोड़े बिना नियुक्तियों की जांच करने के लिए त्वरित मासिक दृश्य, आसान नेविगेशन और ईवेंट एकीकरण प्रदान करता है।",
-      "appCalendarEventsText": "इवेंट दृश्य कैलेंडर को नियुक्तियों की एक संक्षिप्त सूची के साथ पूरक करता है, जिससे ARGVUS पारिस्थितिकी तंत्र के भीतर महत्वपूर्ण तिथियां निकट रहती हैं।",
       "appFocusText": "ARGVUS Focus सीधे आपके डेस्कटॉप से ​​उपलब्ध फ़ोकस सत्र और ब्रेक के साथ आपको काम पर बने रहने में मदद करता है।",
       "appClockText": "ARGVUS Clock एक घड़ी और टाइमर को एक मूल उपकरण में लाता है, ताकि आप अपना वर्कफ़्लो छोड़े बिना समय को ट्रैक कर सकें।",
-      "appDefaultAppsText": "ARGVUS Control Center ARGVUS का मूल कॉन्फ़िगरेशन केंद्र है। Apps डिफ़ॉल्ट ऐप्स सेट करता है और Fonts फ़ॉन्ट को GTK/Nautilus, Rofi, Waybar, Quickshell, Hyprland, लॉक स्क्रीन और आधिकारिक ऐप्स पर लागू करता है।",
+      "appMorphingText": "यह QML पैनल मॉर्फ़िंग ऐनिमेशन के साथ Quickshell टास्कबार से खुलता है।",
+      "appWallpapersText": "थीम संग्रह से वॉलपेपर चुनें या स्थानीय छवि फ़ाइल इस्तेमाल करें।",
+      "appDefaultAppsText": "ARGVUS Control Center ARGVUS का मूल कॉन्फ़िगरेशन केंद्र है। Apps डिफ़ॉल्ट ऐप्स सेट करता है और Fonts फ़ॉन्ट को GTK/Nautilus, Rofi, Quickshell, Hyprland, लॉक स्क्रीन और आधिकारिक ऐप्स पर लागू करता है।",
       "controlCenterFeatures": [
         {
           "title": "उपस्थिति",
@@ -4047,7 +4080,10 @@
       "themesCustomTitle": "अपनी थीम बनाएँ और इंस्टॉल करें",
       "themesCustomText": "skeleton से थीम बनाएँ, उसे Git सर्वर पर प्रकाशित करें और ARGVUS में इंस्टॉल करें। आपकी थीम नियंत्रण केंद्र के Custom themes में दिखाई देंगी।",
       "themesCustomSkeleton": "थीम बनाएँ →",
-      "themesCustomGuide": "थीम इंस्टॉल करने का तरीका →"
+      "themesCustomGuide": "थीम इंस्टॉल करने का तरीका →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "पिन किए गए और चल रहे ऐप्स के लिए डॉक, जिसमें विंडो संकेतक और आइकन बड़ा करने की सुविधा है। इसकी स्थिति और व्यवहार बदले जा सकते हैं। Dock केवल Floating Windows मोड में काम करता है।"
     },
     "about": {
       "htmlLang": "hi-IN",
@@ -4188,8 +4224,8 @@
     "landing": {
       "htmlLang": "ar",
       "title": "ARGVUS - سطح مكتب Wayland معياري لـ Arch Linux",
-      "description": "ARGVUS عبارة عن سطح مكتب كامل Hyprland وWayland مزود بأجهزة قابلة للإزالة ARGVUS وWaybar وسمات مدمجة وحزم Arch Linux موقعة.",
-      "keywords": "argvus، argvus لينكس، hyprland، wayland، arch linux، بيئة سطح المكتب، الأجهزة القابلة للإزالة argvus، waybar، سطح مكتب لينكس، المستودع pacman",
+      "description": "ARGVUS عبارة عن سطح مكتب كامل Hyprland وWayland مزود بأجهزة قابلة للإزالة ARGVUS وQuickshell وسمات مدمجة وحزم Arch Linux موقعة.",
+      "keywords": "argvus، argvus لينكس، hyprland، wayland، arch linux، بيئة سطح المكتب، الأجهزة القابلة للإزالة argvus، سطح مكتب لينكس، المستودع pacman",
       "navAria": "الملاحة الرئيسية",
       "navMenu": "القائمة",
       "navDocs": "التوثيق",
@@ -4217,7 +4253,7 @@
       "themeSystem": "النظام",
       "heroTitle1": "بيئة سطح مكتب معيارية وجاهزة للاستخدام.",
       "heroAccent": "ركز على Hyprland.",
-      "heroLead": "أكثر من مجرد ملفات نقطية: جلسة مراقبة، وShell Quickshell، وشريط المهام Waybar، والإعدادات الأصلية والموضوعات الرسمية - متكاملة وخفيفة الوزن ومعبأة لـ Arch Linux. مصمم للمطورين، بدون برامج bloatware.",
+      "heroLead": "أكثر من مجرد ملفات نقطية: جلسة مراقبة، وShell Quickshell، وشريط المهام Quickshell، والإعدادات الأصلية والموضوعات الرسمية - متكاملة وخفيفة الوزن ومعبأة لـ Arch Linux. مصمم للمطورين، بدون برامج bloatware.",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "التثبيت الآن",
       "btnDocs": "التوثيق",
@@ -4241,29 +4277,29 @@
       "componentsSubtitle": "يقسم ARGVUS التجربة إلى حزم رسمية أصغر، تم تكوينها مسبقًا وتنسيقها بواسطة الحزمة التعريفية argvus.",
       "componentDesc": {
         "hyprland": "مؤلف Wayland الذي يضفي الحيوية على ARGVUS: المربعات ومساحات العمل والرسوم المتحركة المرنة وروابط المفاتيح الكاملة.",
-        "waybar": "شريط الحالة مع وحدات النظام والوسائط والشبكة والتخزين والاختصارات.",
         "quickshell": "الشريط الجانبي للنظام QML مع الطقس والشبكة والتقويم والسطوع ومستوى الصوت والإشعارات.",
         "rofi": "مشغل التطبيقات، ومشغل النوافذ، والقوائم، كلها ذات سمات موحدة.",
         "superfile": "مدير ملفات TUI سريع وقابل للتكوين بالكامل مع مجموعات مفاتيح مخصصة.",
         "btop": "مراقبة النظام باستخدام وحدة المعالجة المركزية والذاكرة والشبكة والعمليات في الوقت الفعلي.",
         "hyprlock": "شاشة القفل متكاملة مع النظام البيئي Hyprland وموضوع متزامن.",
-        "storage": "وحدة تخزين قابلة للإزالة للصدأ لشريط Waybar."
+        "storage": "وحدة تخزين قابلة للإزالة للصدأ لشريط Quickshell."
       },
       "keyLabels": [
         "معاينات",
         "المكونات",
         "شريط المهام",
+        "Dock",
         "وضع النافذة",
         "التطبيقات",
         "وكلاء الذكاء الاصطناعي",
         "المواضيع"
       ],
       "keysAria": "التنقل في القسم",
-      "waybarEyebrow": "شريط المهام",
-      "waybarTitle": "شريط الحالة في الأعلى أو الأسفل",
-      "waybarSubtitle": "يجمع الشريط الرئيسي لـ ARGVUS بين التنقل والوسائط وحالة النظام والتطبيقات الأصلية، ويمكن وضعه في أعلى أو أسفل الشاشة بنقرة أو اختصار. يتم تذكر الموقف طوال الجلسات.",
-      "waybarIntro": "يجمع الشريط المدمج في Waybar عناصر التحكم اليومية في مكان واحد، بمظهر وأسلوب موحدين عبر كل موضوع:",
-      "waybarFeatures": [
+      "taskbarEyebrow": "شريط المهام",
+      "taskbarTitle": "شريط الحالة في الأعلى أو الأسفل",
+      "taskbarSubtitle": "يجمع الشريط الرئيسي لـ ARGVUS بين التنقل والوسائط وحالة النظام والتطبيقات الأصلية، ويمكن وضعه في أعلى أو أسفل الشاشة بنقرة أو اختصار. يتم تذكر الموقف طوال الجلسات.",
+      "taskbarIntro": "يجمع الشريط المدمج في Quickshell عناصر التحكم اليومية في مكان واحد، بمظهر وأسلوب موحدين عبر كل موضوع:",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "الموضع العلوي/inferior باستخدام الاختصار (SUPER + Alt + ↑/↓) أو الشريط الجانبي."
@@ -4307,12 +4343,13 @@
       "appsEyebrow": "التطبيقات",
       "appsTitle": "أدوات سطح المكتب الأصلية",
       "appsSubtitle": "بالإضافة إلى تكوين البيئة، يشتمل ARGVUS على تطبيقات خاصة لعمليات سير العمل التي تحتاج إلى تكامل أكثر صرامة مع الشريط ولوحة المعلومات والجلسة.",
-      "appStorageText": "ARGVUS الأجهزة القابلة للإزالة هي تطبيق التخزين القابل للإزالة الخاص بـ ARGVUS. يكتشف الأجهزة ويكشف عن الإجراءات السريعة لتثبيت محركات الأقراص وإلغاء تحميلها وإخراجها، ويعمل على تشغيل وحدة التخزين Waybar بتجربة متسقة.",
+      "appStorageText": "ARGVUS الأجهزة القابلة للإزالة هي تطبيق التخزين القابل للإزالة الخاص بـ ARGVUS. يكتشف الأجهزة ويكشف عن الإجراءات السريعة لتثبيت محركات الأقراص وإلغاء تحميلها وإخراجها، ويعمل على تشغيل وحدة التخزين Quickshell بتجربة متسقة.",
       "appCalendarText": "تقويم شريط المهام ARGVUS هو التقويم الأصلي الذي يستخدمه سطح المكتب. فهو يوفر عرضًا شهريًا سريعًا وتنقلًا سهلاً وتكاملًا للحدث للتحقق من المواعيد دون مغادرة تدفق Wayland.",
-      "appCalendarEventsText": "يُكمل عرض الأحداث التقويم بقائمة مضغوطة من المواعيد، مما يجعل التواريخ المهمة في متناول اليد ضمن النظام البيئي ARGVUS.",
       "appFocusText": "يساعدك ARGVUS Focus على متابعة المهمة من خلال جلسات التركيز والفواصل المتاحة مباشرة من سطح المكتب.",
       "appClockText": "يجمع ARGVUS Clock الساعة والمؤقتات في أداة أصلية واحدة، حتى تتمكن من تتبع الوقت دون مغادرة سير عملك.",
-      "appDefaultAppsText": "ARGVUS Control Center هو مركز التكوين الأصلي لـ ARGVUS. يقوم Apps بتعيين التطبيقات الافتراضية ويطبق Fonts الخطوط على GTK/Nautilus وRofi وWaybar وQuickshell وHyprland وشاشة القفل والتطبيقات الرسمية.",
+      "appMorphingText": "تنبثق لوحة QML هذه من شريط مهام Quickshell بحركة انتقالية متحوّلة.",
+      "appWallpapersText": "اختر خلفية من مجموعات السمات أو استخدم ملف صورة محليًا.",
+      "appDefaultAppsText": "ARGVUS Control Center هو مركز التكوين الأصلي لـ ARGVUS. يقوم Apps بتعيين التطبيقات الافتراضية ويطبق Fonts الخطوط على GTK/Nautilus وRofi وQuickshell وQuickshell وHyprland وشاشة القفل والتطبيقات الرسمية.",
       "controlCenterFeatures": [
         {
           "title": "مظهر",
@@ -4512,7 +4549,10 @@
       "themesCustomTitle": "أنشئ سماتك الخاصة وثبّتها",
       "themesCustomText": "أنشئ سمة باستخدام skeleton وانشرها على خادم Git ثم ثبّتها في ARGVUS. تظهر سماتك في Custom themes داخل مركز التحكم.",
       "themesCustomSkeleton": "إنشاء سمة →",
-      "themesCustomGuide": "كيفية تثبيت السمات →"
+      "themesCustomGuide": "كيفية تثبيت السمات →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "رصيف للتطبيقات المثبتة والمفتوحة، مع مؤشرات للنوافذ وتكبير الأيقونات. يمكن تخصيص موضعه وسلوكه. يعمل Dock في وضع Floating Windows فقط."
     },
     "about": {
       "htmlLang": "ar",
@@ -4653,8 +4693,8 @@
     "landing": {
       "htmlLang": "bn-BD",
       "title": "ARGVUS — Arch Linux-এর জন্য মডুলার Wayland ডেস্কটপ",
-      "description": "ARGVUS হল একটি সম্পূর্ণ Hyprland এবং Wayland অপসারণযোগ্য ডিভাইস সহ ARGVUS, Waybar, অন্তর্নির্মিত থিম এবং স্বাক্ষরিত Arch Linux প্যাকেজ।",
-      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, entorno de escritorio, dispositivos extraíbles argvus, waybar, escritorio linux, repositorio pacman",
+      "description": "ARGVUS হল একটি সম্পূর্ণ Hyprland এবং Wayland অপসারণযোগ্য ডিভাইস সহ ARGVUS, Quickshell, অন্তর্নির্মিত থিম এবং স্বাক্ষরিত Arch Linux প্যাকেজ।",
+      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, entorno de escritorio, dispositivos extraíbles argvus, escritorio linux, repositorio pacman",
       "navAria": "প্রধান নেভিগেশন",
       "navMenu": "মেনু",
       "navDocs": "ডকুমেন্টেশন",
@@ -4682,7 +4722,7 @@
       "themeSystem": "সিস্টেম",
       "heroTitle1": "একটি মডুলার, প্রস্তুত ডেস্কটপ পরিবেশ।",
       "heroAccent": "Hyprland-এ ফোকাস করা হয়েছে।",
-      "heroLead": "ডট ফাইলের চেয়েও বেশি: একটি মনিটর করা সেশন, শেল Quickshell, টাস্কবার Waybar, নেটিভ সেটিংস এবং অফিসিয়াল থিম - ইন্টিগ্রেটেড, লাইটওয়েট এবং Arch Linux এর জন্য প্যাকেজ। ডেভেলপারদের জন্য তৈরি করা হয়েছে, কোনো ব্লাটওয়্যার নেই।",
+      "heroLead": "ডট ফাইলের চেয়েও বেশি: একটি মনিটর করা সেশন, শেল QML, টাস্কবার Quickshell, নেটিভ সেটিংস এবং অফিসিয়াল থিম - ইন্টিগ্রেটেড, লাইটওয়েট এবং Arch Linux এর জন্য প্যাকেজ। ডেভেলপারদের জন্য তৈরি করা হয়েছে, কোনো ব্লাটওয়্যার নেই।",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "এখন ইন্সটল করুন",
       "btnDocs": "ডকুমেন্টেশন",
@@ -4706,29 +4746,29 @@
       "componentsSubtitle": "ARGVUS অভিজ্ঞতাকে ছোট অফিসিয়াল প্যাকেজে বিভক্ত করে, সবগুলিই argvus মেটাপ্যাকেজ দ্বারা পূর্বে কনফিগার করা এবং সমন্বিত৷",
       "componentDesc": {
         "hyprland": "Wayland সুরকার যা ARGVUSকে প্রাণবন্ত করে: টাইলস, ওয়ার্কস্পেস, ফ্লুইড অ্যানিমেশন এবং সম্পূর্ণ কীবাইন্ড৷",
-        "waybar": "সিস্টেম, মিডিয়া, নেটওয়ার্ক, স্টোরেজ এবং শর্টকাট মডিউল সহ স্ট্যাটাস বার।",
         "quickshell": "আবহাওয়া, নেটওয়ার্ক, ক্যালেন্ডার, উজ্জ্বলতা, ভলিউম এবং বিজ্ঞপ্তি সহ সিস্টেম সাইডবার QML।",
         "rofi": "অ্যাপ্লিকেশন লঞ্চার, উইন্ডো লঞ্চার এবং মেনু, সবই ইউনিফাইড থিম সহ।",
         "superfile": "ডেডিকেটেড কী সমন্বয় সহ একটি দ্রুত এবং সম্পূর্ণ কনফিগারযোগ্য TUI ফাইল ম্যানেজার৷",
         "btop": "রিয়েল টাইমে সিপিইউ, মেমরি, নেটওয়ার্ক এবং প্রসেস সহ সিস্টেম মনিটর।",
         "hyprlock": "লক স্ক্রিন Hyprland ইকোসিস্টেম এবং একটি সিঙ্ক্রোনাইজড থিমের সাথে একীভূত।",
-        "storage": "Waybar বারের জন্য মরিচা অপসারণযোগ্য স্টোরেজ মডিউল।"
+        "storage": "Quickshell বারের জন্য মরিচা অপসারণযোগ্য স্টোরেজ মডিউল।"
       },
       "keyLabels": [
         "পূর্বরূপ",
         "উপাদান",
         "টাস্কবার",
+        "Dock",
         "উইন্ডো মোড",
         "অ্যাপ্লিকেশন",
         "এআই এজেন্ট",
         "বিষয়"
       ],
       "keysAria": "বিভাগ নেভিগেশন",
-      "waybarEyebrow": "টাস্কবার",
-      "waybarTitle": "উপরে বা নীচে স্ট্যাটাস বার",
-      "waybarSubtitle": "ARGVUS-এর প্রধান বারটি নেভিগেশন, মিডিয়া, সিস্টেমের স্থিতি, এবং নেটিভ অ্যাপগুলিকে একত্রিত করে এবং একটি ক্লিক বা শর্টকাটের মাধ্যমে স্ক্রিনের উপরে বা নীচে অবস্থান করা যেতে পারে৷ অবস্থান সারা অধিবেশন জুড়ে মনে রাখা হয়.",
-      "waybarIntro": "Waybar-এ নির্মিত, বারগুলি প্রতিদিনের নিয়ন্ত্রণগুলিকে এক জায়গায় গোষ্ঠীবদ্ধ করে, প্রতিটি থিম জুড়ে একীভূত চেহারা এবং অনুভূতি সহ:",
-      "waybarFeatures": [
+      "taskbarEyebrow": "টাস্কবার",
+      "taskbarTitle": "উপরে বা নীচে স্ট্যাটাস বার",
+      "taskbarSubtitle": "ARGVUS-এর প্রধান বারটি নেভিগেশন, মিডিয়া, সিস্টেমের স্থিতি, এবং নেটিভ অ্যাপগুলিকে একত্রিত করে এবং একটি ক্লিক বা শর্টকাটের মাধ্যমে স্ক্রিনের উপরে বা নীচে অবস্থান করা যেতে পারে৷ অবস্থান সারা অধিবেশন জুড়ে মনে রাখা হয়.",
+      "taskbarIntro": "Quickshell-এ নির্মিত, বারগুলি প্রতিদিনের নিয়ন্ত্রণগুলিকে এক জায়গায় গোষ্ঠীবদ্ধ করে, প্রতিটি থিম জুড়ে একীভূত চেহারা এবং অনুভূতি সহ:",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "শর্টকাট ব্যবহার করে শীর্ষ অবস্থান/inferior (SUPER + Alt + ↑/↓) বা সাইডবার।"
@@ -4772,12 +4812,13 @@
       "appsEyebrow": "অ্যাপ্লিকেশন",
       "appsTitle": "নেটিভ ডেস্কটপ টুলস",
       "appsSubtitle": "এনভায়রনমেন্ট কনফিগারেশনের বাইরে, ARGVUS ওয়ার্কফ্লোগুলির জন্য মালিকানাধীন অ্যাপ্লিকেশনগুলিকে অন্তর্ভুক্ত করে যেগুলির বার, ড্যাশবোর্ড, এবং সেশনের সাথে আরও শক্ত একীকরণ প্রয়োজন৷",
-      "appStorageText": "ARGVUS অপসারণযোগ্য ডিভাইস হল ARGVUS এর অপসারণযোগ্য স্টোরেজ অ্যাপ্লিকেশন। ডিভাইসগুলি সনাক্ত করে, ড্রাইভগুলিকে মাউন্ট, আনমাউন্ট এবং বের করার জন্য দ্রুত ক্রিয়া প্রকাশ করে এবং একটি ধারাবাহিক অভিজ্ঞতার সাথে Waybar স্টোরেজ মডিউলকে শক্তি দেয়৷",
+      "appStorageText": "ARGVUS অপসারণযোগ্য ডিভাইস হল ARGVUS এর অপসারণযোগ্য স্টোরেজ অ্যাপ্লিকেশন। ডিভাইসগুলি সনাক্ত করে, ড্রাইভগুলিকে মাউন্ট, আনমাউন্ট এবং বের করার জন্য দ্রুত ক্রিয়া প্রকাশ করে এবং একটি ধারাবাহিক অভিজ্ঞতার সাথে Quickshell স্টোরেজ মডিউলকে শক্তি দেয়৷",
       "appCalendarText": "ARGVUS টাস্কবার ক্যালেন্ডার হল ডেস্কটপ দ্বারা ব্যবহৃত নেটিভ ক্যালেন্ডার। এটি Wayland ফ্লো ছাড়াই অ্যাপয়েন্টমেন্ট চেক করতে একটি দ্রুত মাসিক ভিউ, সহজ নেভিগেশন এবং ইভেন্ট ইন্টিগ্রেশন অফার করে৷",
-      "appCalendarEventsText": "ARGVUS ইকোসিস্টেমের মধ্যে গুরুত্বপূর্ণ তারিখগুলিকে হাতের কাছে রেখে ইভেন্ট ভিউ অ্যাপয়েন্টমেন্টের একটি সংক্ষিপ্ত তালিকা সহ ক্যালেন্ডারের পরিপূরক।",
       "appFocusText": "ARGVUS Focus আপনাকে সরাসরি আপনার ডেস্কটপ থেকে উপলব্ধ ফোকাস সেশন এবং বিরতি সহ টাস্কে থাকতে সাহায্য করে৷",
       "appClockText": "ARGVUS Clock একটি ঘড়ি এবং টাইমারকে একটি নেটিভ টুলে নিয়ে আসে, যাতে আপনি আপনার ওয়ার্কফ্লো না রেখে সময় ট্র্যাক করতে পারেন৷",
-      "appDefaultAppsText": "ARGVUS Control Center es el centro de configuración nativo de ARGVUS. Apps establece las aplicaciones predeterminadas y Fonts aplica la tipografía a GTK/Nautilus, Rofi, Waybar, Quickshell, Hyprland, la pantalla de bloqueo y las aplicaciones oficiales.",
+      "appMorphingText": "এই QML প্যানেলটি মরফিং অ্যানিমেশনের মাধ্যমে Quickshell টাস্কবার থেকে প্রসারিত হয়।",
+      "appWallpapersText": "থিমের সংগ্রহ থেকে ওয়ালপেপার বেছে নিন বা স্থানীয় ছবি ব্যবহার করুন।",
+      "appDefaultAppsText": "ARGVUS Control Center es el centro de configuración nativo de ARGVUS. Apps establece las aplicaciones predeterminadas y Fonts aplica la tipografía a GTK/Nautilus, Rofi, Quickshell, Hyprland, la pantalla de bloqueo y las aplicaciones oficiales.",
       "controlCenterFeatures": [
         {
           "title": "চেহারা",
@@ -4977,7 +5018,10 @@
       "themesCustomTitle": "নিজের থিম তৈরি ও ইনস্টল করুন",
       "themesCustomText": "skeleton দিয়ে থিম তৈরি করে Git সার্ভারে প্রকাশ করুন এবং ARGVUS-এ ইনস্টল করুন। থিমগুলো কন্ট্রোল সেন্টারের Custom themes-এ দেখা যাবে।",
       "themesCustomSkeleton": "থিম তৈরি করুন →",
-      "themesCustomGuide": "থিম ইনস্টল করার উপায় →"
+      "themesCustomGuide": "থিম ইনস্টল করার উপায় →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "পিন করা ও চলমান অ্যাপের জন্য ডক, যেখানে উইন্ডো নির্দেশক এবং আইকন বড় করার সুবিধা রয়েছে। এর অবস্থান ও আচরণ কাস্টমাইজ করা যায়। Dock শুধু Floating Windows মোডেই কাজ করে।"
     },
     "about": {
       "htmlLang": "bn-BD",
@@ -5118,8 +5162,8 @@
     "landing": {
       "htmlLang": "id-ID",
       "title": "ARGVUS — Desktop Wayland modular untuk Arch Linux",
-      "description": "ARGVUS adalah desktop Hyprland dan Wayland lengkap dengan perangkat yang dapat dilepas ARGVUS, Waybar, tema bawaan, dan paket Arch Linux yang ditandatangani.",
-      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, lingkungan desktop, perangkat yang dapat dilepas argvus, waybar, desktop linux, repositori pacman",
+      "description": "ARGVUS adalah desktop Hyprland dan Wayland lengkap dengan perangkat yang dapat dilepas ARGVUS, Quickshell, tema bawaan, dan paket Arch Linux yang ditandatangani.",
+      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, lingkungan desktop, perangkat yang dapat dilepas argvus, desktop linux, repositori pacman",
       "navAria": "Navigasi utama",
       "navMenu": "Tidak bisa",
       "navDocs": "Dokumentasi",
@@ -5147,7 +5191,7 @@
       "themeSystem": "Sistem",
       "heroTitle1": "Lingkungan desktop modular dan siap digunakan.",
       "heroAccent": "Berfokus pada Hyprland.",
-      "heroLead": "Lebih dari sekadar file titik: sesi yang dipantau, shell Quickshell, taskbar Waybar, pengaturan asli dan tema resmi - terintegrasi, ringan dan dikemas untuk Arch Linux. Dibuat untuk pengembang, tanpa bloatware.",
+      "heroLead": "Lebih dari sekadar file titik: sesi yang dipantau, shell QML, taskbar Quickshell, pengaturan asli dan tema resmi - terintegrasi, ringan dan dikemas untuk Arch Linux. Dibuat untuk pengembang, tanpa bloatware.",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "Instal sekarang",
       "btnDocs": "Dokumentasi",
@@ -5171,29 +5215,29 @@
       "componentsSubtitle": "ARGVUS memecah pengalaman menjadi paket resmi yang lebih kecil, semuanya telah dikonfigurasikan sebelumnya dan dikoordinasikan oleh metapackage argvus.",
       "componentDesc": {
         "hyprland": "Komposer Wayland yang menghidupkan ARGVUS: ubin, ruang kerja, animasi yang lancar, dan keybind lengkap.",
-        "waybar": "Bilah status dengan modul sistem, media, jaringan, penyimpanan, dan pintasan.",
         "quickshell": "Sidebar sistem QML dengan cuaca, jaringan, kalender, kecerahan, volume, dan notifikasi.",
         "rofi": "Peluncur aplikasi, peluncur jendela, dan menu, semuanya dengan tema terpadu.",
         "superfile": "Manajer file TUI yang cepat dan dapat dikonfigurasi sepenuhnya dengan kombinasi tombol khusus.",
         "btop": "Monitor sistem dengan CPU, memori, jaringan, dan proses secara real time.",
         "hyprlock": "Layar kunci terintegrasi dengan ekosistem Hyprland dan tema yang disinkronkan.",
-        "storage": "Modul penyimpanan yang dapat dilepas dari karat untuk bilah Waybar."
+        "storage": "Modul penyimpanan yang dapat dilepas dari karat untuk bilah Quickshell."
       },
       "keyLabels": [
         "Pratinjau",
         "Komponen",
         "Bilah tugas",
+        "Dock",
         "Modus Jendela",
         "Aplikasi",
         "Agen AI",
         "Topik"
       ],
       "keysAria": "Navigasi Bagian",
-      "waybarEyebrow": "Bilah tugas",
-      "waybarTitle": "Bilah status di bagian atas atau bawah",
-      "waybarSubtitle": "Bilah utama ARGVUS menggabungkan navigasi, media, status sistem, dan aplikasi asli, dan dapat diposisikan di bagian atas atau bawah layar dengan klik atau pintasan. Posisi tersebut diingat sepanjang sesi.",
-      "waybarIntro": "Dibangun pada Waybar, bilah ini mengelompokkan kontrol sehari-hari di satu tempat, dengan tampilan dan nuansa terpadu di setiap tema:",
-      "waybarFeatures": [
+      "taskbarEyebrow": "Bilah tugas",
+      "taskbarTitle": "Bilah status di bagian atas atau bawah",
+      "taskbarSubtitle": "Bilah utama ARGVUS menggabungkan navigasi, media, status sistem, dan aplikasi asli, dan dapat diposisikan di bagian atas atau bawah layar dengan klik atau pintasan. Posisi tersebut diingat sepanjang sesi.",
+      "taskbarIntro": "Dibangun pada Quickshell, bilah ini mengelompokkan kontrol sehari-hari di satu tempat, dengan tampilan dan nuansa terpadu di setiap tema:",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "Posisi teratas/inferior menggunakan pintasan (SUPER + Alt + ↑/↓) atau sidebar."
@@ -5237,12 +5281,13 @@
       "appsEyebrow": "Aplikasi",
       "appsTitle": "Alat desktop asli",
       "appsSubtitle": "Selain konfigurasi lingkungan, ARGVUS mencakup aplikasi kepemilikan untuk alur kerja yang memerlukan integrasi lebih erat dengan bilah, dasbor, dan sesi.",
-      "appStorageText": "ARGVUS Perangkat yang Dapat Dilepas adalah aplikasi penyimpanan yang dapat dilepas milik ARGVUS. Mendeteksi perangkat, memperlihatkan tindakan cepat untuk memasang, melepas, dan mengeluarkan drive, dan memberi daya pada modul penyimpanan Waybar dengan pengalaman yang konsisten.",
+      "appStorageText": "ARGVUS Perangkat yang Dapat Dilepas adalah aplikasi penyimpanan yang dapat dilepas milik ARGVUS. Mendeteksi perangkat, memperlihatkan tindakan cepat untuk memasang, melepas, dan mengeluarkan drive, dan memberi daya pada modul penyimpanan Quickshell dengan pengalaman yang konsisten.",
       "appCalendarText": "Kalender bilah tugas ARGVUS adalah kalender asli yang digunakan oleh desktop. Ini menawarkan tampilan bulanan yang cepat, navigasi yang mudah, dan integrasi acara untuk memeriksa janji temu tanpa meninggalkan alur Wayland.",
-      "appCalendarEventsText": "Tampilan acara melengkapi kalender dengan daftar janji temu yang ringkas, menjaga tanggal-tanggal penting selalu dekat dalam ekosistem ARGVUS.",
       "appFocusText": "ARGVUS Focus membantu Anda tetap mengerjakan tugas dengan sesi fokus dan istirahat tersedia langsung dari desktop Anda.",
       "appClockText": "ARGVUS Clock menyatukan jam dan pengatur waktu menjadi satu alat asli, sehingga Anda dapat melacak waktu tanpa meninggalkan alur kerja Anda.",
-      "appDefaultAppsText": "ARGVUS Control Center adalah pusat konfigurasi asli untuk ARGVUS. Apps menyetel aplikasi default dan Fonts menerapkan font ke GTK/Nautilus, Rofi, Waybar, Quickshell, Hyprland, layar kunci, dan aplikasi resmi.",
+      "appMorphingText": "Panel QML ini mengembang dari bilah tugas Quickshell dengan animasi morphing.",
+      "appWallpapersText": "Pilih wallpaper dari koleksi tema atau gunakan berkas gambar lokal.",
+      "appDefaultAppsText": "ARGVUS Control Center adalah pusat konfigurasi asli untuk ARGVUS. Apps menyetel aplikasi default dan Fonts menerapkan font ke GTK/Nautilus, Rofi, Quickshell, Hyprland, layar kunci, dan aplikasi resmi.",
       "controlCenterFeatures": [
         {
           "title": "Penampilan",
@@ -5442,7 +5487,10 @@
       "themesCustomTitle": "Buat dan instal tema Anda sendiri",
       "themesCustomText": "Buat tema dengan skeleton, terbitkan di server Git, lalu instal di ARGVUS. Tema Anda muncul di Custom themes di Control Center.",
       "themesCustomSkeleton": "Buat tema →",
-      "themesCustomGuide": "Cara memasang tema →"
+      "themesCustomGuide": "Cara memasang tema →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "Dock untuk aplikasi yang disematkan dan sedang berjalan, dengan indikator jendela dan pembesaran ikon. Posisi dan perilakunya dapat disesuaikan. Dock hanya berfungsi dalam mode Floating Windows."
     },
     "about": {
       "htmlLang": "id-ID",
@@ -5583,8 +5631,8 @@
     "landing": {
       "htmlLang": "ur-PK",
       "title": "ARGVUS - Arch Linux کے لیے ماڈیولر Wayland ڈیسک ٹاپ",
-      "description": "ARGVUS ایک مکمل Hyprland اور Wayland ڈیسک ٹاپ ہے جس میں ہٹائی جانے والی ڈیوائسز ARGVUS، Waybar، بلٹ ان تھیمز اور دستخط شدہ Arch Linux پیکیجز ہیں۔",
-      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, entorno de escritorio, dispositivos extraíbles argvus, waybar, escritorio linux, repositorio pacman",
+      "description": "ARGVUS ایک مکمل Hyprland اور Wayland ڈیسک ٹاپ ہے جس میں ہٹائی جانے والی ڈیوائسز ARGVUS، Quickshell، بلٹ ان تھیمز اور دستخط شدہ Arch Linux پیکیجز ہیں۔",
+      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, entorno de escritorio, dispositivos extraíbles argvus, escritorio linux, repositorio pacman",
       "navAria": "مین نیویگیشن",
       "navMenu": "مینو",
       "navDocs": "دستاویزی",
@@ -5612,7 +5660,7 @@
       "themeSystem": "سسٹم",
       "heroTitle1": "ایک ماڈیولر، استعمال کے لیے تیار ڈیسک ٹاپ ماحول۔",
       "heroAccent": "Hyprland پر توجہ مرکوز کی۔",
-      "heroLead": "ڈاٹ فائلوں سے زیادہ: ایک مانیٹر شدہ سیشن، شیل Quickshell، ٹاسک بار Waybar، مقامی ترتیبات اور آفیشل تھیمز - مربوط، ہلکا پھلکا اور Arch Linux کے لیے پیک کیا گیا ہے۔ ڈویلپرز کے لیے بنایا گیا، کوئی بلوٹ ویئر نہیں۔",
+      "heroLead": "ڈاٹ فائلوں سے زیادہ: ایک مانیٹر شدہ سیشن، شیل Quickshell، ٹاسک بار Quickshell، مقامی ترتیبات اور آفیشل تھیمز - مربوط، ہلکا پھلکا اور Arch Linux کے لیے پیک کیا گیا ہے۔ ڈویلپرز کے لیے بنایا گیا، کوئی بلوٹ ویئر نہیں۔",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "ابھی انسٹال کریں۔",
       "btnDocs": "دستاویزی",
@@ -5636,29 +5684,29 @@
       "componentsSubtitle": "ARGVUS تجربے کو چھوٹے سرکاری پیکجوں میں تقسیم کرتا ہے، سبھی پہلے سے ترتیب شدہ اور argvus میٹا پیکج کے ذریعے مربوط ہیں۔",
       "componentDesc": {
         "hyprland": "Wayland کمپوزر جو ARGVUS کو زندہ کرتا ہے: ٹائلیں، ورک اسپیس، فلوڈ اینیمیشن، اور مکمل کی بائنڈز۔",
-        "waybar": "سسٹم، میڈیا، نیٹ ورک، اسٹوریج اور شارٹ کٹ ماڈیولز کے ساتھ اسٹیٹس بار۔",
         "quickshell": "سسٹم سائڈبار QML موسم، نیٹ ورک، کیلنڈر، چمک، والیوم اور اطلاعات کے ساتھ۔",
         "rofi": "ایپلیکیشن لانچر، ونڈو لانچر اور مینوز، سبھی متحد تھیمز کے ساتھ۔",
         "superfile": "سرشار کلیدی امتزاج کے ساتھ ایک تیز اور مکمل طور پر قابل ترتیب TUI فائل مینیجر۔",
         "btop": "اصل وقت میں CPU، میموری، نیٹ ورک اور عمل کے ساتھ سسٹم مانیٹر۔",
         "hyprlock": "لاک اسکرین کو Hyprland ایکو سسٹم اور ہم وقت ساز تھیم کے ساتھ مربوط کیا گیا ہے۔",
-        "storage": "Waybar بار کے لیے زنگ ہٹانے کے قابل اسٹوریج ماڈیول۔"
+        "storage": "Quickshell بار کے لیے زنگ ہٹانے کے قابل اسٹوریج ماڈیول۔"
       },
       "keyLabels": [
         "پیش نظارہ",
         "اجزاء",
         "ٹاسک بار",
+        "Dock",
         "ونڈو موڈ",
         "ایپلی کیشنز",
         "اے آئی ایجنٹس",
         "موضوعات"
       ],
       "keysAria": "سیکشن نیویگیشن",
-      "waybarEyebrow": "ٹاسک بار",
-      "waybarTitle": "اسٹیٹس بار اوپر یا نیچے",
-      "waybarSubtitle": "ARGVUS کا مرکزی بار نیویگیشن، میڈیا، سسٹم اسٹیٹس، اور مقامی ایپس کو یکجا کرتا ہے، اور اسے کلک یا شارٹ کٹ کے ساتھ اسکرین کے اوپر یا نیچے رکھا جا سکتا ہے۔ پوزیشن کو پورے سیشن میں یاد رکھا جاتا ہے۔",
-      "waybarIntro": "Waybar میں بنایا گیا، بار روزمرہ کے کنٹرولز کو ایک ہی جگہ پر گروپ کرتا ہے، ہر تھیم پر ایک متحد شکل اور احساس کے ساتھ:",
-      "waybarFeatures": [
+      "taskbarEyebrow": "ٹاسک بار",
+      "taskbarTitle": "اسٹیٹس بار اوپر یا نیچے",
+      "taskbarSubtitle": "ARGVUS کا مرکزی بار نیویگیشن، میڈیا، سسٹم اسٹیٹس، اور مقامی ایپس کو یکجا کرتا ہے، اور اسے کلک یا شارٹ کٹ کے ساتھ اسکرین کے اوپر یا نیچے رکھا جا سکتا ہے۔ پوزیشن کو پورے سیشن میں یاد رکھا جاتا ہے۔",
+      "taskbarIntro": "Quickshell میں بنایا گیا، بار روزمرہ کے کنٹرولز کو ایک ہی جگہ پر گروپ کرتا ہے، ہر تھیم پر ایک متحد شکل اور احساس کے ساتھ:",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "شارٹ کٹ (SUPER + Alt + ↑/↓) یا سائڈبار کا استعمال کرتے ہوئے ٹاپ پوزیشن/inferior۔"
@@ -5702,12 +5750,13 @@
       "appsEyebrow": "ایپلی کیشنز",
       "appsTitle": "مقامی ڈیسک ٹاپ ٹولز",
       "appsSubtitle": "ماحول کی ترتیب کے علاوہ، ARGVUS میں ورک فلو کے لیے ملکیتی ایپلی کیشنز شامل ہیں جنہیں بار، ڈیش بورڈ اور سیشن کے ساتھ سخت انضمام کی ضرورت ہے۔",
-      "appStorageText": "ARGVUS ہٹنے کے قابل آلات ARGVUS کی ہٹانے کے قابل اسٹوریج ایپلی کیشن ہے۔ آلات کا پتہ لگاتا ہے، ڈرائیوز کو ماؤنٹ کرنے، ان ماؤنٹ کرنے اور نکالنے کے لیے فوری کارروائیوں کو ظاہر کرتا ہے، اور مستقل تجربے کے ساتھ Waybar اسٹوریج ماڈیول کو طاقت دیتا ہے۔",
+      "appStorageText": "ARGVUS ہٹنے کے قابل آلات ARGVUS کی ہٹانے کے قابل اسٹوریج ایپلی کیشن ہے۔ آلات کا پتہ لگاتا ہے، ڈرائیوز کو ماؤنٹ کرنے، ان ماؤنٹ کرنے اور نکالنے کے لیے فوری کارروائیوں کو ظاہر کرتا ہے، اور مستقل تجربے کے ساتھ Quickshell اسٹوریج ماڈیول کو طاقت دیتا ہے۔",
       "appCalendarText": "ARGVUS ٹاسک بار کیلنڈر وہ مقامی کیلنڈر ہے جو ڈیسک ٹاپ کے ذریعے استعمال کیا جاتا ہے۔ یہ Wayland کے بہاؤ کو چھوڑے بغیر ملاقاتوں کو چیک کرنے کے لیے ایک فوری ماہانہ منظر، آسان نیویگیشن، اور ایونٹ کا انضمام پیش کرتا ہے۔",
-      "appCalendarEventsText": "واقعات کا نظارہ کیلنڈر کو اپوائنٹمنٹس کی ایک کمپیکٹ فہرست کے ساتھ مکمل کرتا ہے، اہم تاریخوں کو ARGVUS ماحولیاتی نظام کے قریب رکھتے ہوئے۔",
       "appFocusText": "ARGVUS Focus آپ کو آپ کے ڈیسک ٹاپ سے ہی دستیاب فوکس سیشنز اور وقفوں کے ساتھ کام پر رہنے میں مدد کرتا ہے۔",
       "appClockText": "ARGVUS Clock گھڑی اور ٹائمرز کو ایک مقامی ٹول میں ایک ساتھ لاتا ہے، تاکہ آپ اپنے ورک فلو کو چھوڑے بغیر وقت کو ٹریک کر سکیں۔",
-      "appDefaultAppsText": "ARGVUS Control Center es el centro de configuración nativo de ARGVUS. Apps establece las aplicaciones predeterminadas y Fonts aplica la tipografía a GTK/Nautilus, Rofi, Waybar, Quickshell, Hyprland, la pantalla de bloqueo y las aplicaciones oficiales.",
+      "appMorphingText": "یہ QML پینل مورفنگ اینیمیشن کے ساتھ Quickshell کی ٹاسک بار سے پھیل کر کھلتا ہے۔",
+      "appWallpapersText": "تھیم کے مجموعوں سے وال پیپر منتخب کریں یا مقامی تصویری فائل استعمال کریں۔",
+      "appDefaultAppsText": "ARGVUS Control Center es el centro de configuración nativo de ARGVUS. Apps establece las aplicaciones predeterminadas y Fonts aplica la tipografía a GTK/Nautilus, Rofi, Quickshell, Hyprland, la pantalla de bloqueo y las aplicaciones oficiales.",
       "controlCenterFeatures": [
         {
           "title": "ظاہری شکل",
@@ -5907,7 +5956,10 @@
       "themesCustomTitle": "اپنے تھیم بنائیں اور انسٹال کریں",
       "themesCustomText": "skeleton سے تھیم بنائیں، اسے Git سرور پر شائع کریں اور ARGVUS میں انسٹال کریں۔ آپ کے تھیم کنٹرول سینٹر کے Custom themes میں نظر آئیں گے۔",
       "themesCustomSkeleton": "تھیم بنائیں →",
-      "themesCustomGuide": "تھیم انسٹال کرنے کا طریقہ →"
+      "themesCustomGuide": "تھیم انسٹال کرنے کا طریقہ →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "پن کیے گئے اور چلنے والے ایپس کے لیے ڈاک، جس میں ونڈو اشارے اور آئیکن بڑا کرنے کی سہولت ہے۔ اس کی جگہ اور رویہ حسبِ ضرورت بدلے جا سکتے ہیں۔ Dock صرف Floating Windows موڈ میں کام کرتا ہے۔"
     },
     "about": {
       "htmlLang": "ur-PK",
@@ -6048,8 +6100,8 @@
     "landing": {
       "htmlLang": "vi-VN",
       "title": "ARGVUS — Desktop Wayland mô-đun cho Arch Linux",
-      "description": "ARGVUS là máy tính để bàn Hyprland và Wayland đầy đủ với các thiết bị di động ARGVUS, Waybar, các chủ đề tích hợp sẵn và các gói Arch Linux đã ký.",
-      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, môi trường máy tính để bàn, thiết bị di động argvus, waybar, máy tính để bàn linux, kho lưu trữ pacman",
+      "description": "ARGVUS là máy tính để bàn Hyprland và Wayland đầy đủ với các thiết bị di động ARGVUS, Quickshell, các chủ đề tích hợp sẵn và các gói Arch Linux đã ký.",
+      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, môi trường máy tính để bàn, thiết bị di động argvus, máy tính để bàn linux, kho lưu trữ pacman",
       "navAria": "Điều hướng chính",
       "navMenu": "Thực đơn",
       "navDocs": "Tài liệu",
@@ -6077,7 +6129,7 @@
       "themeSystem": "Hệ thống",
       "heroTitle1": "Một môi trường máy tính để bàn dạng mô-đun, sẵn sàng sử dụng.",
       "heroAccent": "Tập trung vào Hyprland.",
-      "heroLead": "Hơn cả tệp dấu chấm: phiên được giám sát, shell Quickshell, thanh tác vụ Waybar, cài đặt gốc và chủ đề chính thức - được tích hợp, gọn nhẹ và được đóng gói cho Arch Linux. Được xây dựng cho các nhà phát triển, không có bloatware.",
+      "heroLead": "Hơn cả tệp dấu chấm: phiên được giám sát, shell QML, thanh tác vụ Quickshell, cài đặt gốc và chủ đề chính thức - được tích hợp, gọn nhẹ và được đóng gói cho Arch Linux. Được xây dựng cho các nhà phát triển, không có bloatware.",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "Cài đặt ngay bây giờ",
       "btnDocs": "Tài liệu",
@@ -6101,29 +6153,29 @@
       "componentsSubtitle": "ARGVUS chia trải nghiệm thành các gói chính thức nhỏ hơn, tất cả đều được siêu dữ liệu argvus định cấu hình sẵn và điều phối.",
       "componentDesc": {
         "hyprland": "Trình soạn thảo Wayland mang lại sức sống cho ARGVUS: ô xếp, không gian làm việc, hoạt ảnh mượt mà và tổ hợp phím đầy đủ.",
-        "waybar": "Thanh trạng thái với các mô-đun hệ thống, phương tiện, mạng, lưu trữ và phím tắt.",
         "quickshell": "Thanh bên hệ thống QML với thời tiết, mạng, lịch, độ sáng, âm lượng và thông báo.",
         "rofi": "Trình khởi chạy ứng dụng, trình khởi chạy cửa sổ và các menu, tất cả đều có chủ đề thống nhất.",
         "superfile": "Trình quản lý tệp TUI nhanh chóng và có thể định cấu hình đầy đủ với các tổ hợp phím chuyên dụng.",
         "btop": "Giám sát hệ thống với CPU, bộ nhớ, mạng và quy trình trong thời gian thực.",
         "hyprlock": "Màn hình khóa được tích hợp với hệ sinh thái Hyprland và chủ đề được đồng bộ hóa.",
-        "storage": "Mô-đun lưu trữ có thể tháo rời rỉ sét dành cho thanh Waybar."
+        "storage": "Mô-đun lưu trữ có thể tháo rời rỉ sét dành cho thanh Quickshell."
       },
       "keyLabels": [
         "Xem trước",
         "Linh kiện",
         "Thanh tác vụ",
+        "Dock",
         "Chế độ cửa sổ",
         "Ứng dụng",
         "Đại lý AI",
         "chủ đề"
       ],
       "keysAria": "Điều hướng phần",
-      "waybarEyebrow": "Thanh tác vụ",
-      "waybarTitle": "Thanh trạng thái ở trên cùng hoặc dưới cùng",
-      "waybarSubtitle": "Thanh chính của ARGVUS kết hợp điều hướng, phương tiện, trạng thái hệ thống và ứng dụng gốc, đồng thời có thể được định vị ở đầu hoặc cuối màn hình bằng một cú nhấp chuột hoặc phím tắt. Vị trí được ghi nhớ trong suốt các phiên.",
-      "waybarIntro": "Được tích hợp trong Waybar, thanh nhóm các điều khiển hàng ngày vào một nơi, với giao diện thống nhất cho từng chủ đề:",
-      "waybarFeatures": [
+      "taskbarEyebrow": "Thanh tác vụ",
+      "taskbarTitle": "Thanh trạng thái ở trên cùng hoặc dưới cùng",
+      "taskbarSubtitle": "Thanh chính của ARGVUS kết hợp điều hướng, phương tiện, trạng thái hệ thống và ứng dụng gốc, đồng thời có thể được định vị ở đầu hoặc cuối màn hình bằng một cú nhấp chuột hoặc phím tắt. Vị trí được ghi nhớ trong suốt các phiên.",
+      "taskbarIntro": "Được tích hợp trong Quickshell, thanh nhóm các điều khiển hàng ngày vào một nơi, với giao diện thống nhất cho từng chủ đề:",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "Vị trí trên cùng/inferior sử dụng phím tắt (SUPER + Alt + ↑/↓) hoặc thanh bên."
@@ -6167,12 +6219,13 @@
       "appsEyebrow": "Ứng dụng",
       "appsTitle": "Công cụ máy tính để bàn gốc",
       "appsSubtitle": "Ngoài cấu hình môi trường, ARGVUS còn bao gồm các ứng dụng độc quyền dành cho quy trình công việc cần tích hợp chặt chẽ hơn với thanh, trang tổng quan và phiên.",
-      "appStorageText": "ARGVUS Thiết bị di động là ứng dụng lưu trữ di động của ARGVUS. Phát hiện thiết bị, thực hiện các hành động nhanh chóng để gắn, ngắt kết nối và tháo ổ đĩa, đồng thời cấp nguồn cho mô-đun lưu trữ Waybar với trải nghiệm nhất quán.",
+      "appStorageText": "ARGVUS Thiết bị di động là ứng dụng lưu trữ di động của ARGVUS. Phát hiện thiết bị, thực hiện các hành động nhanh chóng để gắn, ngắt kết nối và tháo ổ đĩa, đồng thời cấp nguồn cho mô-đun lưu trữ Quickshell với trải nghiệm nhất quán.",
       "appCalendarText": "Lịch trên thanh tác vụ ARGVUS là lịch gốc được máy tính để bàn sử dụng. Nó cung cấp chế độ xem nhanh hàng tháng, điều hướng dễ dàng và tích hợp sự kiện để kiểm tra các cuộc hẹn mà không cần rời khỏi luồng Wayland.",
-      "appCalendarEventsText": "Chế độ xem sự kiện bổ sung cho lịch bằng một danh sách nhỏ gọn các cuộc hẹn, giúp lưu giữ những ngày quan trọng trong hệ sinh thái ARGVUS.",
       "appFocusText": "ARGVUS Focus giúp bạn tập trung vào công việc với các phiên tập trung và giờ giải lao có sẵn ngay từ máy tính để bàn của bạn.",
       "appClockText": "ARGVUS Clock tập hợp đồng hồ và bộ hẹn giờ vào một công cụ gốc để bạn có thể theo dõi thời gian mà không cần rời khỏi quy trình làm việc của mình.",
-      "appDefaultAppsText": "ARGVUS Control Center là trung tâm cấu hình gốc của ARGVUS. Apps đặt các ứng dụng mặc định và Fonts áp dụng phông chữ cho GTK/Nautilus, Rofi, Waybar, Quickshell, Hyprland, màn hình khóa và các ứng dụng chính thức.",
+      "appMorphingText": "Bảng QML này mở rộng từ thanh tác vụ Quickshell bằng hiệu ứng biến hình.",
+      "appWallpapersText": "Chọn hình nền từ bộ sưu tập của các chủ đề hoặc dùng tệp ảnh trên máy.",
+      "appDefaultAppsText": "ARGVUS Control Center là trung tâm cấu hình gốc của ARGVUS. Apps đặt các ứng dụng mặc định và Fonts áp dụng phông chữ cho GTK/Nautilus, Rofi, Quickshell, Hyprland, màn hình khóa và các ứng dụng chính thức.",
       "controlCenterFeatures": [
         {
           "title": "Vẻ bề ngoài",
@@ -6372,7 +6425,10 @@
       "themesCustomTitle": "Tạo và cài đặt giao diện của riêng bạn",
       "themesCustomText": "Tạo giao diện bằng skeleton, công bố trên máy chủ Git và cài vào ARGVUS. Giao diện của bạn xuất hiện trong Custom themes của Control Center.",
       "themesCustomSkeleton": "Tạo giao diện →",
-      "themesCustomGuide": "Cách cài giao diện →"
+      "themesCustomGuide": "Cách cài giao diện →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "Dock dành cho ứng dụng đã ghim và đang chạy, có chỉ báo cửa sổ và hiệu ứng phóng to biểu tượng. Có thể tùy chỉnh vị trí và cách hoạt động. Dock chỉ hoạt động ở chế độ Floating Windows."
     },
     "about": {
       "htmlLang": "vi-VN",
@@ -6513,8 +6569,8 @@
     "landing": {
       "htmlLang": "tr-TR",
       "title": "ARGVUS — Arch Linux için modüler Wayland masaüstü",
-      "description": "ARGVUS, çıkarılabilir cihazlara ARGVUS, Waybar, yerleşik temalara ve imzalı Arch Linux paketlere sahip tam bir Hyprland ve Wayland masaüstü bilgisayardır.",
-      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, masaüstü ortamı, çıkarılabilir cihazlar argvus, waybar, linux masaüstü, veri havuzu pacman",
+      "description": "ARGVUS, çıkarılabilir cihazlara ARGVUS, Quickshell, yerleşik temalara ve imzalı Arch Linux paketlere sahip tam bir Hyprland ve Wayland masaüstü bilgisayardır.",
+      "keywords": "argvus, argvus linux, hyprland, wayland, arch linux, masaüstü ortamı, çıkarılabilir cihazlar argvus, linux masaüstü, veri havuzu pacman",
       "navAria": "Ana gezinme",
       "navMenu": "Menü",
       "navDocs": "Dokümantasyon",
@@ -6542,7 +6598,7 @@
       "themeSystem": "Sistem",
       "heroTitle1": "Modüler, kullanıma hazır bir masaüstü ortamı.",
       "heroAccent": "Hyprland'ye odaklanıldı.",
-      "heroLead": "Nokta dosyalarından daha fazlası: izlenen bir oturum, kabuk Quickshell, görev çubuğu Waybar, yerel ayarlar ve resmi temalar - entegre, hafif ve Arch Linux için paketlenmiş. Geliştiriciler için tasarlandı, bloatware yok.",
+      "heroLead": "Nokta dosyalarından daha fazlası: izlenen bir oturum, kabuk QML, görev çubuğu Quickshell, yerel ayarlar ve resmi temalar - entegre, hafif ve Arch Linux için paketlenmiş. Geliştiriciler için tasarlandı, bloatware yok.",
       "versionBadge": "ARGVUS v${version}",
       "btnInstall": "Şimdi yükle",
       "btnDocs": "Dokümantasyon",
@@ -6566,29 +6622,29 @@
       "componentsSubtitle": "ARGVUS, deneyimi tamamı argvus meta paketi tarafından önceden yapılandırılmış ve koordine edilmiş daha küçük resmi paketlere böler.",
       "componentDesc": {
         "hyprland": "ARGVUS'a hayat veren Wayland oluşturucu: parçalar, çalışma alanları, akıcı animasyonlar ve tam tuş bağlantıları.",
-        "waybar": "Sistem, medya, ağ, depolama ve kısayol modüllerini içeren durum çubuğu.",
         "quickshell": "Hava durumu, ağ, takvim, parlaklık, ses seviyesi ve bildirimleri içeren sistem kenar çubuğu QML.",
         "rofi": "Uygulama başlatıcı, pencere başlatıcı ve menülerin tümü birleştirilmiş temalara sahiptir.",
         "superfile": "Özel tuş kombinasyonlarına sahip, hızlı ve tamamen yapılandırılabilir bir TUI dosya yöneticisi.",
         "btop": "Gerçek zamanlı olarak CPU, bellek, ağ ve işlemlerle sistem monitörü.",
         "hyprlock": "Hyprland ekosistemi ve senkronize bir temayla entegre kilit ekranı.",
-        "storage": "Waybar çubuğu için Rust çıkarılabilir depolama modülü."
+        "storage": "Quickshell çubuğu için Rust çıkarılabilir depolama modülü."
       },
       "keyLabels": [
         "Önizlemeler",
         "Bileşenler",
         "Görev çubuğu",
+        "Dock",
         "Pencere Modu",
         "Uygulamalar",
         "Yapay Zeka Aracıları",
         "Konular"
       ],
       "keysAria": "Bölüm Gezinmesi",
-      "waybarEyebrow": "Görev çubuğu",
-      "waybarTitle": "Üstte veya altta durum çubuğu",
-      "waybarSubtitle": "ARGVUS'nin ana çubuğu navigasyonu, medyayı, sistem durumunu ve yerel uygulamaları birleştirir ve bir tıklama veya kısayol ile ekranın üstüne veya altına yerleştirilebilir. Pozisyon seanslar boyunca hatırlanır.",
-      "waybarIntro": "Waybar yerleşik çubuk, her temada birleşik bir görünüm ve his sunarak günlük kontrolleri tek bir yerde gruplandırır:",
-      "waybarFeatures": [
+      "taskbarEyebrow": "Görev çubuğu",
+      "taskbarTitle": "Üstte veya altta durum çubuğu",
+      "taskbarSubtitle": "ARGVUS'nin ana çubuğu navigasyonu, medyayı, sistem durumunu ve yerel uygulamaları birleştirir ve bir tıklama veya kısayol ile ekranın üstüne veya altına yerleştirilebilir. Pozisyon seanslar boyunca hatırlanır.",
+      "taskbarIntro": "Quickshell yerleşik çubuk, her temada birleşik bir görünüm ve his sunarak günlük kontrolleri tek bir yerde gruplandırır:",
+      "taskbarFeatures": [
         {
           "icon": "fa-solid fa-star",
           "text": "Kısayolu (SUPER + Alt + ↑/↓)) veya kenar çubuğunu kullanarak üst konum/inferior."
@@ -6632,12 +6688,13 @@
       "appsEyebrow": "Uygulamalar",
       "appsTitle": "Yerel masaüstü araçları",
       "appsSubtitle": "ARGVUS, ortam yapılandırmasının ötesinde çubuk, kontrol paneli ve oturumla daha sıkı entegrasyon gerektiren iş akışlarına yönelik özel uygulamalar içerir.",
-      "appStorageText": "ARGVUS Çıkarılabilir Cihazlar, ARGVUS'nin çıkarılabilir depolama uygulamasıdır. Cihazları algılar, sürücüleri takmak, çıkarmak ve çıkarmak için hızlı işlemleri ortaya çıkarır ve Waybar depolama modülüne tutarlı bir deneyim sağlar.",
+      "appStorageText": "ARGVUS Çıkarılabilir Cihazlar, ARGVUS'nin çıkarılabilir depolama uygulamasıdır. Cihazları algılar, sürücüleri takmak, çıkarmak ve çıkarmak için hızlı işlemleri ortaya çıkarır ve Quickshell depolama modülüne tutarlı bir deneyim sağlar.",
       "appCalendarText": "ARGVUS görev çubuğu takvimi, masaüstü tarafından kullanılan yerel takvimdir. Wayland akışından ayrılmadan randevuları kontrol etmek için hızlı bir aylık görünüm, kolay gezinme ve etkinlik entegrasyonu sunar.",
-      "appCalendarEventsText": "Etkinlikler görünümü, takvimi kısa bir randevu listesiyle tamamlayarak önemli tarihleri ​​ARGVUS ekosisteminde elinizin altında tutar.",
       "appFocusText": "ARGVUS Focus, doğrudan masaüstünüzden erişilebilen odaklanma oturumları ve molalarla göreve devam etmenize yardımcı olur.",
       "appClockText": "ARGVUS Clock, saati ve zamanlayıcıları tek bir yerel araçta bir araya getirir; böylece iş akışınızdan ayrılmadan zamanı takip edebilirsiniz.",
-      "appDefaultAppsText": "ARGVUS Control Center, ARGVUS için yerel yapılandırma merkezidir. Apps varsayılan uygulamaları ayarlar ve Fonts yazı tiplerini GTK/Nautilus, Rofi, Waybar, Quickshell, Hyprland, kilit ekranına ve resmi uygulamalara uygular.",
+      "appMorphingText": "Bu QML paneli, biçim değiştirme animasyonuyla Quickshell görev çubuğundan açılır.",
+      "appWallpapersText": "Tema koleksiyonlarından bir duvar kâğıdı seçin veya yerel bir görsel dosyası kullanın.",
+      "appDefaultAppsText": "ARGVUS Control Center, ARGVUS için yerel yapılandırma merkezidir. Apps varsayılan uygulamaları ayarlar ve Fonts yazı tiplerini GTK/Nautilus, Rofi, Quickshell, Hyprland, kilit ekranına ve resmi uygulamalara uygular.",
       "controlCenterFeatures": [
         {
           "title": "Dış görünüş",
@@ -6837,7 +6894,10 @@
       "themesCustomTitle": "Kendi temalarınızı oluşturun ve yükleyin",
       "themesCustomText": "Skeleton ile bir tema oluşturun, Git sunucusunda yayınlayın ve ARGVUS’a yükleyin. Temalarınız Kontrol Merkezi’nde Custom themes altında görünür.",
       "themesCustomSkeleton": "Tema oluştur →",
-      "themesCustomGuide": "Tema yükleme rehberi →"
+      "themesCustomGuide": "Tema yükleme rehberi →",
+      "dockEyebrow": "Dock",
+      "dockTitle": "ARGVUS Dock",
+      "dockDescription": "Sabitlenen ve çalışan uygulamalar için pencere göstergeleri ve simge büyütme özellikli dock. Konumu ve davranışı özelleştirilebilir. Dock yalnızca Floating Windows modunda çalışır."
     },
     "about": {
       "htmlLang": "tr-TR",
