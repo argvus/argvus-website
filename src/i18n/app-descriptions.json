@@ -1,0 +1,74 @@
+{
+  "en": {
+    "launcher": "Search apps, windows, settings, files and more from one keyboard-friendly launcher. Choose Classic, Windowed Grid or Fullscreen Grid.",
+    "password": "Generate random passwords, word-based passwords or PINs. Customize the result and copy it using the GTK or terminal interface."
+  },
+  "pt-br": {
+    "launcher": "Pesquise aplicativos, janelas, configurações, arquivos e muito mais em um lançador prático para teclado. Escolha entre Clássico, Grade em janela ou Grade em tela cheia.",
+    "password": "Gere senhas aleatórias, senhas com palavras ou PINs. Personalize o resultado e copie-o pela interface GTK ou pelo terminal."
+  },
+  "pt-pt": {
+    "launcher": "Pesquise aplicações, janelas, definições, ficheiros e muito mais num lançador adaptado ao teclado. Escolha Clássico, Grelha em janela ou Grelha em ecrã inteiro.",
+    "password": "Gere palavras-passe aleatórias, compostas por palavras ou PINs. Personalize e copie o resultado na interface GTK ou no terminal."
+  },
+  "es": {
+    "launcher": "Busca aplicaciones, ventanas, ajustes, archivos y más desde un lanzador accesible por teclado. Elige entre Clásico, cuadrícula en ventana o pantalla completa.",
+    "password": "Genera contraseñas aleatorias, basadas en palabras o PIN. Personaliza y copia el resultado desde GTK o la terminal."
+  },
+  "fr": {
+    "launcher": "Recherchez applications, fenêtres, réglages et fichiers au clavier. Choisissez le mode classique, la grille en fenêtre ou en plein écran.",
+    "password": "Générez des mots de passe aléatoires, des phrases ou des codes PIN. Personnalisez et copiez le résultat depuis GTK ou le terminal."
+  },
+  "it": {
+    "launcher": "Cerca applicazioni, finestre, impostazioni e file con un launcher utilizzabile da tastiera. Scegli tra modalità classica, griglia in finestra o a schermo intero.",
+    "password": "Genera password casuali, basate su parole o PIN. Personalizza e copia il risultato tramite GTK o il terminale."
+  },
+  "de": {
+    "launcher": "Durchsuche Apps, Fenster, Einstellungen und Dateien mit der Tastatur. Wähle zwischen klassischer Ansicht, Fensterraster und Vollbildraster.",
+    "password": "Erzeuge zufällige Passwörter, Wortpasswörter oder PINs. Passe das Ergebnis an und kopiere es über GTK oder das Terminal."
+  },
+  "zh": {
+    "launcher": "通过键盘搜索应用、窗口、设置和文件。可选择经典、窗口网格或全屏网格模式。",
+    "password": "生成随机密码、单词密码或 PIN。在 GTK 或终端界面中自定义并复制结果。"
+  },
+  "ja": {
+    "launcher": "キーボードでアプリ、ウィンドウ、設定、ファイルなどを検索。クラシック、ウィンドウグリッド、全画面グリッドから選べます。",
+    "password": "ランダムなパスワード、単語を使ったパスワード、PINを生成。GTKまたは端末でカスタマイズしてコピーできます。"
+  },
+  "ko": {
+    "launcher": "키보드로 앱, 창, 설정, 파일 등을 검색하세요. 클래식, 창 그리드 또는 전체 화면 그리드를 선택할 수 있습니다.",
+    "password": "무작위 암호, 단어 기반 암호 또는 PIN을 생성합니다. GTK나 터미널에서 결과를 설정하고 복사하세요."
+  },
+  "ru": {
+    "launcher": "Ищите приложения, окна, настройки и файлы с клавиатуры. Выберите классический режим, сетку в окне или на весь экран.",
+    "password": "Создавайте случайные пароли, пароли из слов и PIN-коды. Настраивайте и копируйте результат в GTK или терминале."
+  },
+  "hi": {
+    "launcher": "कीबोर्ड से ऐप, विंडो, सेटिंग और फ़ाइलें खोजें। क्लासिक, विंडो ग्रिड या फ़ुलस्क्रीन ग्रिड चुनें।",
+    "password": "यादृच्छिक पासवर्ड, शब्दों से बने पासवर्ड या PIN बनाएँ। GTK या टर्मिनल में परिणाम अनुकूलित करके कॉपी करें।"
+  },
+  "ar": {
+    "launcher": "ابحث عن التطبيقات والنوافذ والإعدادات والملفات باستخدام لوحة المفاتيح. اختر العرض التقليدي أو الشبكة في نافذة أو ملء الشاشة.",
+    "password": "أنشئ كلمات مرور عشوائية أو من كلمات أو رموز PIN. خصص النتيجة وانسخها عبر GTK أو الطرفية."
+  },
+  "bn": {
+    "launcher": "কীবোর্ড দিয়ে অ্যাপ, উইন্ডো, সেটিংস ও ফাইল খুঁজুন। ক্লাসিক, উইন্ডো গ্রিড বা পূর্ণপর্দার গ্রিড বেছে নিন।",
+    "password": "এলোমেলো পাসওয়ার্ড, শব্দভিত্তিক পাসওয়ার্ড বা PIN তৈরি করুন। GTK বা টার্মিনালে ফলাফল কাস্টমাইজ ও কপি করুন।"
+  },
+  "id": {
+    "launcher": "Cari aplikasi, jendela, pengaturan, dan berkas dengan keyboard. Pilih tampilan Klasik, Kisi Berjendela, atau Kisi Layar Penuh.",
+    "password": "Buat kata sandi acak, berbasis kata, atau PIN. Sesuaikan dan salin hasilnya melalui GTK atau terminal."
+  },
+  "ur": {
+    "launcher": "کی بورڈ سے ایپس، ونڈوز، ترتیبات اور فائلیں تلاش کریں۔ کلاسک، ونڈو گرڈ یا فل سکرین گرڈ منتخب کریں۔",
+    "password": "بے ترتیب پاس ورڈ، الفاظ پر مبنی پاس ورڈ یا PIN بنائیں۔ GTK یا ٹرمینل میں نتیجہ تبدیل اور کاپی کریں۔"
+  },
+  "vi": {
+    "launcher": "Tìm ứng dụng, cửa sổ, cài đặt và tệp bằng bàn phím. Chọn chế độ cổ điển, lưới trong cửa sổ hoặc toàn màn hình.",
+    "password": "Tạo mật khẩu ngẫu nhiên, mật khẩu từ các từ hoặc mã PIN. Tùy chỉnh và sao chép kết quả qua GTK hoặc terminal."
+  },
+  "tr": {
+    "launcher": "Klavye ile uygulamaları, pencereleri, ayarları ve dosyaları arayın. Klasik, pencereli ızgara veya tam ekran ızgara görünümünü seçin.",
+    "password": "Rastgele parolalar, sözcük tabanlı parolalar veya PIN oluşturun. Sonucu GTK ya da terminal üzerinden özelleştirip kopyalayın."
+  }
+}

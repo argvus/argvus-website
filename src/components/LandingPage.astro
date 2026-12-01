@@ -1,5 +1,11 @@
 ---
 import { Image, getImage } from 'astro:assets'
+import argvusLauncherFullscreenImage from '../images/apps/argvus-launcher-fullscreen.png'
+import argvusLauncherGridImage from '../images/apps/argvus-launcher-grid.png'
+import argvusLauncherListImage from '../images/apps/argvus-launcher-list.png'
+import argvusPasswordGtkImage from '../images/apps/argvus-password-generator-gtk.png'
+import argvusPasswordTuiImage from '../images/apps/argvus-password-generator-tui.png'
+import appDescriptions from '../i18n/app-descriptions.json'
 import argvusCalendarImage from '../images/apps/argvus-calendar.png'
 import argvusCalendarEventsImage from '../images/apps/argvus-calendar-events.png'
 import argvusRemovableDevicesTaskbarImage from '../images/apps/argvus-removable-devices-taskbar.png'
@@ -640,6 +646,27 @@ const themes = [
 ]
 
 const apps = [
+  {
+    name: 'ARGVUS Launcher',
+    command: 'launcher',
+    alt: 'ARGVUS Launcher',
+    text: appDescriptions[lang].launcher,
+    carousel: [
+      { image: argvusLauncherGridImage, alt: 'ARGVUS Launcher — Windowed Grid' },
+      { image: argvusLauncherFullscreenImage, alt: 'ARGVUS Launcher — Fullscreen Grid' },
+      { image: argvusLauncherListImage, alt: 'ARGVUS Launcher — Classic' },
+    ],
+  },
+  {
+    name: 'ARGVUS Password Generator',
+    command: 'password-generator',
+    alt: 'ARGVUS Password Generator',
+    text: appDescriptions[lang].password,
+    carousel: [
+      { image: argvusPasswordGtkImage, alt: 'ARGVUS Password Generator — GTK' },
+      { image: argvusPasswordTuiImage, alt: 'ARGVUS Password Generator — TUI' },
+    ],
+  },
   {
     name: 'ARGVUS Removable Devices',
     command: 'removable-devices',
