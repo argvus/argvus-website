@@ -2176,6 +2176,9 @@ export const sidebarConfig = [
           "vi-VN": "Cảm biến nhiệt độ",
           "zh-CN": "温度传感器"
         }
+      },
+      {
+        "slug": "docs/components/argvus-web-apps"
       }
     ],
     "collapsed": true,

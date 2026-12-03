@@ -924,14 +924,6 @@ footer .brand-wordmark {
   height: auto;
 }
 
-.hero-img-light,
-:root[data-theme='light'] .hero-img-dark {
-  display: none;
-}
-
-:root[data-theme='light'] .hero-img-light {
-  display: block;
-}
 
 .hero-stack {
   display: flex;
