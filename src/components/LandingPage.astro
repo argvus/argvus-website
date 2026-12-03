@@ -203,6 +203,10 @@ const t = isPT
       ],
       aboutMaintainerLink: 'Perfil de William C. Canin no GitHub',
       aboutSupportPaypal: 'Ao contribuir via PayPal, a conta correta é exibida como',
+      assistiveTitle: 'Um desktop que escuta e fala com você',
+      assistiveSubtitle: 'O ARGVUS Assistive Tools reúne leitura de tela e ditado para oferecer mais formas de navegar e interagir com o desktop.',
+      assistiveReader: 'Ouça os elementos da interface enquanto navega. O leitor de tela usa Orca e pode ser ativado e configurado diretamente no ARGVUS.',
+      assistiveSpeech: 'Dite texto com Whisper e acompanhe o estado da gravação e da transcrição diretamente pela taskbar.',
       themesEyebrow: 'Temas',
       themesTitle: '33 temas, dois modos, um só sistema',
       themesSubtitle:
@@ -438,6 +442,10 @@ const t = isPT
       ],
       aboutMaintainerLink: 'William C. Canin GitHub profile',
       aboutSupportPaypal: 'When contributing via PayPal, the correct account is shown as',
+      assistiveTitle: 'A desktop that listens and speaks to you',
+      assistiveSubtitle: 'ARGVUS Assistive Tools brings screen reading and dictation together, offering more ways to navigate and interact with your desktop.',
+      assistiveReader: 'Hear interface elements as you navigate. The screen reader uses Orca and can be enabled and configured directly in ARGVUS.',
+      assistiveSpeech: 'Dictate text with Whisper and follow recording and transcription status directly from the taskbar.',
       themesEyebrow: 'Themes',
       themesTitle: '33 themes, two modes, one system',
       themesSubtitle:
@@ -1185,6 +1193,41 @@ const ccFirst = ccSteps[0].items[0]
       </section>
 
       <AiAgentsSection lang={lang} keycapSlots={keycapSlots} />
+
+      <section class="section section-alt" id="assistive-tools">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">Assistive Tools</span>
+            <h2>{t.assistiveTitle}</h2>
+            <p>{t.assistiveSubtitle}</p>
+          </div>
+          <article class="app-panel" data-reveal>
+            <div class="window-mode-desktop float-desktop assistive-desktop" aria-hidden="true">
+              <div class="float-window float-one"></div>
+              <div class="float-window float-two">
+                <i class="fa-solid fa-volume-high"></i>
+                <span class="assistive-text-lines"></span>
+              </div>
+              <div class="float-window float-three">
+                <i class="fa-solid fa-microphone"></i>
+                <i class="fa-solid fa-wave-square"></i>
+              </div>
+              <div class="window-mode-dock">
+                <span><i class="fa-solid fa-volume-high"></i></span>
+                <span><i class="fa-solid fa-universal-access"></i></span>
+                <span><i class="fa-solid fa-microphone"></i></span>
+              </div>
+            </div>
+            <div class="app-copy">
+              <span class="mono">ARGVUS Assistive Tools</span>
+              <div class="app-features assistive-features">
+                <div class="app-feature"><i class="fa-solid fa-volume-high" aria-hidden="true"></i><strong>Screen reader · Orca</strong><span>{t.assistiveReader}</span></div>
+                <div class="app-feature"><i class="fa-solid fa-microphone" aria-hidden="true"></i><strong>Speech recognition · Whisper</strong><span>{t.assistiveSpeech}</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
 
       <!-- Themes -->
       <section class="section" id="themes">

@@ -1636,6 +1636,29 @@ body[data-parallax-enabled='true'] [data-reveal].is-revealed {
 .float-one { top: 32px; left: 12%; border-top: 2px solid var(--lp-fg-dim); }
 .float-two { top: 43px; left: 34%; border-top: 2px solid var(--lp-accent); }
 .float-three { top: 54px; left: 48%; border-top: 2px solid var(--lp-fg-dim); }
+.assistive-desktop {
+  align-self: center;
+}
+
+.assistive-desktop .float-two,
+.assistive-desktop .float-three {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-inline: 8px;
+  color: var(--lp-accent);
+}
+
+.assistive-desktop .float-three {
+  top: 80px;
+}
+
+.assistive-text-lines {
+  width: 48%;
+  height: 8px;
+  border-block: 2px solid var(--lp-fg-dim);
+}
+
 .window-mode-dock {
   position: absolute;
   bottom: 5px;
@@ -1962,6 +1985,33 @@ body[data-parallax-enabled='true'] [data-reveal].is-revealed {
   color: var(--lp-fg);
   font-size: 0.88rem;
   font-weight: 600;
+}
+
+.assistive-features {
+  grid-template-columns: 1fr;
+  margin-top: 0.75rem;
+}
+
+.assistive-features .app-feature {
+  gap: 0.5rem;
+  padding: 1.15rem;
+  border-top: 2px solid var(--lp-accent);
+}
+
+.assistive-features .app-feature i {
+  color: var(--lp-accent);
+  font-size: 1.15rem;
+}
+
+.assistive-features .app-feature strong {
+  font-size: 1.08rem;
+  white-space: nowrap;
+  letter-spacing: -0.025em;
+}
+
+.assistive-features .app-feature span {
+  font-size: 0.98rem;
+  line-height: 1.65;
 }
 
 .app-feature span {
@@ -3535,6 +3585,14 @@ body[data-parallax-enabled='true'] [data-reveal].is-revealed {
 
   .app-features {
     grid-template-columns: 1fr;
+  }
+
+  .assistive-features .app-feature {
+    padding-inline: 0.7rem;
+  }
+
+  .assistive-features .app-feature strong {
+    font-size: clamp(0.9rem, 4vw, 1.08rem);
   }
 
   .themes-wrap .theme-families .theme-chip {
