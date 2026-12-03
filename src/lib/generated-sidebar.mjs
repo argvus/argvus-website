@@ -3344,6 +3344,29 @@ export const sidebarConfig = [
           "vi-VN": "Trò chơi",
           "tr-TR": "Oyunlar"
         }
+      },
+      {
+        "slug": "docs/argvus-assistive-tools/troubleshooting",
+        "label": "Assistive Tools",
+        "translations": {
+          "ar": "استكشاف الأخطاء وإصلاحها",
+          "bn-BD": "সমস্যা সমাধান",
+          "de": "Fehlerbehebung",
+          "es": "Solución de problemas",
+          "fr": "Dépannage",
+          "hi-IN": "समस्या निवारण",
+          "id-ID": "Pemecahan masalah",
+          "it": "Risoluzione dei problemi",
+          "ja": "トラブルシューティング",
+          "ko": "문제 해결",
+          "pt-BR": "Solução de problemas",
+          "pt-PT": "Resolução de problemas",
+          "ru": "Устранение неполадок",
+          "tr-TR": "Sorun giderme",
+          "ur-PK": "مسائل کا حل",
+          "vi-VN": "Khắc phục sự cố",
+          "zh-CN": "故障排查"
+        }
       }
     ]
   },

@@ -116,6 +116,12 @@
         "label": "ARGVUS Shell"
       },
       {
+        "repository": "argvus-assistive-tools",
+        "path": "docs",
+        "branch": "main",
+        "label": "Assistive Tools"
+      },
+      {
         "repository": "argvus-ai",
         "path": "docs",
         "branch": "main",

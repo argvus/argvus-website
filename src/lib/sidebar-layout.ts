@@ -392,6 +392,7 @@ export const COMPONENT_CATEGORIES: ComponentCategorySpec[] = [
     repositories: [
       'argvus-ai',
       'argvus-games',
+      'argvus-assistive-tools',
     ],
   },
 ]
