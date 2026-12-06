@@ -466,6 +466,29 @@ export const sidebarConfig = [
             }
           },
           {
+            "slug": "docs/argvus-ferret",
+            "label": "ARGVUS Ferret",
+            "translations": {
+              "ar": "ARGVUS Ferret",
+              "bn-BD": "ARGVUS Ferret",
+              "de": "ARGVUS Ferret",
+              "es": "ARGVUS Ferret",
+              "fr": "ARGVUS Ferret",
+              "hi-IN": "ARGVUS Ferret",
+              "id-ID": "ARGVUS Ferret",
+              "it": "ARGVUS Ferret",
+              "ja": "ARGVUS Ferret",
+              "ko": "ARGVUS Ferret",
+              "pt-BR": "ARGVUS Ferret",
+              "pt-PT": "ARGVUS Ferret",
+              "ru": "ARGVUS Ferret",
+              "tr-TR": "ARGVUS Ferret",
+              "ur-PK": "ARGVUS Ferret",
+              "vi-VN": "ARGVUS Ferret",
+              "zh-CN": "ARGVUS Ferret"
+            }
+          },
+          {
             "slug": "docs/argvus-launcher",
             "label": "Application launcher",
             "translations": {
@@ -3265,6 +3288,9 @@ export const sidebarConfig = [
               "vi-VN": "Cách sử dụng và khắc phục sự cố",
               "zh-CN": "使用与故障排除"
             }
+          },
+          {
+            "slug": "docs/argvus-ai/prompt"
           }
         ],
         "translations": {
@@ -3285,6 +3311,29 @@ export const sidebarConfig = [
           "ur-PK": "اے آئی ایجنٹس",
           "vi-VN": "Tác nhân AI",
           "tr-TR": "Yapay zekâ ajanları"
+        }
+      },
+      {
+        "slug": "docs/argvus-ferret",
+        "label": "ARGVUS Ferret",
+        "translations": {
+          "ar": "ARGVUS Ferret",
+          "bn-BD": "ARGVUS Ferret",
+          "de": "ARGVUS Ferret",
+          "es": "ARGVUS Ferret",
+          "fr": "ARGVUS Ferret",
+          "hi-IN": "ARGVUS Ferret",
+          "id-ID": "ARGVUS Ferret",
+          "it": "ARGVUS Ferret",
+          "ja": "ARGVUS Ferret",
+          "ko": "ARGVUS Ferret",
+          "pt-BR": "ARGVUS Ferret",
+          "pt-PT": "ARGVUS Ferret",
+          "ru": "ARGVUS Ferret",
+          "tr-TR": "ARGVUS Ferret",
+          "ur-PK": "ARGVUS Ferret",
+          "vi-VN": "ARGVUS Ferret",
+          "zh-CN": "ARGVUS Ferret"
         }
       },
       {

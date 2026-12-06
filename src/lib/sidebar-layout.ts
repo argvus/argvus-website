@@ -104,6 +104,7 @@ export const USER_GUIDE_SECTION: LayoutGroupSpec = {
       items: [
         { slug: 'docs/user-guide/applications', label: 'Overview', translations: OVERVIEW },
         { slug: 'docs/argvus-ai', label: 'AI Agents', translations: { 'pt-BR': 'Agentes de IA' } },
+        { slug: 'docs/argvus-ferret', label: 'ARGVUS Ferret', translations: { 'pt-BR': 'ARGVUS Ferret' } },
         { slug: 'docs/argvus-launcher', label: 'Application launcher', translations: { 'pt-BR': 'Lançador de aplicativos' } },
         { slug: 'docs/components/argvus-terminal', label: 'Terminal', translations: { 'pt-BR': 'Terminal' } },
         { slug: 'docs/components/argvus-system-monitor', label: 'System monitor', translations: { 'pt-BR': 'Monitor do sistema' } },
@@ -391,6 +392,7 @@ export const COMPONENT_CATEGORIES: ComponentCategorySpec[] = [
     translations: { 'pt-BR': 'Aplicativos e ferramentas' },
     repositories: [
       'argvus-ai',
+      'argvus-ferret',
       'argvus-games',
       'argvus-assistive-tools',
     ],
