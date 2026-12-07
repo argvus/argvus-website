@@ -20,6 +20,13 @@ function getDocsRedirects() {
   )
 }
 
+// The documentation menu opens fully collapsed, including nested and future groups.
+function collapseGroups(entries) {
+  return entries.map((entry) =>
+    entry.items ? { ...entry, collapsed: true, items: collapseGroups(entry.items) } : entry,
+  )
+}
+
 const pkgVersion = getPackageVersion()
 const docsRedirects = getDocsRedirects()
 
@@ -77,7 +84,7 @@ export default defineConfig({
           current: { label: 'Latest' },
         }),
       ],
-      sidebar: sidebarConfig,
+      sidebar: collapseGroups(sidebarConfig),
       social: [
         {
           href: 'https://github.com/orgs/argvus',

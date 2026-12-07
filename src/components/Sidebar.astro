@@ -21,9 +21,9 @@ const labels = sidebarToggleTranslations[Astro.locals.starlightRoute.lang] ?? {
     data-collapse-label={labels.collapse}
     data-expand-label={labels.expand}
     aria-controls="starlight__sidebar"
-    data-expanded="true"
+    data-expanded="false"
   >
-    {labels.collapse}
+    {labels.expand}
   </button>
 </div>
 <DefaultSidebar />
