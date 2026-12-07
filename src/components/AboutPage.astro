@@ -1,6 +1,5 @@
 ---
 import argvusPronunciationEn from '../midia/audio/spoken-argvus/men/argvus-en.mp3'
-import argvusPronunciationPt from '../midia/audio/spoken-argvus/men/argvus-ptbr.mp3'
 import '@fontsource/ibm-plex-sans/400.css'
 import '@fontsource/ibm-plex-sans/500.css'
 import '@fontsource/ibm-plex-sans/600.css'
@@ -33,7 +32,6 @@ const link = (path: string) => base + langPrefix + path
 const pagePath = `${langPrefix}about/`
 const pageUrl = `${siteUrl}${base}${pagePath}`
 const rssUrl = `${siteUrl}${base}news/${lang === 'en' ? '' : `${lang}/`}feed.xml`
-const initialPronunciation = isPT ? argvusPronunciationPt : argvusPronunciationEn
 const version = JSON.parse(fs.readFileSync(resolve(process.cwd(), 'version.json'), 'utf8')).version
 const isBeta = version.startsWith('0.')
 const contributionEnabled = siteConfig.page_home.contributionLinks.enable
@@ -63,10 +61,7 @@ const t = isPT
       aboutText2:
         'O nome representa essa ideia. ARGV, de argument vector, remete ao mundo dos desenvolvedores e à forma como argumentos são utilizados para controlar programas. US, de User System, representa o objetivo de transformar essa filosofia em um ambiente de desktop centrado no usuário.',
       aboutPronunciationLabel: 'Ouça a pronúncia',
-      aboutPronunciationHint: 'Selecione o idioma para ouvir como ARGVUS é pronunciado.',
-      aboutPronunciationLanguage: 'Idioma',
-      aboutPronunciationEnglish: 'Inglês',
-      aboutPronunciationPortuguese: 'Português',
+      aboutPronunciationHint: 'A pronúncia oficial de ARGVUS é a em inglês.',
       aboutPronunciationAudio: 'Áudio da pronúncia de ARGVUS',
       aboutMaintainer: 'Projeto mantido por',
       aboutMaintainerLink: 'Perfil de William C. Canin no GitHub',
@@ -97,10 +92,7 @@ const t = isPT
       aboutText2:
         'The name represents this idea. ARGV, from argument vector, refers to the world of developers and how arguments are used to control programs. US, from User System, represents the goal of turning this philosophy into a user-centered desktop environment.',
       aboutPronunciationLabel: 'Hear the pronunciation',
-      aboutPronunciationHint: 'Choose a language to hear how ARGVUS is pronounced.',
-      aboutPronunciationLanguage: 'Language',
-      aboutPronunciationEnglish: 'English',
-      aboutPronunciationPortuguese: 'Portuguese',
+      aboutPronunciationHint: 'The official pronunciation of ARGVUS is the English one.',
       aboutPronunciationAudio: 'ARGVUS pronunciation audio',
       aboutMaintainer: 'Project maintained by',
       aboutMaintainerLink: 'William C. Canin GitHub profile',
@@ -206,16 +198,10 @@ if (lang === 'pt-pt') adaptEuropeanPortuguese(t)
               <p>{t.aboutPronunciationHint}</p>
             </div>
             <div class="about-pronunciation-controls">
-              <label for="pronunciation-language">{t.aboutPronunciationLanguage}</label>
-              <select id="pronunciation-language" data-pronunciation-select>
-                <option value={argvusPronunciationEn} selected={!isPT}>{t.aboutPronunciationEnglish}</option>
-                <option value={argvusPronunciationPt} selected={isPT}>{t.aboutPronunciationPortuguese}</option>
-              </select>
               <audio
                 controls
                 preload="none"
-                src={initialPronunciation}
-                data-pronunciation-audio
+                src={argvusPronunciationEn}
                 aria-label={t.aboutPronunciationAudio}
               ></audio>
             </div>
@@ -263,18 +249,6 @@ if (lang === 'pt-pt') adaptEuropeanPortuguese(t)
           )
           observer.observe(aboutEl)
         }
-      }
-
-      // ── Pronúncia: troca o áudio ao trocar o idioma ───────────────────────
-      const pronunciationSelect = document.querySelector('[data-pronunciation-select]')
-      const pronunciationAudio = document.querySelector('[data-pronunciation-audio]')
-      if (pronunciationSelect && pronunciationAudio) {
-        pronunciationSelect.addEventListener('change', () => {
-          const wasPlaying = !pronunciationAudio.paused
-          pronunciationAudio.src = pronunciationSelect.value
-          pronunciationAudio.load()
-          if (wasPlaying) pronunciationAudio.play().catch(() => {})
-        })
       }
 
       // Brilho do ponteiro na introdução e tilt/spotlight na composição ARGV + US.

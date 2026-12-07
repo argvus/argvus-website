@@ -207,45 +207,7 @@
   line-height: 1.55;
 }
 
-.about-pronunciation-controls {
-  display: grid;
-  grid-template-columns: auto minmax(120px, 1fr);
-  align-items: center;
-  gap: 8px 10px;
-}
-
-.about-pronunciation-controls label {
-  color: var(--lp-fg-dim);
-  font-family: var(--lp-mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-
-.about-pronunciation-controls select {
-  min-width: 0;
-  height: 32px;
-  padding: 0 9px;
-  border: 1px solid var(--lp-border-strong);
-  border-radius: 0;
-  outline: 0;
-  background: var(--lp-code-bg);
-  color: var(--lp-fg);
-  color-scheme: dark;
-  font-family: var(--lp-mono);
-  font-size: 0.66rem;
-}
-
-:root[data-theme='light'] .about-pronunciation-controls select {
-  color-scheme: light;
-}
-
-.about-pronunciation-controls select:focus-visible {
-  border-color: var(--lp-accent);
-}
-
 .about-pronunciation-controls audio {
-  grid-column: 1 / -1;
   width: 100%;
   height: 32px;
   accent-color: var(--lp-accent);
@@ -278,14 +240,6 @@
 
   .about-pronunciation {
     padding: 14px;
-  }
-
-  .about-pronunciation-controls {
-    grid-template-columns: 1fr;
-  }
-
-  .about-pronunciation-controls audio {
-    margin-top: 4px;
   }
 }
 
