@@ -17,6 +17,18 @@
     "paypalPrivacy": "PayPal gizlilik bildirimi",
     "telegramPrivacy": "Telegram gizlilik politikası"
   },
+  "ownership": {
+    "statement": "Sahipliği ve bakımı {org} tarafından üstlenilen bağımsız bir açık kaynak projesi.",
+    "footer": "ARGVUS — Bir {org} projesi.",
+    "title": "Sahiplik ve organizasyon",
+    "about": [
+      "ARGVUS, sahipliği ve bakımı {org} tarafından üstlenilen bir açık kaynak projesidir.",
+      "{org}, ARGVUS'un arkasındaki kurumsal temeli oluşturur; uzun vadeli yönünü, geliştirilmesini ve bakımını destekler.",
+      "ARGVUS, {org} ekosisteminin bir parçası olmakla birlikte kendi kimliğini, resmî web sitesini, belgelerini, depolarını ve topluluğunu korur.",
+      "Proje açık biçimde geliştirilir; topluluğun içten katılımını, katkılarını, geri bildirimlerini ve iş birliğini memnuniyetle karşılar."
+    ],
+    "philosophy": "ARGVUS'un sahipliği ve bakımı {org} tarafından üstlenilir; proje kendi kimliğini, açık kaynak geliştirme uygulamalarını ve topluluk odaklı iş birliğini korur."
+  },
   "community": {
     "title": "ARGVUS topluluğuna katılın",
     "description": "ARGVUS'a nasıl katılırsınız: soru sorun, sorun bildirin; koda, belgelere, tasarıma ve çeviriye katkı verin, deneyiminizi paylaşın.",

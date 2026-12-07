@@ -17,6 +17,18 @@
     "paypalPrivacy": "Pernyataan privasi PayPal",
     "telegramPrivacy": "Kebijakan privasi Telegram"
   },
+  "ownership": {
+    "statement": "Proyek sumber terbuka independen yang dimiliki dan dipelihara oleh {org}.",
+    "footer": "ARGVUS — Sebuah proyek {org}.",
+    "title": "Kepemilikan dan Organisasi",
+    "about": [
+      "ARGVUS adalah proyek sumber terbuka yang dimiliki dan dipelihara oleh {org}.",
+      "{org} menjadi landasan organisasi di balik ARGVUS, mendukung arah jangka panjang, pengembangan, dan pemeliharaannya.",
+      "Meskipun bagian dari ekosistem {org}, ARGVUS tetap memiliki identitas, situs web resmi, dokumentasi, repositori, dan komunitasnya sendiri.",
+      "Proyek ini dikembangkan secara terbuka dan menyambut partisipasi tulus komunitas, kontribusi, masukan, dan kolaborasi."
+    ],
+    "philosophy": "ARGVUS dimiliki dan dipelihara oleh {org} dengan tetap menjaga identitas proyeknya sendiri, praktik pengembangan sumber terbuka, dan kolaborasi yang digerakkan komunitas."
+  },
   "community": {
     "title": "Bergabunglah dengan komunitas ARGVUS",
     "description": "Cara ikut serta di ARGVUS: bertanya, melaporkan masalah, berkontribusi pada kode, dokumentasi, desain, dan terjemahan, serta berbagi pengalaman.",

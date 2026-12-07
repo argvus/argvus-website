@@ -39,10 +39,23 @@ export type LinkId =
   | 'issues' | 'security' | 'organization' | 'contributing' | 'repository'
   | 'email' | 'githubPrivacy' | 'googlePrivacy' | 'paypalPrivacy' | 'telegramPrivacy'
 
+/** `{org}` in these texts marks where the OrbitBits link goes. */
+export interface OwnershipContent {
+  statement: string
+  footer: string
+  title: string
+  about: string[]
+  philosophy: string
+}
+
+/** The organization that owns and maintains ARGVUS. */
+export const ORGANIZATION = { name: 'OrbitBits', url: 'https://orbitbits.com' }
+
 export type InstitutionalContent = Record<InstitutionalPageId, PageContent> & {
   nav: { menu: string; about: string } & Record<InstitutionalPageId, string>
   toc: string
   links: Record<LinkId, string>
+  ownership: OwnershipContent
 }
 
 export const CONTACT_EMAIL = 'hello.argvus@gmail.com'

@@ -1,0 +1,14 @@
+---
+import { ORGANIZATION } from '../lib/institutional-pages'
+
+interface Props {
+  /** Sentence with `{org}` where the organization's name goes. */
+  text: string
+  /** Writes the name as plain text, for blocks that already carry a link. */
+  plain?: boolean
+}
+
+const { text, plain = false } = Astro.props
+const [before, ...rest] = text.split('{org}')
+---
+{before}{rest.map((after) => <>{plain ? ORGANIZATION.name : <a class="orbitbits-link" href={ORGANIZATION.url} target="_blank" rel="noopener noreferrer">{ORGANIZATION.name}<span aria-hidden="true">&nbsp;↗&#xFE0E;</span></a>}{after}</>)}

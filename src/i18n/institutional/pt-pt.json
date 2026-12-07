@@ -17,6 +17,18 @@
     "paypalPrivacy": "Declaração de privacidade do PayPal",
     "telegramPrivacy": "Política de privacidade do Telegram"
   },
+  "ownership": {
+    "statement": "Um projeto open source independente, propriedade da {org} e mantido por esta.",
+    "footer": "ARGVUS — Um projeto da {org}.",
+    "title": "Propriedade e organização",
+    "about": [
+      "O ARGVUS é um projeto open source, propriedade da {org} e mantido por esta.",
+      "A {org} é a base organizativa do ARGVUS e apoia a sua direção a longo prazo, o desenvolvimento e a manutenção.",
+      "Embora faça parte do ecossistema da {org}, o ARGVUS mantém identidade, site oficial, documentação, repositórios e comunidade próprios.",
+      "O projeto é desenvolvido abertamente e acolhe a participação genuína da comunidade, com contributos, feedback e colaboração."
+    ],
+    "philosophy": "O ARGVUS é propriedade da {org} e mantido por esta, preservando a identidade própria do projeto, as práticas de desenvolvimento open source e a colaboração movida pela comunidade."
+  },
   "community": {
     "title": "Junte-se à comunidade ARGVUS",
     "description": "Como participar no ARGVUS: tire dúvidas, comunique problemas, contribua com código, documentação, design e tradução e partilhe a sua experiência.",

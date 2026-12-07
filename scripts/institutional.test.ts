@@ -35,3 +35,13 @@ for (const { code } of languages) {
     assert.ok(!text.includes('""'), 'empty string in content')
   })
 }
+
+test('every ownership text marks the organization link exactly once', () => {
+  for (const { code } of languages) {
+    const { statement, footer, about, philosophy } = load(code).ownership
+    // The about page's last paragraph is about community participation only.
+    for (const text of [statement, footer, philosophy, ...about.slice(0, -1)]) {
+      assert.equal(text.split('{org}').length, 2, `${code}: ${text}`)
+    }
+  }
+})

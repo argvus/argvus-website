@@ -10,6 +10,7 @@ import '../styles/landing.css'
 import '../styles/institutional.css'
 import SiteHeader from './SiteHeader.astro'
 import SiteFooter from './SiteFooter.astro'
+import OrbitBitsText from './OrbitBitsText.astro'
 import siteConfig from '../site-config.json'
 import versionInfo from '../../version.json'
 import { getImage } from 'astro:assets'
@@ -117,6 +118,11 @@ const groups = [
             dir={philosophy.translated ? undefined : 'ltr'}
             set:html={philosophy.html}
           />
+        )}
+        {philosophy && (
+          <p class="institutional-prose institutional-ownership">
+            <OrbitBitsText text={content.ownership.philosophy} />
+          </p>
         )}
 
         {groups.map(({ sections, grid }) => (

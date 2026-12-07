@@ -1,4 +1,7 @@
 ---
+import OrbitBitsText from './OrbitBitsText.astro'
+import { institutionalContent } from '../lib/institutional-content'
+import { ORGANIZATION } from '../lib/institutional-pages'
 import argvusPronunciationEn from '../midia/audio/spoken-argvus/men/argvus-en.mp3'
 import '@fontsource/ibm-plex-sans/400.css'
 import '@fontsource/ibm-plex-sans/500.css'
@@ -102,6 +105,7 @@ const t = isPT
 if (lang !== 'en' && !lang.startsWith('pt-')) Object.assign(t, siteTranslations[lang].about)
 const htmlLanguages: Record<string, string> = { en: 'en', 'pt-br': 'pt-BR', 'pt-pt': 'pt-PT', es: 'es', fr: 'fr', it: 'it', zh: 'zh-CN', ja: 'ja', de: 'de', ru: 'ru', ko: 'ko', hi: 'hi-IN', ar: 'ar', bn: 'bn-BD', id: 'id-ID', ur: 'ur-PK', vi: 'vi-VN', tr: 'tr-TR' }
 t.htmlLang = htmlLanguages[lang]
+const { ownership } = institutionalContent(lang)
 if (lang === 'pt-pt') adaptEuropeanPortuguese(t)
 ---
 
@@ -211,6 +215,16 @@ if (lang === 'pt-pt') adaptEuropeanPortuguese(t)
             <p>{t.aboutText}</p>
             <p>{t.aboutText2}</p>
           </div>
+
+          <section class="about-text about-ownership" aria-labelledby="ownership-title">
+            <h2 id="ownership-title">{ownership.title}</h2>
+            {ownership.about.map((paragraph) => <p><OrbitBitsText text={paragraph} plain /></p>)}
+            <p>
+              <a class="btn btn-secondary" href={ORGANIZATION.url} target="_blank" rel="noopener noreferrer">
+                orbitbits.com <span aria-hidden="true">↗&#xFE0E;</span>
+              </a>
+            </p>
+          </section>
 
           <p class="about-maintainer">
             {t.aboutMaintainer}{' '}

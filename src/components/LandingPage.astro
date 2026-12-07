@@ -1,4 +1,7 @@
 ---
+import OrbitBitsText from './OrbitBitsText.astro'
+import { institutionalContent } from '../lib/institutional-content'
+import { ORGANIZATION } from '../lib/institutional-pages'
 import { Image, getImage } from 'astro:assets'
 import argvusLauncherFullscreenImage from '../images/apps/argvus-launcher-fullscreen.png'
 import argvusLauncherGridImage from '../images/apps/argvus-launcher-grid.png'
@@ -565,7 +568,7 @@ const htmlLanguages: Record<string, string> = { en: 'en', 'pt-br': 'pt-BR', 'pt-
 t.htmlLang = htmlLanguages[lang]
 if (lang === 'pt-pt') adaptEuropeanPortuguese(t)
 const canonicalUrl = `${siteUrl}${base}${langPrefix}`
-const organizationId = `${siteUrl}/#organization`
+const organizationId = `${ORGANIZATION.url}/#organization`
 const websiteId = `${siteUrl}/#website`
 const softwareId = `${siteUrl}/#software`
 const repositoryUrl = 'https://github.com/argvus/argvus'
@@ -839,10 +842,8 @@ const ccFirst = ccSteps[0].items[0]
         {
           '@type': 'Organization',
           '@id': organizationId,
-          name: 'ARGVUS',
-          url: siteUrl,
-          logo: `${siteUrl}${base}favicon.png`,
-          sameAs: [githubOrgUrl],
+          name: ORGANIZATION.name,
+          url: ORGANIZATION.url,
         },
         {
           '@type': 'SoftwareApplication',
@@ -852,9 +853,11 @@ const ccFirst = ccSteps[0].items[0]
           operatingSystem: 'Arch Linux',
           url: siteUrl,
           codeRepository: repositoryUrl,
+          sameAs: [githubOrgUrl],
           description: t.description,
           keywords: t.keywords,
           publisher: { '@id': organizationId },
+          maintainer: { '@id': organizationId },
         },
       ],
     })} />
@@ -917,6 +920,7 @@ const ccFirst = ccSteps[0].items[0]
           </h1>
 
           <p class="hero-lead">{t.heroLead}</p>
+          <p class="hero-owner"><OrbitBitsText text={institutionalContent(lang).ownership.statement} /></p>
 
           <div class="hero-actions">
             <a class="btn btn-primary" href={link('docs/getting-started/installation/')}>

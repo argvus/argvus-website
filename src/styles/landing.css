@@ -761,6 +761,25 @@ footer .brand-wordmark {
   line-height: 1.7;
 }
 
+.hero-owner {
+  max-width: 60ch;
+  margin: -20px auto 32px;
+  color: var(--lp-fg-muted);
+  font-size: 0.9rem;
+}
+
+/* Underlined so the link stands out from the surrounding sentence without color alone. */
+.orbitbits-link {
+  color: var(--lp-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-meta .orbitbits-link {
+  color: inherit;
+  text-decoration: underline;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -964,6 +983,7 @@ footer .brand-wordmark {
   .hero-pill,
   .hero h1,
   .hero-lead,
+  .hero-owner,
   .hero-actions,
   .hero-install,
   .hero-shot,
@@ -973,6 +993,7 @@ footer .brand-wordmark {
 
   .hero h1 { animation-delay: 0.08s; }
   .hero-lead { animation-delay: 0.16s; }
+  .hero-owner { animation-delay: 0.2s; }
   .hero-actions { animation-delay: 0.24s; }
   .hero-install { animation-delay: 0.3s; }
   .hero-shot { animation-delay: 0.38s; animation-duration: 1.1s; }

@@ -1,4 +1,5 @@
 ---
+import OrbitBitsText from './OrbitBitsText.astro'
 import siteTranslations from '../i18n/site-locales.json'
 import { adaptEuropeanPortuguese } from '../lib/i18n/portuguese.ts'
 import siteLanguages from '../lib/site-languages.json'
@@ -23,7 +24,7 @@ const t = isPT
       ], resources: 'Recursos', resourceLinks: [
         ['Sobre o ARGVUS', 'about/'], ['GitHub', 'https://github.com/orgs/argvus'], ['Repositório Arch Linux', '/packages/arch/'],
       ], community: 'Comunidade', feedback: 'Feito para a comunidade open source',
-      license: 'Licenciado sob GPL-3.0', maintainer: 'Mantido por William C. Canin',
+      license: 'Licenciado sob GPL-3.0',
     }
   : {
       tagline: 'A modular desktop environment for Wayland and Arch Linux, built on Hyprland.',
@@ -33,11 +34,11 @@ const t = isPT
       ], resources: 'Resources', resourceLinks: [
         ['About ARGVUS', 'about/'], ['GitHub', 'https://github.com/orgs/argvus'], ['Arch Linux Repository', '/packages/arch/'],
       ], community: 'Community', feedback: 'Built for the open source community',
-      license: 'Licensed under GPL-3.0', maintainer: 'Maintained by William C. Canin',
+      license: 'Licensed under GPL-3.0',
     }
 if (lang !== 'en' && !lang.startsWith('pt-')) Object.assign(t, siteTranslations[lang].footer)
 if (lang === 'pt-pt') adaptEuropeanPortuguese(t)
-const institutionalNav = institutionalContent(lang).nav
+const { nav: institutionalNav, ownership } = institutionalContent(lang)
 const [aboutLink, ...otherResourceLinks] = t.resourceLinks
 const resourceLinks = [
   aboutLink,
@@ -99,11 +100,9 @@ const wordmarkUrl = `${base}brand/argvus-wordmark.svg`
       </div>
     </div>
     <div class="footer-meta">
-      <span>© {new Date().getFullYear()} ARGVUS</span>
+      <span>© {new Date().getFullYear()} <OrbitBitsText text={ownership.footer} /></span>
       <span aria-hidden="true">·</span>
       <a href="https://github.com/argvus/argvus/blob/main/LICENSE">{t.license}</a>
-      <span aria-hidden="true">·</span>
-      <a href="https://github.com/williamcanin" target="_blank" rel="noopener noreferrer">{t.maintainer}</a>
       <span class="footer-feedback">{t.feedback}</span>
     </div>
   </div>

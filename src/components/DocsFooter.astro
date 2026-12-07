@@ -4,8 +4,12 @@ import EditLink from 'virtual:starlight/components/EditLink'
 import LastUpdated from 'virtual:starlight/components/LastUpdated'
 import Pagination from 'virtual:starlight/components/Pagination'
 import config from 'virtual:starlight/user-config'
+import OrbitBitsText from './OrbitBitsText.astro'
+import { institutionalContent, SITE_LANGUAGES } from '../lib/institutional-content'
 
-const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute
+const { siteTitle, siteTitleHref, lang } = Astro.locals.starlightRoute
+const siteLang = SITE_LANGUAGES.find(({ htmlLang }) => htmlLang === lang)?.code ?? 'en'
+const { ownership } = institutionalContent(siteLang)
 // Logo servido pelo próprio site (cópia de argvus-logo/svg, em src/public/brand).
 const logotypeUrl = `${import.meta.env.BASE_URL}brand/argvus-logo.svg`
 const argvusWordmarkUrl = `${import.meta.env.BASE_URL}brand/argvus-wordmark.svg`
@@ -25,6 +29,10 @@ const argvusWordmarkUrl = `${import.meta.env.BASE_URL}brand/argvus-wordmark.svg`
     <LastUpdated />
   </div>
   <Pagination />
+
+  <p class="argvus-docs-ownership">
+    © {new Date().getFullYear()} <OrbitBitsText text={ownership.footer} />
+  </p>
 
   {
     config.credits && (
@@ -51,6 +59,16 @@ const argvusWordmarkUrl = `${import.meta.env.BASE_URL}brand/argvus-wordmark.svg`
     }
     .meta > :global(p:only-child) {
       margin-inline-start: auto;
+    }
+
+    .argvus-docs-ownership {
+      text-align: center;
+      font-size: var(--sl-text-xs);
+      color: var(--sl-color-gray-3);
+    }
+    .argvus-docs-ownership :global(a) {
+      color: inherit;
+      text-decoration: underline;
     }
 
     .kudos {

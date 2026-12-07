@@ -17,6 +17,18 @@
     "paypalPrivacy": "Tuyên bố quyền riêng tư của PayPal",
     "telegramPrivacy": "Chính sách quyền riêng tư của Telegram"
   },
+  "ownership": {
+    "statement": "Một dự án mã nguồn mở độc lập, thuộc sở hữu và được duy trì bởi {org}.",
+    "footer": "ARGVUS — Một dự án của {org}.",
+    "title": "Quyền sở hữu và tổ chức",
+    "about": [
+      "ARGVUS là dự án mã nguồn mở thuộc sở hữu và được duy trì bởi {org}.",
+      "{org} là nền tảng tổ chức của ARGVUS, hỗ trợ định hướng dài hạn, việc phát triển và bảo trì dự án.",
+      "Tuy thuộc hệ sinh thái {org}, ARGVUS vẫn giữ bản sắc, trang web chính thức, tài liệu, kho mã nguồn và cộng đồng riêng.",
+      "Dự án được phát triển công khai, hoan nghênh sự tham gia chân thành của cộng đồng, các đóng góp, phản hồi và hợp tác."
+    ],
+    "philosophy": "ARGVUS thuộc sở hữu và được duy trì bởi {org}, đồng thời giữ gìn bản sắc riêng của dự án, cách phát triển mã nguồn mở và sự hợp tác do cộng đồng dẫn dắt."
+  },
   "community": {
     "title": "Tham gia cộng đồng ARGVUS",
     "description": "Cách tham gia ARGVUS: đặt câu hỏi, báo lỗi, đóng góp mã, tài liệu, thiết kế, bản dịch và chia sẻ trải nghiệm.",
