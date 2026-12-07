@@ -166,19 +166,6 @@
   font-size: 1.35rem;
 }
 
-.about-maintainer {
-  margin: 32px 0 0;
-  text-align: center;
-  font-family: var(--lp-mono);
-  font-size: 0.74rem;
-  color: var(--lp-fg-muted);
-}
-
-.about-maintainer a {
-  color: var(--lp-accent);
-  font-weight: 700;
-}
-
 .about-pronunciation {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(280px, 0.9fr);

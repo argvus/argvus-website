@@ -352,8 +352,6 @@
       "aboutPronunciationLabel": "Escuchar la pronunciación",
       "aboutPronunciationHint": "La pronunciación oficial de ARGVUS es la inglesa.",
       "aboutPronunciationAudio": "Audio de pronunciación ARGVUS",
-      "aboutMaintainer": "Proyecto mantenido por",
-      "aboutMaintainerLink": "Perfil de GitHub de William C. Canin",
       "footerLicense": "Con licencia GPL-3.0"
     },
     "header": {
@@ -814,8 +812,6 @@
       "aboutPronunciationLabel": "Écouter la prononciation",
       "aboutPronunciationHint": "La prononciation officielle d'ARGVUS est la prononciation anglaise.",
       "aboutPronunciationAudio": "Audio de prononciation ARGVUS",
-      "aboutMaintainer": "Projet maintenu par",
-      "aboutMaintainerLink": "Profil GitHub de William C. Canin",
       "footerLicense": "Sous licence GPL-3.0"
     },
     "header": {
@@ -1276,8 +1272,6 @@
       "aboutPronunciationLabel": "Ascolta la pronuncia",
       "aboutPronunciationHint": "La pronuncia ufficiale di ARGVUS è quella inglese.",
       "aboutPronunciationAudio": "Audio della pronuncia ARGVUS",
-      "aboutMaintainer": "Progetto mantenuto da",
-      "aboutMaintainerLink": "Profilo GitHub di William C. Canin",
       "footerLicense": "Concesso in licenza con GPL-3.0"
     },
     "header": {
@@ -1738,8 +1732,6 @@
       "aboutPronunciationLabel": "听发音",
       "aboutPronunciationHint": "ARGVUS 的官方读音为英语读音。",
       "aboutPronunciationAudio": "ARGVUS 发音音频",
-      "aboutMaintainer": "项目维护者",
-      "aboutMaintainerLink": "William C. Canin GitHub 个人资料",
       "footerLicense": "根据 GPL-3.0 许可"
     },
     "header": {
@@ -2200,8 +2192,6 @@
       "aboutPronunciationLabel": "発音を聞く",
       "aboutPronunciationHint": "ARGVUS の公式な発音は英語の発音です。",
       "aboutPronunciationAudio": "ARGVUS の発音音声",
-      "aboutMaintainer": "プロジェクトの保守者",
-      "aboutMaintainerLink": "William C. Canin GitHub プロフィール",
       "footerLicense": "GPL-3.0 に基づいてライセンス供与"
     },
     "header": {
@@ -2662,8 +2652,6 @@
       "aboutPronunciationLabel": "Hören Sie die Aussprache",
       "aboutPronunciationHint": "Die offizielle Aussprache von ARGVUS ist die englische.",
       "aboutPronunciationAudio": "ARGVUS Aussprache-Audio",
-      "aboutMaintainer": "Projekt gepflegt von",
-      "aboutMaintainerLink": "William C. Canin GitHub-Profil",
       "footerLicense": "Lizenziert unter GPL-3.0"
     },
     "header": {
@@ -3124,8 +3112,6 @@
       "aboutPronunciationLabel": "Послушайте произношение",
       "aboutPronunciationHint": "Официальное произношение ARGVUS — английское.",
       "aboutPronunciationAudio": "Аудио произношение ARGVUS",
-      "aboutMaintainer": "Проект поддерживается",
-      "aboutMaintainerLink": "Профиль Уильяма К. Канина на GitHub",
       "footerLicense": "Лицензия GPL-3.0."
     },
     "header": {
@@ -3586,8 +3572,6 @@
       "aboutPronunciationLabel": "발음을 들어보세요",
       "aboutPronunciationHint": "ARGVUS의 공식 발음은 영어 발음입니다.",
       "aboutPronunciationAudio": "ARGVUS 발음 오디오",
-      "aboutMaintainer": "프로젝트 유지관리자",
-      "aboutMaintainerLink": "William C. Canin GitHub 프로필",
       "footerLicense": "GPL-3.0에 따라 라이선스가 부여됨"
     },
     "header": {
@@ -4048,8 +4032,6 @@
       "aboutPronunciationLabel": "उच्चारण सुनें",
       "aboutPronunciationHint": "ARGVUS का आधिकारिक उच्चारण अंग्रेज़ी वाला है।",
       "aboutPronunciationAudio": "ऑडियो उच्चारण ARGVUS",
-      "aboutMaintainer": "परियोजना का रखरखाव",
-      "aboutMaintainerLink": "विलियम सी. कैनिन द्वारा GitHub की प्रोफ़ाइल",
       "footerLicense": "लाइसेंस प्राप्त GPL-3.0"
     },
     "header": {
@@ -4510,8 +4492,6 @@
       "aboutPronunciationLabel": "استمع إلى النطق",
       "aboutPronunciationHint": "النطق الرسمي لاسم ARGVUS هو النطق الإنجليزي.",
       "aboutPronunciationAudio": "النطق الصوتي ARGVUS",
-      "aboutMaintainer": "المشروع تمت صيانته بواسطة",
-      "aboutMaintainerLink": "الملف الشخصي لـ GitHub بقلم William C. Canin",
       "footerLicense": "مرخصة GPL-3.0"
     },
     "header": {
@@ -4972,8 +4952,6 @@
       "aboutPronunciationLabel": "উচ্চারণ শুনুন",
       "aboutPronunciationHint": "ARGVUS-এর আনুষ্ঠানিক উচ্চারণ হলো ইংরেজি উচ্চারণ।",
       "aboutPronunciationAudio": "অডিও উচ্চারণ ARGVUS",
-      "aboutMaintainer": "প্রকল্প দ্বারা রক্ষণাবেক্ষণ",
-      "aboutMaintainerLink": "উইলিয়াম সি. ক্যানিনের GitHub প্রোফাইল",
       "footerLicense": "লাইসেন্সপ্রাপ্ত GPL-3.0"
     },
     "header": {
@@ -5434,8 +5412,6 @@
       "aboutPronunciationLabel": "Dengarkan pengucapannya",
       "aboutPronunciationHint": "Pengucapan resmi ARGVUS adalah pengucapan bahasa Inggris.",
       "aboutPronunciationAudio": "Pengucapan audio ARGVUS",
-      "aboutMaintainer": "Proyek dikelola oleh",
-      "aboutMaintainerLink": "Profil GitHub oleh William C. Canin",
       "footerLicense": "Berlisensi GPL-3.0"
     },
     "header": {
@@ -5896,8 +5872,6 @@
       "aboutPronunciationLabel": "تلفظ سنیں۔",
       "aboutPronunciationHint": "ARGVUS کا سرکاری تلفظ انگریزی تلفظ ہے۔",
       "aboutPronunciationAudio": "آڈیو تلفظ ARGVUS",
-      "aboutMaintainer": "پروجیکٹ کی طرف سے دیکھ بھال",
-      "aboutMaintainerLink": "ولیم سی کینین کے ذریعے GitHub کا پروفائل",
       "footerLicense": "لائسنس یافتہ GPL-3.0"
     },
     "header": {
@@ -6358,8 +6332,6 @@
       "aboutPronunciationLabel": "Nghe cách phát âm",
       "aboutPronunciationHint": "Cách phát âm chính thức của ARGVUS là cách phát âm tiếng Anh.",
       "aboutPronunciationAudio": "Phát âm âm thanh ARGVUS",
-      "aboutMaintainer": "Dự án được duy trì bởi",
-      "aboutMaintainerLink": "Hồ sơ về GitHub của William C. Canin",
       "footerLicense": "Được cấp phép GPL-3.0"
     },
     "header": {
@@ -6820,8 +6792,6 @@
       "aboutPronunciationLabel": "Telaffuzunu dinle",
       "aboutPronunciationHint": "ARGVUS'un resmi telaffuzu İngilizce telaffuzdur.",
       "aboutPronunciationAudio": "Sesli telaffuz ARGVUS",
-      "aboutMaintainer": "Proje tarafından sürdürülen",
-      "aboutMaintainerLink": "GitHub'in profili, William C. Canin",
       "footerLicense": "Lisanslı GPL-3.0"
     },
     "header": {
