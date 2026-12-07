@@ -1,7 +1,8 @@
 {
-  "nav": { "menu": "Giới thiệu", "about": "Giới thiệu về ARGVUS", "community": "Cộng đồng", "philosophy": "Triết lý dự án", "privacy": "Chính sách quyền riêng tư" },
+  "nav": { "menu": "Giới thiệu", "about": "Giới thiệu về ARGVUS", "team": "Đội ngũ và lãnh đạo", "community": "Cộng đồng", "philosophy": "Triết lý dự án", "privacy": "Chính sách quyền riêng tư" },
   "toc": "Trên trang này",
   "links": {
+    "communityPage": "Trang cộng đồng",
     "feedback": "Góp ý và ý tưởng trên GitHub",
     "telegramChannel": "Kênh chính thức",
     "telegramGlobal": "Cộng đồng toàn cầu",
@@ -18,15 +19,64 @@
     "telegramPrivacy": "Chính sách quyền riêng tư của Telegram"
   },
   "ownership": {
+    "footerNote": "ARGVUS là một dự án của {org}.",
     "statement": "Một dự án mã nguồn mở độc lập, thuộc sở hữu và được duy trì bởi {org}.",
-    "title": "Quyền sở hữu và tổ chức",
+    "title": "Một dự án của OrbitBits",
     "about": [
-      "ARGVUS là dự án mã nguồn mở thuộc sở hữu và được duy trì bởi {org}.",
+      "ARGVUS được phát triển và duy trì bởi {org}, tổ chức đứng sau một hệ sinh thái phần mềm mã nguồn mở đang lớn mạnh.",
       "{org} là nền tảng tổ chức của ARGVUS, hỗ trợ định hướng dài hạn, việc phát triển và bảo trì dự án.",
       "Tuy thuộc hệ sinh thái {org}, ARGVUS vẫn giữ bản sắc, trang web chính thức, tài liệu, kho mã nguồn và cộng đồng riêng.",
       "Dự án được phát triển công khai, hoan nghênh sự tham gia chân thành của cộng đồng, các đóng góp, phản hồi và hợp tác."
     ],
     "philosophy": "ARGVUS thuộc sở hữu và được duy trì bởi {org}, đồng thời giữ gìn bản sắc riêng của dự án, cách phát triển mã nguồn mở và sự hợp tác do cộng đồng dẫn dắt."
+  },
+  "about": {
+    "metaTitle": "Giới thiệu ARGVUS | Môi trường desktop Wayland mô-đun",
+    "description": "Tìm hiểu về ARGVUS, tầm nhìn, kiến trúc mô-đun, triết lý mã nguồn mở và tổ chức phát triển.",
+    "visionTitle": "Tầm nhìn và mã nguồn mở",
+    "vision": [
+      "ARGVUS hướng tới một môi trường desktop Linux mô-đun, đặt tự do của người dùng, khả năng tùy biến, khả năng tiếp cận và trải nghiệm thống nhất lên hàng đầu.",
+      "Đây là phần mềm mã nguồn mở theo giấy phép GPL-3.0. Định hướng của dự án dựa trên tầm nhìn dài hạn, các nguyên tắc kỹ thuật và nhu cầu của người dùng."
+    ],
+    "philosophyLink": "Đọc triết lý dự án",
+    "founderTitle": "Người sáng lập",
+    "founder": "ARGVUS do William C. Canin sáng lập và dẫn dắt. Ông cũng là Founder & Chief Executive Officer (CEO) của OrbitBits.",
+    "teamLink": "Gặp gỡ đội ngũ và lãnh đạo"
+  },
+  "members": {
+    "william-canin": {
+      "bio": "William C. Canin là người sáng lập và trưởng dự án ARGVUS. Ông khởi xướng dự án với tầm nhìn xây dựng một môi trường desktop mô-đun, thống nhất và tùy biến được cho Wayland và Arch Linux. Ông dẫn dắt định hướng chung, kiến trúc, chiến lược phát triển và tầm nhìn dài hạn của dự án.",
+      "imageAlt": "Biểu tượng chữ cái cá nhân của William C. Canin"
+    }
+  },
+  "team": {
+    "title": "Đội ngũ và lãnh đạo",
+    "metaTitle": "Đội ngũ và lãnh đạo | ARGVUS",
+    "description": "Gặp gỡ người sáng lập và ban lãnh đạo dự án ARGVUS, môi trường desktop mô-đun cho Wayland và Arch Linux.",
+    "eyebrow": "Đội ngũ",
+    "intro": [
+      "Gặp gỡ những con người đứng sau ARGVUS."
+    ],
+    "sections": [
+      {
+        "id": "leadership",
+        "title": "Lãnh đạo dự án"
+      },
+      {
+        "id": "maintainers",
+        "title": "Người bảo trì",
+        "paragraphs": [
+          "ARGVUS được phát triển và duy trì bởi OrbitBits, tổ chức đứng sau một hệ sinh thái phần mềm mã nguồn mở đang lớn mạnh. Dự án do người sáng lập dẫn dắt; hiện chưa có người bảo trì nào khác được liệt kê."
+        ]
+      },
+      {
+        "id": "contributors",
+        "title": "Người đóng góp từ cộng đồng",
+        "paragraphs": [
+          "Mọi đóng góp từ cộng đồng đều được hoan nghênh: mã nguồn, tài liệu, bản dịch, báo cáo lỗi và ý tưởng. Chỉ đóng góp cho ARGVUS thì chưa khiến ai đó trở thành thành viên đội ngũ dự án."
+        ]
+      }
+    ]
   },
   "community": {
     "title": "Tham gia cộng đồng ARGVUS",

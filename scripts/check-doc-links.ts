@@ -17,7 +17,7 @@ import { loadDocumentation, type ContentEntry } from '../src/lib/documentation/l
 const projectRoot = resolve(fileURLToPath(new URL('..', import.meta.url)))
 
 /** Site routes that are not documentation entries (landing, about and institutional pages). */
-const SITE_ROUTES = ['/', '/pt/', '/about/', '/pt/about/', '/community/', '/philosophy/', '/privacy/']
+const SITE_ROUTES = ['/', '/pt/', '/about/', '/pt/about/', '/team/', '/community/', '/philosophy/', '/privacy/']
 
 /** Extensions treated as assets rather than pages. They are not route-checked. */
 const ASSET_EXTENSION = /\.(png|jpe?g|gif|webp|svg|jxl|mp4|mp3|pdf|tar\.gz|zip|sh|conf|lua|json|toml)$/i

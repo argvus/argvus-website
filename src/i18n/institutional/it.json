@@ -1,7 +1,8 @@
 {
-  "nav": { "menu": "Informazioni", "about": "Informazioni su ARGVUS", "community": "Comunità", "philosophy": "Filosofia del progetto", "privacy": "Informativa sulla privacy" },
+  "nav": { "menu": "Informazioni", "about": "Informazioni su ARGVUS", "team": "Team e leadership", "community": "Comunità", "philosophy": "Filosofia del progetto", "privacy": "Informativa sulla privacy" },
   "toc": "In questa pagina",
   "links": {
+    "communityPage": "Pagina della comunità",
     "feedback": "Feedback e idee su GitHub",
     "telegramChannel": "Canale ufficiale",
     "telegramGlobal": "Comunità globale",
@@ -18,15 +19,64 @@
     "telegramPrivacy": "Informativa sulla privacy di Telegram"
   },
   "ownership": {
+    "footerNote": "ARGVUS è un progetto {org}.",
     "statement": "Un progetto open source indipendente, di proprietà di {org} e mantenuto da essa.",
-    "title": "Proprietà e organizzazione",
+    "title": "Un progetto OrbitBits",
     "about": [
-      "ARGVUS è un progetto open source di proprietà di {org} e mantenuto da essa.",
+      "ARGVUS è sviluppato e mantenuto da {org}, l'organizzazione alla base di un ecosistema in crescita di software open source.",
       "{org} è la base organizzativa di ARGVUS e ne sostiene la direzione a lungo termine, lo sviluppo e la manutenzione.",
       "Pur facendo parte dell'ecosistema {org}, ARGVUS mantiene una propria identità, un sito ufficiale, documentazione, repository e comunità.",
       "Il progetto è sviluppato apertamente e accoglie la partecipazione autentica della comunità: contributi, riscontri e collaborazione."
     ],
     "philosophy": "ARGVUS è di proprietà di {org} ed è mantenuto da essa, preservando la propria identità di progetto, le pratiche di sviluppo open source e una collaborazione guidata dalla comunità."
+  },
+  "about": {
+    "metaTitle": "Informazioni su ARGVUS | Ambiente desktop modulare per Wayland",
+    "description": "Scopri ARGVUS, la sua visione, l'architettura modulare, la filosofia open source e l'organizzazione che lo sviluppa.",
+    "visionTitle": "Visione e open source",
+    "vision": [
+      "ARGVUS vuole essere un ambiente desktop Linux modulare che mette al primo posto la libertà dell'utente, la personalizzazione, l'accessibilità e un'esperienza coerente.",
+      "È software open source con licenza GPL-3.0. La direzione del progetto è guidata dalla sua visione a lungo termine, dai suoi principi tecnici e dalle esigenze di chi lo usa."
+    ],
+    "philosophyLink": "Leggi la filosofia del progetto",
+    "founderTitle": "Il fondatore",
+    "founder": "ARGVUS è stato fondato da William C. Canin, che guida il progetto. È anche Founder & Chief Executive Officer (CEO) di OrbitBits.",
+    "teamLink": "Conosci il team e la leadership"
+  },
+  "members": {
+    "william-canin": {
+      "bio": "William C. Canin è il fondatore e responsabile del progetto ARGVUS. Ha avviato il progetto con la visione di costruire un ambiente desktop modulare, coerente e personalizzabile per Wayland e Arch Linux. Guida la direzione generale, l'architettura, la strategia di sviluppo e la visione a lungo termine del progetto.",
+      "imageAlt": "Monogramma personale di William C. Canin"
+    }
+  },
+  "team": {
+    "title": "Team e leadership",
+    "metaTitle": "Team e leadership | ARGVUS",
+    "description": "Conosci il fondatore e la guida di ARGVUS, l'ambiente desktop modulare per Wayland e Arch Linux.",
+    "eyebrow": "Team",
+    "intro": [
+      "Conosci le persone dietro ARGVUS."
+    ],
+    "sections": [
+      {
+        "id": "leadership",
+        "title": "Guida del progetto"
+      },
+      {
+        "id": "maintainers",
+        "title": "Manutentori",
+        "paragraphs": [
+          "ARGVUS è sviluppato e mantenuto da OrbitBits, l'organizzazione alla base di un ecosistema in crescita di software open source. Il progetto è guidato dal suo fondatore; al momento non sono elencati altri manutentori."
+        ]
+      },
+      {
+        "id": "contributors",
+        "title": "Collaboratori della comunità",
+        "paragraphs": [
+          "I contributi della comunità sono benvenuti: codice, documentazione, traduzioni, segnalazioni di bug e idee. Contribuire ad ARGVUS non rende di per sé una persona membro del team del progetto."
+        ]
+      }
+    ]
   },
   "community": {
     "title": "Entra nella comunità ARGVUS",

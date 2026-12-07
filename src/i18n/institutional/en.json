@@ -1,7 +1,8 @@
 {
-  "nav": { "menu": "About", "about": "About ARGVUS", "community": "Community", "philosophy": "Project Philosophy", "privacy": "Privacy Policy" },
+  "nav": { "menu": "About", "about": "About ARGVUS", "team": "Team & Leadership", "community": "Community", "philosophy": "Project Philosophy", "privacy": "Privacy Policy" },
   "toc": "On this page",
   "links": {
+    "communityPage": "Community page",
     "feedback": "Feedback and ideas on GitHub",
     "telegramChannel": "Official channel",
     "telegramGlobal": "Global community",
@@ -18,15 +19,64 @@
     "telegramPrivacy": "Telegram privacy policy"
   },
   "ownership": {
+    "footerNote": "ARGVUS is a project by {org}.",
     "statement": "An independent open-source project owned and maintained by {org}.",
-    "title": "Ownership and Organization",
+    "title": "A project by OrbitBits",
     "about": [
-      "ARGVUS is an open-source project owned and maintained by {org}.",
+      "ARGVUS is developed and maintained by {org}, the organization behind a growing ecosystem of open-source software.",
       "{org} provides the organizational foundation behind ARGVUS, supporting its long-term direction, development, and maintenance.",
       "Although part of the {org} ecosystem, ARGVUS maintains its own identity, official website, documentation, repositories, and community.",
       "The project is developed openly, welcoming genuine community participation, contributions, feedback, and collaboration."
     ],
     "philosophy": "ARGVUS is owned and maintained by {org} while preserving its own project identity, open-source development practices, and community-driven collaboration."
+  },
+  "about": {
+    "metaTitle": "About ARGVUS | Modular Wayland Desktop Environment",
+    "description": "Learn about ARGVUS, its vision, modular architecture, open-source philosophy, and development organization.",
+    "visionTitle": "Vision and open source",
+    "vision": [
+      "ARGVUS aims to be a modular Linux desktop environment that puts user freedom, customization, accessibility and a cohesive experience first.",
+      "It is open-source software under the GPL-3.0 license. The direction of the project is guided by its long-term vision, its technical principles and the needs of its users."
+    ],
+    "philosophyLink": "Read the project philosophy",
+    "founderTitle": "The founder",
+    "founder": "ARGVUS was founded by William C. Canin, who leads the project. He is also the Founder & Chief Executive Officer (CEO) of OrbitBits.",
+    "teamLink": "Meet the team and leadership"
+  },
+  "members": {
+    "william-canin": {
+      "bio": "William C. Canin is the founder and project lead of ARGVUS. He established the project with the vision of building a modular, cohesive and customizable desktop environment for Wayland and Arch Linux. He leads the project's overall direction, architecture, development strategy and long-term vision.",
+      "imageAlt": "Personal monogram of William C. Canin"
+    }
+  },
+  "team": {
+    "title": "Team & Leadership",
+    "metaTitle": "Team & Leadership | ARGVUS",
+    "description": "Meet the founder and project leadership behind ARGVUS, the modular desktop environment for Wayland and Arch Linux.",
+    "eyebrow": "Team",
+    "intro": [
+      "Meet the people behind ARGVUS."
+    ],
+    "sections": [
+      {
+        "id": "leadership",
+        "title": "Project leadership"
+      },
+      {
+        "id": "maintainers",
+        "title": "Maintainers",
+        "paragraphs": [
+          "ARGVUS is developed and maintained by OrbitBits, the organization behind a growing ecosystem of open-source software. The project is led by its founder; no additional maintainers are listed at this time."
+        ]
+      },
+      {
+        "id": "contributors",
+        "title": "Community contributors",
+        "paragraphs": [
+          "Community contributions are welcome: code, documentation, translations, bug reports and ideas. Contributing to ARGVUS does not by itself make someone a member of the project team."
+        ]
+      }
+    ]
   },
   "community": {
     "title": "Join the ARGVUS Community",

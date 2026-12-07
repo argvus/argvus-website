@@ -1,7 +1,8 @@
 {
-  "nav": { "menu": "关于", "about": "关于 ARGVUS", "community": "社区", "philosophy": "项目理念", "privacy": "隐私政策" },
+  "nav": { "menu": "关于", "about": "关于 ARGVUS", "team": "团队与领导", "community": "社区", "philosophy": "项目理念", "privacy": "隐私政策" },
   "toc": "本页内容",
   "links": {
+    "communityPage": "社区页面",
     "feedback": "在 GitHub 上提交反馈与想法",
     "telegramChannel": "官方频道",
     "telegramGlobal": "全球社区",
@@ -18,15 +19,64 @@
     "telegramPrivacy": "Telegram 隐私政策"
   },
   "ownership": {
+    "footerNote": "ARGVUS 是 {org} 旗下项目。",
     "statement": "一个独立的开源项目，归 {org} 所有并由其维护。",
-    "title": "归属与组织",
+    "title": "OrbitBits 旗下项目",
     "about": [
-      "ARGVUS 是一个开源项目，归 {org} 所有并由其维护。",
+      "ARGVUS 由 {org} 开发和维护，它是一个不断成长的开源软件生态背后的组织。",
       "{org} 是 ARGVUS 背后的组织基础，支持其长期方向、开发与维护。",
       "ARGVUS 虽是 {org} 生态的一部分，但保有自己的标识、官方网站、文档、代码仓库和社区。",
       "项目以开放方式开发，欢迎社区的真诚参与、贡献、反馈与协作。"
     ],
     "philosophy": "ARGVUS 归 {org} 所有并由其维护，同时保有自身的项目标识、开源开发实践和由社区推动的协作。"
+  },
+  "about": {
+    "metaTitle": "关于 ARGVUS | 模块化 Wayland 桌面环境",
+    "description": "了解 ARGVUS 的愿景、模块化架构、开源理念以及负责开发的组织。",
+    "visionTitle": "愿景与开源",
+    "vision": [
+      "ARGVUS 希望成为一个模块化的 Linux 桌面环境，把用户自由、可定制性、无障碍和一致的体验放在首位。",
+      "它是采用 GPL-3.0 许可证的开源软件。项目方向由长期愿景、技术原则和用户需求决定。"
+    ],
+    "philosophyLink": "阅读项目理念",
+    "founderTitle": "创始人",
+    "founder": "ARGVUS 由 William C. Canin 创立并主持。他同时是 OrbitBits 的 Founder & Chief Executive Officer (CEO)。",
+    "teamLink": "认识团队与项目领导"
+  },
+  "members": {
+    "william-canin": {
+      "bio": "William C. Canin 是 ARGVUS 的创始人和项目负责人。他创立该项目，旨在为 Wayland 和 Arch Linux 构建一个模块化、协调统一且可定制的桌面环境。他主导项目的总体方向、架构、开发策略和长期愿景。",
+      "imageAlt": "William C. Canin 的个人字母标识"
+    }
+  },
+  "team": {
+    "title": "团队与领导",
+    "metaTitle": "团队与领导 | ARGVUS",
+    "description": "认识 ARGVUS 的创始人与项目负责人。ARGVUS 是面向 Wayland 和 Arch Linux 的模块化桌面环境。",
+    "eyebrow": "团队",
+    "intro": [
+      "认识 ARGVUS 背后的人。"
+    ],
+    "sections": [
+      {
+        "id": "leadership",
+        "title": "项目领导"
+      },
+      {
+        "id": "maintainers",
+        "title": "维护者",
+        "paragraphs": [
+          "ARGVUS 由 OrbitBits 开发和维护。OrbitBits 是一个不断成长的开源软件生态背后的组织。项目由创始人主持，目前没有列出其他维护者。"
+        ]
+      },
+      {
+        "id": "contributors",
+        "title": "社区贡献者",
+        "paragraphs": [
+          "欢迎社区贡献：代码、文档、翻译、错误报告和想法。仅为 ARGVUS 做出贡献并不意味着成为项目团队成员。"
+        ]
+      }
+    ]
   },
   "community": {
     "title": "加入 ARGVUS 社区",

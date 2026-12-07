@@ -772,6 +772,17 @@ footer .brand-wordmark {
   margin: 0 0 32px;
 }
 
+.footer-col p.footer-owner-note {
+  margin-top: 14px;
+}
+
+/* A link inside a sentence, not an item of a column list. */
+.footer-col p.footer-owner-note a {
+  display: inline;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .footer-col > .orbitbits-logo {
   margin-top: 18px;
 }

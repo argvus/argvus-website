@@ -1,4 +1,5 @@
 ---
+import OrbitBitsText from './OrbitBitsText.astro'
 import OrbitBitsLogo from './OrbitBitsLogo.astro'
 import OrbitBitsCopyright from './OrbitBitsCopyright.astro'
 import siteTranslations from '../i18n/site-locales.json'
@@ -39,7 +40,7 @@ const t = isPT
     }
 if (lang !== 'en' && !lang.startsWith('pt-')) Object.assign(t, siteTranslations[lang].footer)
 if (lang === 'pt-pt') adaptEuropeanPortuguese(t)
-const institutionalNav = institutionalContent(lang).nav
+const { nav: institutionalNav, ownership } = institutionalContent(lang)
 const [aboutLink, ...otherResourceLinks] = t.resourceLinks
 const resourceLinks = [
   aboutLink,
@@ -78,6 +79,7 @@ const wordmarkUrl = `${base}brand/argvus-wordmark.svg`
           <img class="brand-wordmark" src={wordmarkUrl} alt="ARGVUS" width="178" height="20" />
         </a>
         <p>{t.tagline}</p>
+        <p class="footer-owner-note"><OrbitBitsText text={ownership.footerNote} /></p>
         <OrbitBitsLogo height={30} />
       </div>
       <div class="footer-col">

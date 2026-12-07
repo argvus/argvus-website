@@ -98,6 +98,41 @@
   color: var(--lp-fg-muted);
 }
 
+.team-member {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+  margin-block-start: 8px;
+}
+
+.team-photo {
+  flex: none;
+  width: 160px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border: 1px solid var(--lp-border);
+}
+
+.team-profile {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+
+.team-profile h3 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+}
+
+.institutional .team-roles {
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+  font-family: var(--lp-mono);
+  font-size: 0.82rem;
+}
+
 .institutional-cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

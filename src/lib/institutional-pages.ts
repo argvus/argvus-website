@@ -1,5 +1,5 @@
 /**
- * Structure shared by the institutional pages (Community, Philosophy, Privacy).
+ * Structure shared by the institutional pages (Team, Community, Philosophy, Privacy).
  * Text lives in `src/i18n/institutional/<locale>.json`; URLs live here so they
  * are declared once for every language.
  */
@@ -8,7 +8,7 @@ export type SiteLang =
   | 'en' | 'pt-br' | 'pt-pt' | 'es' | 'fr' | 'it' | 'zh' | 'ja' | 'de'
   | 'ru' | 'ko' | 'hi' | 'ar' | 'bn' | 'id' | 'ur' | 'vi' | 'tr'
 
-export const INSTITUTIONAL_PAGES = ['community', 'philosophy', 'privacy'] as const
+export const INSTITUTIONAL_PAGES = ['team', 'community', 'philosophy', 'privacy'] as const
 
 export type InstitutionalPageId = (typeof INSTITUTIONAL_PAGES)[number]
 
@@ -26,6 +26,8 @@ export interface Section {
 
 export interface PageContent {
   title: string
+  /** Full document title; defaults to `<title> — ARGVUS`. */
+  metaTitle?: string
   description: string
   eyebrow: string
   updated?: string
@@ -35,17 +37,56 @@ export interface PageContent {
 }
 
 export type LinkId =
-  | 'feedback' | 'telegramChannel' | 'telegramGlobal' | 'telegramBrazil'
+  | 'communityPage' | 'feedback' | 'telegramChannel' | 'telegramGlobal' | 'telegramBrazil'
   | 'issues' | 'security' | 'organization' | 'contributing' | 'repository'
   | 'email' | 'githubPrivacy' | 'googlePrivacy' | 'paypalPrivacy' | 'telegramPrivacy'
 
 /** `{org}` in these texts marks where the OrbitBits link goes. */
 export interface OwnershipContent {
+  footerNote: string
   statement: string
   title: string
   about: string[]
   philosophy: string
 }
+
+export interface AboutContent {
+  metaTitle: string
+  description: string
+  visionTitle: string
+  vision: string[]
+  philosophyLink: string
+  founderTitle: string
+  founder: string
+  teamLink: string
+}
+
+export type MemberId = 'william-canin'
+
+/**
+ * Verified people only. A new maintainer or contributor is one entry here, one
+ * text block per language under `members`, and an image in `src/images/team/`.
+ * `group` is the id of the team page section that lists the person. Role titles
+ * are official and stay in English.
+ */
+export const TEAM: {
+  id: MemberId
+  name: string
+  group: 'leadership' | 'maintainers' | 'contributors'
+  roles: { title: string; at: string }[]
+  github: string
+}[] = [
+  {
+    id: 'william-canin',
+    name: 'William C. Canin',
+    group: 'leadership',
+    roles: [
+      { title: 'Founder & Project Lead', at: 'ARGVUS' },
+      { title: 'Founder & Chief Executive Officer (CEO)', at: 'OrbitBits' },
+    ],
+    github: 'https://github.com/williamcanin',
+  },
+]
 
 /** The organization that owns and maintains ARGVUS. */
 export const ORGANIZATION = { name: 'OrbitBits', url: 'https://orbitbits.com' }
@@ -55,11 +96,15 @@ export type InstitutionalContent = Record<InstitutionalPageId, PageContent> & {
   toc: string
   links: Record<LinkId, string>
   ownership: OwnershipContent
+  about: AboutContent
+  members: Record<MemberId, { bio: string; imageAlt: string }>
 }
 
 export const CONTACT_EMAIL = 'hello.argvus@gmail.com'
 
 export const LINK_TARGETS: Record<LinkId, { href: string; icon: string }> = {
+  // A path without a scheme is a page of this site, in the current language.
+  communityPage: { href: 'community/', icon: 'fa-solid fa-users' },
   feedback: { href: 'https://github.com/argvus/feedback/issues', icon: 'fa-regular fa-comments' },
   telegramChannel: { href: 'https://t.me/argvusdesktop', icon: 'fa-brands fa-telegram' },
   telegramGlobal: { href: 'https://t.me/argvuscommunity', icon: 'fa-brands fa-telegram' },
@@ -78,6 +123,9 @@ export const LINK_TARGETS: Record<LinkId, { href: string; icon: string }> = {
 
 /** Links rendered under each section, keyed by page and section id. */
 export const SECTION_LINKS: Record<InstitutionalPageId, Record<string, LinkId[]>> = {
+  team: {
+    contributors: ['communityPage', 'contributing', 'organization'],
+  },
   community: {
     questions: ['feedback', 'telegramGlobal', 'telegramBrazil', 'telegramChannel'],
     issues: ['issues', 'security'],

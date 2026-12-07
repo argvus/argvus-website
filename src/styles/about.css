@@ -155,13 +155,17 @@
   margin-bottom: 0;
 }
 
-.about-ownership {
+.about-block {
   margin-top: 48px;
   padding-top: 32px;
   border-top: 1px dashed var(--lp-border-strong);
 }
 
-.about-ownership h2 {
+.about-block a:not(.orbitbits-logo) {
+  color: var(--lp-accent);
+}
+
+.about-block h2 {
   margin: 0 0 16px;
   font-size: 1.35rem;
 }

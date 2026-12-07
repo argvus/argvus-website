@@ -1,7 +1,7 @@
 ---
 import OrbitBitsText from './OrbitBitsText.astro'
 import OrbitBitsLogo from './OrbitBitsLogo.astro'
-import { institutionalContent } from '../lib/institutional-content'
+import { institutionalContent, SITE_LANGUAGES } from '../lib/institutional-content'
 import argvusPronunciationEn from '../midia/audio/spoken-argvus/men/argvus-en.mp3'
 import '@fontsource/ibm-plex-sans/400.css'
 import '@fontsource/ibm-plex-sans/500.css'
@@ -101,7 +101,9 @@ const t = isPT
 if (lang !== 'en' && !lang.startsWith('pt-')) Object.assign(t, siteTranslations[lang].about)
 const htmlLanguages: Record<string, string> = { en: 'en', 'pt-br': 'pt-BR', 'pt-pt': 'pt-PT', es: 'es', fr: 'fr', it: 'it', zh: 'zh-CN', ja: 'ja', de: 'de', ru: 'ru', ko: 'ko', hi: 'hi-IN', ar: 'ar', bn: 'bn-BD', id: 'id-ID', ur: 'ur-PK', vi: 'vi-VN', tr: 'tr-TR' }
 t.htmlLang = htmlLanguages[lang]
-const { ownership } = institutionalContent(lang)
+const { ownership, about } = institutionalContent(lang)
+t.title = about.metaTitle
+t.description = about.description
 if (lang === 'pt-pt') adaptEuropeanPortuguese(t)
 ---
 
@@ -115,6 +117,8 @@ if (lang === 'pt-pt') adaptEuropeanPortuguese(t)
     <meta name="keywords" content={t.keywords} />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href={pageUrl} />
+    {SITE_LANGUAGES.map(({ code, htmlLang }) => <link rel="alternate" hreflang={htmlLang} href={siteUrl + base + (code === 'en' ? '' : code + '/') + 'about/'} />)}
+    <link rel="alternate" hreflang="x-default" href={siteUrl + base + 'about/'} />
     <link rel="alternate" type="application/rss+xml" title={`ARGVUS RSS — ${t.htmlLang}`} href={rssUrl} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="ARGVUS" />
@@ -212,10 +216,22 @@ if (lang === 'pt-pt') adaptEuropeanPortuguese(t)
             <p>{t.aboutText2}</p>
           </div>
 
-          <section class="about-text about-ownership" aria-labelledby="ownership-title">
+          <section class="about-text about-block" aria-labelledby="vision-title">
+            <h2 id="vision-title">{about.visionTitle}</h2>
+            {about.vision.map((paragraph) => <p>{paragraph}</p>)}
+            <p><a href={link('philosophy/')}>{about.philosophyLink} <span aria-hidden="true">→</span></a></p>
+          </section>
+
+          <section class="about-text about-block" aria-labelledby="ownership-title">
             <h2 id="ownership-title">{ownership.title}</h2>
             {ownership.about.map((paragraph) => <p><OrbitBitsText text={paragraph} plain /></p>)}
             <p><OrbitBitsLogo height={48} /></p>
+          </section>
+
+          <section class="about-text about-block" aria-labelledby="founder-title">
+            <h2 id="founder-title">{about.founderTitle}</h2>
+            <p>{about.founder}</p>
+            <p><a href={link('team/')}>{about.teamLink} <span aria-hidden="true">→</span></a></p>
           </section>
 
           <p class="about-back">

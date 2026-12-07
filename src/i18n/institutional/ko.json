@@ -1,7 +1,8 @@
 {
-  "nav": { "menu": "소개", "about": "ARGVUS 소개", "community": "커뮤니티", "philosophy": "프로젝트 철학", "privacy": "개인정보 처리방침" },
+  "nav": { "menu": "소개", "about": "ARGVUS 소개", "team": "팀과 리더십", "community": "커뮤니티", "philosophy": "프로젝트 철학", "privacy": "개인정보 처리방침" },
   "toc": "이 페이지의 내용",
   "links": {
+    "communityPage": "커뮤니티 페이지",
     "feedback": "GitHub에서 피드백과 아이디어 남기기",
     "telegramChannel": "공식 채널",
     "telegramGlobal": "글로벌 커뮤니티",
@@ -18,15 +19,64 @@
     "telegramPrivacy": "Telegram 개인정보 처리방침"
   },
   "ownership": {
+    "footerNote": "ARGVUS는 {org} 프로젝트입니다.",
     "statement": "{org}가 소유하고 유지 관리하는 독립적인 오픈 소스 프로젝트입니다.",
-    "title": "소유 및 조직",
+    "title": "OrbitBits 프로젝트",
     "about": [
-      "ARGVUS는 {org}가 소유하고 유지 관리하는 오픈 소스 프로젝트입니다.",
+      "ARGVUS는 성장하는 오픈 소스 소프트웨어 생태계를 이끄는 조직 {org}가 개발하고 유지 관리합니다.",
       "{org}는 ARGVUS의 조직적 기반으로서 장기적인 방향, 개발, 유지 관리를 뒷받침합니다.",
       "ARGVUS는 {org} 생태계의 일부이면서도 고유한 정체성, 공식 웹사이트, 문서, 저장소, 커뮤니티를 유지합니다.",
       "프로젝트는 공개적으로 개발되며 커뮤니티의 진정성 있는 참여, 기여, 피드백, 협업을 환영합니다."
     ],
     "philosophy": "ARGVUS는 {org}가 소유하고 유지 관리하며, 고유한 프로젝트 정체성과 오픈 소스 개발 방식, 커뮤니티가 이끄는 협업을 지켜 나갑니다."
+  },
+  "about": {
+    "metaTitle": "ARGVUS 소개 | 모듈형 Wayland 데스크톱 환경",
+    "description": "ARGVUS의 비전, 모듈형 아키텍처, 오픈 소스 철학, 개발 조직을 알아보세요.",
+    "visionTitle": "비전과 오픈 소스",
+    "vision": [
+      "ARGVUS는 사용자의 자유, 사용자 설정, 접근성, 일관된 경험을 우선하는 모듈형 Linux 데스크톱 환경을 지향합니다.",
+      "GPL-3.0 라이선스를 따르는 오픈 소스 소프트웨어입니다. 프로젝트의 방향은 장기 비전, 기술 원칙, 사용자의 필요에 따라 정해집니다."
+    ],
+    "philosophyLink": "프로젝트 철학 읽기",
+    "founderTitle": "창립자",
+    "founder": "ARGVUS는 William C. Canin이 창립해 이끌고 있습니다. 그는 OrbitBits의 Founder & Chief Executive Officer (CEO)이기도 합니다.",
+    "teamLink": "팀과 리더십 보기"
+  },
+  "members": {
+    "william-canin": {
+      "bio": "William C. Canin은 ARGVUS의 창립자이자 프로젝트 리드입니다. Wayland와 Arch Linux를 위한 모듈형이며 일관되고 사용자 설정이 가능한 데스크톱 환경을 만들겠다는 비전으로 프로젝트를 시작했습니다. 프로젝트의 전반적인 방향, 아키텍처, 개발 전략, 장기 비전을 이끌고 있습니다.",
+      "imageAlt": "William C. Canin의 개인 모노그램"
+    }
+  },
+  "team": {
+    "title": "팀과 리더십",
+    "metaTitle": "팀과 리더십 | ARGVUS",
+    "description": "Wayland와 Arch Linux를 위한 모듈형 데스크톱 환경 ARGVUS의 창립자와 프로젝트 리더십을 소개합니다.",
+    "eyebrow": "팀",
+    "intro": [
+      "ARGVUS를 만드는 사람들을 소개합니다."
+    ],
+    "sections": [
+      {
+        "id": "leadership",
+        "title": "프로젝트 리더십"
+      },
+      {
+        "id": "maintainers",
+        "title": "메인테이너",
+        "paragraphs": [
+          "ARGVUS는 성장하는 오픈 소스 소프트웨어 생태계를 이끄는 조직 OrbitBits가 개발하고 유지 관리합니다. 프로젝트는 창립자가 이끌며, 현재 등록된 다른 메인테이너는 없습니다."
+        ]
+      },
+      {
+        "id": "contributors",
+        "title": "커뮤니티 기여자",
+        "paragraphs": [
+          "코드, 문서, 번역, 버그 제보, 아이디어 등 커뮤니티의 기여를 환영합니다. ARGVUS에 기여했다는 것만으로 프로젝트 팀의 구성원이 되는 것은 아닙니다."
+        ]
+      }
+    ]
   },
   "community": {
     "title": "ARGVUS 커뮤니티에 참여하세요",

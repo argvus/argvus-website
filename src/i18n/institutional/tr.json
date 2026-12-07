@@ -1,7 +1,8 @@
 {
-  "nav": { "menu": "Hakkında", "about": "ARGVUS Hakkında", "community": "Topluluk", "philosophy": "Proje Felsefesi", "privacy": "Gizlilik Politikası" },
+  "nav": { "menu": "Hakkında", "about": "ARGVUS Hakkında", "team": "Ekip ve Yönetim", "community": "Topluluk", "philosophy": "Proje Felsefesi", "privacy": "Gizlilik Politikası" },
   "toc": "Bu sayfada",
   "links": {
+    "communityPage": "Topluluk sayfası",
     "feedback": "GitHub'da geri bildirim ve fikirler",
     "telegramChannel": "Resmi kanal",
     "telegramGlobal": "Küresel topluluk",
@@ -18,15 +19,64 @@
     "telegramPrivacy": "Telegram gizlilik politikası"
   },
   "ownership": {
+    "footerNote": "ARGVUS bir {org} projesidir.",
     "statement": "Sahipliği ve bakımı {org} tarafından üstlenilen bağımsız bir açık kaynak projesi.",
-    "title": "Sahiplik ve organizasyon",
+    "title": "Bir OrbitBits projesi",
     "about": [
-      "ARGVUS, sahipliği ve bakımı {org} tarafından üstlenilen bir açık kaynak projesidir.",
+      "ARGVUS, büyüyen bir açık kaynak yazılım ekosisteminin arkasındaki organizasyon olan {org} tarafından geliştirilir ve sürdürülür.",
       "{org}, ARGVUS'un arkasındaki kurumsal temeli oluşturur; uzun vadeli yönünü, geliştirilmesini ve bakımını destekler.",
       "ARGVUS, {org} ekosisteminin bir parçası olmakla birlikte kendi kimliğini, resmî web sitesini, belgelerini, depolarını ve topluluğunu korur.",
       "Proje açık biçimde geliştirilir; topluluğun içten katılımını, katkılarını, geri bildirimlerini ve iş birliğini memnuniyetle karşılar."
     ],
     "philosophy": "ARGVUS'un sahipliği ve bakımı {org} tarafından üstlenilir; proje kendi kimliğini, açık kaynak geliştirme uygulamalarını ve topluluk odaklı iş birliğini korur."
+  },
+  "about": {
+    "metaTitle": "ARGVUS Hakkında | Modüler Wayland Masaüstü Ortamı",
+    "description": "ARGVUS'u, vizyonunu, modüler mimarisini, açık kaynak felsefesini ve geliştiren organizasyonu tanıyın.",
+    "visionTitle": "Vizyon ve açık kaynak",
+    "vision": [
+      "ARGVUS; kullanıcı özgürlüğünü, özelleştirmeyi, erişilebilirliği ve bütünlüklü bir deneyimi önceleyen modüler bir Linux masaüstü ortamı olmayı hedefler.",
+      "GPL-3.0 lisanslı açık kaynak bir yazılımdır. Projenin yönü uzun vadeli vizyonu, teknik ilkeleri ve kullanıcılarının ihtiyaçlarıyla belirlenir."
+    ],
+    "philosophyLink": "Proje felsefesini okuyun",
+    "founderTitle": "Kurucu",
+    "founder": "ARGVUS, projeyi yöneten William C. Canin tarafından kuruldu. Kendisi aynı zamanda OrbitBits'in Founder & Chief Executive Officer (CEO) görevini üstlenir.",
+    "teamLink": "Ekip ve yönetimle tanışın"
+  },
+  "members": {
+    "william-canin": {
+      "bio": "William C. Canin, ARGVUS'un kurucusu ve proje lideridir. Projeyi, Wayland ve Arch Linux için modüler, bütünlüklü ve özelleştirilebilir bir masaüstü ortamı oluşturma vizyonuyla başlattı. Projenin genel yönünü, mimarisini, geliştirme stratejisini ve uzun vadeli vizyonunu yönetir.",
+      "imageAlt": "William C. Canin'in kişisel monogramı"
+    }
+  },
+  "team": {
+    "title": "Ekip ve Yönetim",
+    "metaTitle": "Ekip ve Yönetim | ARGVUS",
+    "description": "Wayland ve Arch Linux için modüler masaüstü ortamı ARGVUS'un kurucusu ve proje yönetimiyle tanışın.",
+    "eyebrow": "Ekip",
+    "intro": [
+      "ARGVUS'un arkasındaki insanlarla tanışın."
+    ],
+    "sections": [
+      {
+        "id": "leadership",
+        "title": "Proje yönetimi"
+      },
+      {
+        "id": "maintainers",
+        "title": "Bakımcılar",
+        "paragraphs": [
+          "ARGVUS, büyüyen bir açık kaynak yazılım ekosisteminin arkasındaki organizasyon olan OrbitBits tarafından geliştirilir ve sürdürülür. Projeyi kurucusu yönetir; şu anda listelenen başka bakımcı yoktur."
+        ]
+      },
+      {
+        "id": "contributors",
+        "title": "Topluluk katkıcıları",
+        "paragraphs": [
+          "Topluluk katkıları memnuniyetle karşılanır: kod, belgeler, çeviriler, hata bildirimleri ve fikirler. ARGVUS'a katkıda bulunmak tek başına kimseyi proje ekibinin üyesi yapmaz."
+        ]
+      }
+    ]
   },
   "community": {
     "title": "ARGVUS topluluğuna katılın",

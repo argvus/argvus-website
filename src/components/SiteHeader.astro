@@ -6,7 +6,7 @@ import { institutionalContent } from '../lib/institutional-content'
 
 interface Props {
   lang: 'en' | 'pt-br' | 'pt-pt' | 'es' | 'fr' | 'it' | 'zh' | 'ja' | 'de' | 'ru' | 'ko' | 'hi' | 'ar' | 'bn' | 'id' | 'ur' | 'vi' | 'tr'
-  page: 'home' | 'about' | 'news' | 'community' | 'philosophy' | 'privacy'
+  page: 'home' | 'about' | 'news' | 'team' | 'community' | 'philosophy' | 'privacy'
   newsPath?: string
   isBeta: boolean
   contributionEnabled: boolean
@@ -26,6 +26,7 @@ const languageBase = page === 'home' || page === 'news' ? '' : `${page}/`
 const institutionalNav = institutionalContent(lang).nav
 const aboutLinks = [
   { id: 'about', label: institutionalNav.about, icon: 'fa-solid fa-circle-info' },
+  { id: 'team', label: institutionalNav.team, icon: 'fa-solid fa-people-group' },
   { id: 'community', label: institutionalNav.community, icon: 'fa-solid fa-users' },
   { id: 'philosophy', label: institutionalNav.philosophy, icon: 'fa-solid fa-compass' },
   { id: 'privacy', label: institutionalNav.privacy, icon: 'fa-solid fa-user-shield' },

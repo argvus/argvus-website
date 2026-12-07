@@ -1,7 +1,8 @@
 {
-  "nav": { "menu": "概要", "about": "ARGVUS について", "community": "コミュニティ", "philosophy": "プロジェクトの理念", "privacy": "プライバシーポリシー" },
+  "nav": { "menu": "概要", "about": "ARGVUS について", "team": "チームとリーダーシップ", "community": "コミュニティ", "philosophy": "プロジェクトの理念", "privacy": "プライバシーポリシー" },
   "toc": "このページの内容",
   "links": {
+    "communityPage": "コミュニティページ",
     "feedback": "GitHub でのフィードバックとアイデア",
     "telegramChannel": "公式チャンネル",
     "telegramGlobal": "グローバルコミュニティ",
@@ -18,15 +19,64 @@
     "telegramPrivacy": "Telegram のプライバシーポリシー"
   },
   "ownership": {
+    "footerNote": "ARGVUS は {org} のプロジェクトです。",
     "statement": "{org} が所有・メンテナンスする、独立したオープンソースプロジェクトです。",
-    "title": "所有と組織",
+    "title": "OrbitBits のプロジェクト",
     "about": [
-      "ARGVUS は、{org} が所有しメンテナンスするオープンソースプロジェクトです。",
+      "ARGVUS は、成長を続けるオープンソースソフトウェアのエコシステムを担う組織 {org} が開発・メンテナンスしています。",
       "{org} は ARGVUS を支える組織基盤として、長期的な方向性、開発、メンテナンスを支えています。",
       "ARGVUS は {org} のエコシステムの一部でありながら、独自のアイデンティティ、公式サイト、ドキュメント、リポジトリ、コミュニティを持っています。",
       "プロジェクトはオープンに開発されており、コミュニティの心からの参加、貢献、フィードバック、協力を歓迎します。"
     ],
     "philosophy": "ARGVUS は {org} が所有しメンテナンスしつつ、独自のプロジェクトとしてのアイデンティティ、オープンソースの開発手法、コミュニティ主導の協力を保ちます。"
+  },
+  "about": {
+    "metaTitle": "ARGVUS について | モジュール式 Wayland デスクトップ環境",
+    "description": "ARGVUS のビジョン、モジュール式アーキテクチャ、オープンソースの理念、開発を担う組織をご紹介します。",
+    "visionTitle": "ビジョンとオープンソース",
+    "vision": [
+      "ARGVUS は、ユーザーの自由、カスタマイズ性、アクセシビリティ、一貫した体験を最優先するモジュール式の Linux デスクトップ環境を目指しています。",
+      "GPL-3.0 ライセンスのオープンソースソフトウェアです。プロジェクトの方向性は、長期的なビジョン、技術的原則、利用者のニーズに基づいて決まります。"
+    ],
+    "philosophyLink": "プロジェクトの理念を読む",
+    "founderTitle": "創設者",
+    "founder": "ARGVUS は William C. Canin が創設し、プロジェクトを率いています。同氏は OrbitBits の Founder & Chief Executive Officer (CEO) でもあります。",
+    "teamLink": "チームとリーダーシップを見る"
+  },
+  "members": {
+    "william-canin": {
+      "bio": "William C. Canin は ARGVUS の創設者でありプロジェクトリードです。Wayland と Arch Linux 向けに、モジュール式で一貫性があり、カスタマイズ可能なデスクトップ環境を作るという構想のもとにプロジェクトを立ち上げました。プロジェクト全体の方向性、アーキテクチャ、開発戦略、長期的なビジョンを主導しています。",
+      "imageAlt": "William C. Canin の個人モノグラム"
+    }
+  },
+  "team": {
+    "title": "チームとリーダーシップ",
+    "metaTitle": "チームとリーダーシップ | ARGVUS",
+    "description": "Wayland と Arch Linux 向けモジュール式デスクトップ環境 ARGVUS の創設者とプロジェクトリーダーシップをご紹介します。",
+    "eyebrow": "チーム",
+    "intro": [
+      "ARGVUS を支える人々をご紹介します。"
+    ],
+    "sections": [
+      {
+        "id": "leadership",
+        "title": "プロジェクトリーダーシップ"
+      },
+      {
+        "id": "maintainers",
+        "title": "メンテナー",
+        "paragraphs": [
+          "ARGVUS は、成長を続けるオープンソースソフトウェアのエコシステムを担う組織 OrbitBits が開発・メンテナンスしています。プロジェクトは創設者が率いており、現時点で他のメンテナーは掲載していません。"
+        ]
+      },
+      {
+        "id": "contributors",
+        "title": "コミュニティの貢献者",
+        "paragraphs": [
+          "コード、ドキュメント、翻訳、バグ報告、アイデアなど、コミュニティからの貢献を歓迎します。ARGVUS への貢献だけでプロジェクトチームの一員になるわけではありません。"
+        ]
+      }
+    ]
   },
   "community": {
     "title": "ARGVUS コミュニティに参加する",

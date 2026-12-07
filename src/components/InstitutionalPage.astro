@@ -10,6 +10,7 @@ import '../styles/landing.css'
 import '../styles/institutional.css'
 import SiteHeader from './SiteHeader.astro'
 import SiteFooter from './SiteFooter.astro'
+import TeamMember from './TeamMember.astro'
 import OrbitBitsText from './OrbitBitsText.astro'
 import OrbitBitsLogo from './OrbitBitsLogo.astro'
 import siteConfig from '../site-config.json'
@@ -18,7 +19,7 @@ import { getImage } from 'astro:assets'
 import previewImage from '../images/desktop/preview-theme-argvus-dark.png'
 import { institutionalContent, SITE_LANGUAGES } from '../lib/institutional-content'
 import { loadPhilosophy } from '../lib/philosophy'
-import { CARD_SECTIONS, LINK_TARGETS, SECTION_LINKS } from '../lib/institutional-pages'
+import { CARD_SECTIONS, LINK_TARGETS, SECTION_LINKS, TEAM } from '../lib/institutional-pages'
 import type { InstitutionalPageId, SiteLang } from '../lib/institutional-pages'
 
 interface Props {
@@ -37,17 +38,21 @@ const urlFor = (code: string) => {
   return siteUrl + base + prefix + page + '/'
 }
 const canonical = urlFor(lang)
-const title = `${t.title} — ARGVUS`
+const title = t.metaTitle ?? `${t.title} — ARGVUS`
 const socialImage = await getImage({ src: previewImage, width: 1200, height: 630, fit: 'cover', format: 'png' })
 const image = new URL(socialImage.src, siteUrl).href
 const isBeta = versionInfo.version.startsWith('0.')
 const contributionEnabled = siteConfig.page_home.contributionLinks.enable
 const hasToc = page === 'privacy'
 const philosophy = page === 'philosophy' ? await loadPhilosophy(lang) : undefined
+// Site pages are written without a scheme and follow the current language.
+const localize = (href: string) => /^[a-z]+:/.test(href) ? href : base + (lang === 'en' ? '' : lang + '/') + href
 const sectionLinks = (id: string) => (SECTION_LINKS[page][id] ?? []).map((key) => ({
-  ...LINK_TARGETS[key],
+  href: localize(LINK_TARGETS[key].href),
+  icon: LINK_TARGETS[key].icon,
   label: content.links[key],
 }))
+const members = (id: string) => page === 'team' ? TEAM.filter(({ group }) => group === id) : []
 const isCard = (id: string) => page === 'community' && id in CARD_SECTIONS
 // Cards are contiguous, so they split the page into lead, card grid and the rest.
 const lead = t.sections.slice(0, Math.max(0, t.sections.findIndex(({ id }) => isCard(id))))
@@ -135,6 +140,9 @@ const groups = [
                   {grid && <i class={CARD_SECTIONS[section.id]} aria-hidden="true"></i>}
                   {section.title}
                 </h2>
+                {members(section.id).map((member) => (
+                  <TeamMember member={member} bio={content.members[member.id].bio} imageAlt={content.members[member.id].imageAlt} />
+                ))}
                 {section.paragraphs?.map((paragraph) => <p>{paragraph}</p>)}
                 {section.list && (
                   <ul>

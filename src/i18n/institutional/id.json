@@ -1,7 +1,8 @@
 {
-  "nav": { "menu": "Tentang", "about": "Tentang ARGVUS", "community": "Komunitas", "philosophy": "Filosofi Proyek", "privacy": "Kebijakan Privasi" },
+  "nav": { "menu": "Tentang", "about": "Tentang ARGVUS", "team": "Tim dan Kepemimpinan", "community": "Komunitas", "philosophy": "Filosofi Proyek", "privacy": "Kebijakan Privasi" },
   "toc": "Di halaman ini",
   "links": {
+    "communityPage": "Halaman komunitas",
     "feedback": "Masukan dan ide di GitHub",
     "telegramChannel": "Kanal resmi",
     "telegramGlobal": "Komunitas global",
@@ -18,15 +19,64 @@
     "telegramPrivacy": "Kebijakan privasi Telegram"
   },
   "ownership": {
+    "footerNote": "ARGVUS adalah proyek {org}.",
     "statement": "Proyek sumber terbuka independen yang dimiliki dan dipelihara oleh {org}.",
-    "title": "Kepemilikan dan Organisasi",
+    "title": "Sebuah proyek OrbitBits",
     "about": [
-      "ARGVUS adalah proyek sumber terbuka yang dimiliki dan dipelihara oleh {org}.",
+      "ARGVUS dikembangkan dan dipelihara oleh {org}, organisasi di balik ekosistem perangkat lunak sumber terbuka yang terus berkembang.",
       "{org} menjadi landasan organisasi di balik ARGVUS, mendukung arah jangka panjang, pengembangan, dan pemeliharaannya.",
       "Meskipun bagian dari ekosistem {org}, ARGVUS tetap memiliki identitas, situs web resmi, dokumentasi, repositori, dan komunitasnya sendiri.",
       "Proyek ini dikembangkan secara terbuka dan menyambut partisipasi tulus komunitas, kontribusi, masukan, dan kolaborasi."
     ],
     "philosophy": "ARGVUS dimiliki dan dipelihara oleh {org} dengan tetap menjaga identitas proyeknya sendiri, praktik pengembangan sumber terbuka, dan kolaborasi yang digerakkan komunitas."
+  },
+  "about": {
+    "metaTitle": "Tentang ARGVUS | Lingkungan Desktop Wayland Modular",
+    "description": "Pelajari ARGVUS, visinya, arsitektur modular, filosofi sumber terbuka, dan organisasi pengembangnya.",
+    "visionTitle": "Visi dan sumber terbuka",
+    "vision": [
+      "ARGVUS bertujuan menjadi lingkungan desktop Linux modular yang mengutamakan kebebasan pengguna, kustomisasi, aksesibilitas, dan pengalaman yang padu.",
+      "ARGVUS adalah perangkat lunak sumber terbuka berlisensi GPL-3.0. Arah proyek dipandu oleh visi jangka panjang, prinsip teknis, dan kebutuhan penggunanya."
+    ],
+    "philosophyLink": "Baca filosofi proyek",
+    "founderTitle": "Pendiri",
+    "founder": "ARGVUS didirikan oleh William C. Canin, yang memimpin proyek ini. Ia juga Founder & Chief Executive Officer (CEO) OrbitBits.",
+    "teamLink": "Kenali tim dan pimpinan"
+  },
+  "members": {
+    "william-canin": {
+      "bio": "William C. Canin adalah pendiri dan pemimpin proyek ARGVUS. Ia memulai proyek ini dengan visi membangun lingkungan desktop yang modular, padu, dan dapat disesuaikan untuk Wayland dan Arch Linux. Ia memimpin arah keseluruhan, arsitektur, strategi pengembangan, dan visi jangka panjang proyek.",
+      "imageAlt": "Monogram pribadi William C. Canin"
+    }
+  },
+  "team": {
+    "title": "Tim dan Kepemimpinan",
+    "metaTitle": "Tim dan Kepemimpinan | ARGVUS",
+    "description": "Kenali pendiri dan pimpinan proyek ARGVUS, lingkungan desktop modular untuk Wayland dan Arch Linux.",
+    "eyebrow": "Tim",
+    "intro": [
+      "Kenali orang-orang di balik ARGVUS."
+    ],
+    "sections": [
+      {
+        "id": "leadership",
+        "title": "Pimpinan proyek"
+      },
+      {
+        "id": "maintainers",
+        "title": "Pemelihara",
+        "paragraphs": [
+          "ARGVUS dikembangkan dan dipelihara oleh OrbitBits, organisasi di balik ekosistem perangkat lunak sumber terbuka yang terus berkembang. Proyek ini dipimpin oleh pendirinya; saat ini belum ada pemelihara lain yang dicantumkan."
+        ]
+      },
+      {
+        "id": "contributors",
+        "title": "Kontributor komunitas",
+        "paragraphs": [
+          "Kontribusi komunitas disambut: kode, dokumentasi, terjemahan, laporan bug, dan gagasan. Berkontribusi pada ARGVUS saja tidak serta-merta menjadikan seseorang anggota tim proyek."
+        ]
+      }
+    ]
   },
   "community": {
     "title": "Bergabunglah dengan komunitas ARGVUS",
