@@ -1,0 +1,203 @@
+# Development
+
+This document covers how to work on the ARGVUS website: the Astro and Starlight project that publishes the ARGVUS site and its documentation.
+
+The project documentation (the pages about ARGVUS itself) is not stored here. Each ARGVUS project keeps its documentation in its own `docs/` folder, and this site reads and publishes it. See [Where the documentation comes from](#where-the-documentation-comes-from).
+
+## Requirements
+
+- Node.js 22 (the version used by the deploy workflow in `.github/workflows/deploy.yml`).
+- npm, with the lockfile in the repository (`npm ci`).
+- Git.
+- Optional, for news translation: one of the CLIs OpenCode, Codex or Claude Code, installed and signed in with its own tool. See [Translate a news post](#translate-a-news-post).
+- Optional, for news editing: an editor executable set in `news.editor` in `src/site-config.json`.
+
+Node.js and npm versions are not pinned in `package.json`. The versions above are the ones the project's CI uses.
+
+## Install and run
+
+```sh
+npm ci
+npm run dev
+```
+
+`npm run dev` generates the documentation pages and the sidebar, removes version snapshots, and starts the Astro development server. `make serve` runs the same command.
+
+To stop the development server, run:
+
+```sh
+npm run stop
+```
+
+## Build and preview
+
+```sh
+npm run build
+npm run preview
+```
+
+`npm run build` runs these steps in order:
+
+1. `generate`: runs `generate:docs` and `generate:sidebar`.
+2. `check:links`: checks the internal links of the documentation.
+3. `clean:versions`: removes generated version snapshots.
+4. `astro build`: builds the site into `dist/`.
+5. `create-sitemap-alias.mjs`: makes `dist/sitemap.xml` the sitemap file.
+6. `clean:versions`: removes version snapshots again.
+
+`make build` runs `npm run build`. `make clean` removes `dist`, `node_modules` and `.jekyll-cache`.
+
+### Broken links can fail the build
+
+`check:links` checks every internal link in the loaded documentation and in the landing page links written in `src/**/*.astro`. If any link points to a page that does not exist, the command exits with an error and the build stops.
+
+Those documentation pages come from other ARGVUS repositories. A broken link there blocks this site's build until the link is fixed in the source repository. Run `npm run check:links` on its own to see the list of broken links.
+
+## Commands
+
+Run `npm run help` to list the npm scripts. Its descriptions are written in Portuguese.
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Generates the documentation and sidebar, then starts the Astro development server. |
+| `npm run stop` | Stops the Astro development server. |
+| `npm run build` | Runs the full production build (see above). |
+| `npm run preview` | Serves the last build in `dist/` locally. |
+| `npm run generate` | Runs `generate:docs` and `generate:sidebar`. |
+| `npm run generate:docs` | Writes the documentation pages to `src/content/docs/`. |
+| `npm run generate:sidebar` | Writes `src/lib/generated-sidebar.mjs`. |
+| `npm run check:links` | Checks the internal documentation links. |
+| `npm run test:links` | Runs the tests of the link checker. |
+| `npm run clean:versions` | Removes generated version snapshots. |
+| `npm run create:post` | Creates a news post in English. |
+| `npm run edit:post` | Opens an English news post in the configured editor. |
+| `npm run delete:post` | Deletes an English news post and its translations. |
+| `npm run translate:posts` | Translates English news posts with a local CLI. |
+| `npm run astro -- <args>` | Runs the Astro CLI with the given arguments. |
+
+Makefile targets:
+
+| Target | What it does |
+| --- | --- |
+| `make build` | Runs `npm run build`. |
+| `make serve` | Runs `npm run dev`. |
+| `make clean` | Removes `dist`, `node_modules` and `.jekyll-cache`. |
+| `make push` | Commits all changes with `git add .` and a timestamp message, then pushes the current branch to every remote. |
+| `make push-lease` | Same commit step as `make push`, then pushes with `--force-with-lease`. |
+| `make branch:del <branch>` | Deletes the branch on every remote and locally. |
+
+Warning: `make push` and `make push-lease` create a commit automatically, including every change in the working tree. Check `git status` before using them.
+
+## Where the documentation comes from
+
+The documentation sources are listed in `documentation` in `src/site-config.json`:
+
+- `url_base` is `https://github.com/argvus`.
+- Each entry in `projects` names a repository, the folder to read (`path`, always `docs`), the branch (`main`) and a label.
+- The project marked `root: true` (`argvus`) is served without a project prefix. The others are served under their own project name.
+
+The loader (`src/lib/documentation/loader.ts`) works like this:
+
+- If the repository exists as a sibling checkout at `../../de/<repository>`, relative to the directory where the command runs, it is read from disk. Run the commands from the project root so this path resolves.
+- Otherwise it is read from GitHub through `url_base`. If the `GITHUB_TOKEN` environment variable is set, it is sent as a bearer token.
+- Only `.md` files inside `docs/<locale>/` are read. A locale folder must be one of the locales in `src/lib/documentation/locales.ts`. Other folders, such as `internal`, are skipped with a warning.
+- A project that has no `docs` folder, or that fails to load, is skipped with a warning. The build does not stop for it.
+
+The generated pages go to `src/content/docs/`. That folder and the `src/content/docs/pt/` copy are regenerated by `npm run generate:docs`, which deletes their contents first. Do not edit them by hand. They are ignored by Git: `.gitignore` ignores `src/content/*` except `src/content/news/`.
+
+The sidebar is generated by `npm run generate:sidebar` into `src/lib/generated-sidebar.mjs`. That file is tracked in Git, so regenerate it rather than editing it. The sidebar code has special handling for `user-guide` and `developer-guide` folder names, so pages placed in those folders are grouped in the sidebar. Other folder layouts are also loaded.
+
+To change the documentation, edit the `docs/` folder of the project that owns the page, not this repository.
+
+## News posts
+
+English posts live in `src/content/news/<slug>.md`. Translations live in `src/content/news/<locale>/<slug>.md`. Post URLs are `/news/<slug>/` for English and `/news/<locale>/<slug>/` for other languages, for example `/news/pt-br/<slug>/`. The site also publishes a feed at `/news/feed.xml`.
+
+### Create a post
+
+```sh
+npm run create:post
+# Or pass the title directly:
+npm run create:post -- "A New Release"
+```
+
+Without a title argument, the command asks for one. It stores the title in the front matter and creates a slug from it: lowercase, without accents, with spaces and punctuation changed to hyphens. It refuses to overwrite an existing post.
+
+The front matter has an author name and an optional profile link:
+
+```yaml
+author:
+  name: "Author Name"
+  link: "https://example.com"
+```
+
+### Edit a post
+
+```sh
+npm run edit:post
+```
+
+The command lists English posts and opens the selected file in the editor set in `news.editor` in `src/site-config.json`, for example `"/usr/bin/vim"`. Enter `0` to cancel.
+
+### Delete a post
+
+```sh
+npm run delete:post
+```
+
+Choose a post from the menu and enter `s` at the confirmation prompt. The English post and all its translations are removed. Enter `0` at the menu, or any answer other than `s` at the confirmation, to cancel without deleting files.
+
+### Translate a news post
+
+Run this from the project root in an interactive terminal:
+
+```sh
+npm run translate:posts
+```
+
+1. **Choose the English post.** The menu lists only posts that are missing at least one translation. Choose a number for one post, the last numbered option for all listed posts, or `0` to cancel. If every post is fully translated, the command exits without showing the menus.
+2. **Choose a translation CLI.** The menu lists the CLIs it finds: OpenCode, Codex and Claude Code. If none is installed, the command stops and shows install links. Each CLI handles its own sign-in. This project does not call provider APIs directly and does not store credentials.
+3. **Wait for the translations.** Each missing language is translated in turn and written to `src/content/news/<locale>/<slug>.md`. Existing translation files are skipped, so manual edits are kept. If a run stops, run the command again; the remaining languages are offered again.
+
+The translated fields are `title`, `description` and the body. The author, date and tags are copied from the English source. Locale codes come from `src/lib/site-languages.json`: `pt-br`, `pt-pt`, `es`, `fr`, `it`, `zh`, `ja`, `de`, `ru`, `ko`, `hi`, `ar`, `bn`, `id`, `ur`, `vi` and `tr`.
+
+The model used by each CLI is set under `news.translate` in `src/site-config.json`:
+
+- OpenCode (`news.translate.opencode.MODEL`): `opencode/deepseek-v4.1-flash-free`
+- Codex (`news.translate.codex.MODEL`): `gpt-6-luna`
+- Claude Code (`news.translate.claude-code.MODEL`): `haiku`
+
+OpenCode model IDs use the `provider/model` format. The configured model must be available to the account signed in to the selected CLI. These model IDs are the values set in the repository; this document does not check that they are available.
+
+## Tests
+
+| Test file | How to run it |
+| --- | --- |
+| `scripts/check-doc-links.test.ts` | `npm run test:links`. It loads the documentation, so it needs the sibling checkouts or GitHub access. |
+| `scripts/institutional.test.ts` | `npx tsx --test scripts/institutional.test.ts` |
+| `src/lib/documentation/locales.test.ts` | `npx tsx --test src/lib/documentation/locales.test.ts` |
+| `src/lib/documentation/table-scroll.test.ts` | `npx tsx --test src/lib/documentation/table-scroll.test.ts` |
+
+The tests use Node's built-in test runner. The last three have no npm script; run them with the command shown.
+
+## Version snapshots
+
+The site uses `starlight-versions`. The version list comes from `version.json`: the current version is labelled with its number, and the live version is labelled `Latest`. The build removes the generated version directories from `src/content/docs/` and `src/content/docs/pt/`, and the version configuration files from `src/content/versions/`, both before and after the Astro build. Do not edit those generated directories as if they were the current source.
+
+## Sitemap
+
+`npm run build` leaves a single `dist/sitemap.xml` with the site's URLs. `src/public/robots.txt` points to `https://argvus.github.io/sitemap.xml`. `scripts/create-sitemap-alias.mjs` runs after the Astro build. If Astro wrote one `sitemap-N.xml` file, the script copies it to `dist/sitemap.xml`, then deletes the numbered file and Astro's `sitemap-index.xml`. If Astro wrote several numbered files, it copies `sitemap-index.xml` to `dist/sitemap.xml` instead, so the index that lists them is served under the same address. Astro splits the sitemap into several files only when a sitemap would exceed the protocol's limit of 50,000 URLs per file.
+
+To register the sitemap, submit `https://argvus.github.io/sitemap.xml` to Google Search Console.
+
+## Maintenance mode
+
+Setting `"maintenance": true` in `src/site-config.json` makes the site middleware return a maintenance page for `GET` and `HEAD` requests. Static assets are not affected.
+
+## Deployment
+
+`.github/workflows/deploy.yml` runs on every push to `main` and can also be started by hand. It installs the dependencies with `npm ci`, runs `npm run build` with the `GITHUB_TOKEN` secret, and publishes `dist/` to the `main` branch of `argvus/argvus.github.io` using a deploy key from the `DEPLOY_SSH_KEY` secret. Each deploy replaces the published files.
+
+## Other configuration
+
+`src/site-config.json` also holds the home page effects and the contribution links. `src/lib/site-languages.json` lists the site's languages and is used by the translation script. The locale lists in `astro.config.mjs`, `src/lib/site-languages.json` and `src/lib/documentation/locales.ts` are separate and must be kept consistent by hand.
