@@ -15,6 +15,7 @@ import versionInfo from '../../version.json'
 import { getImage } from 'astro:assets'
 import previewImage from '../images/desktop/preview-theme-argvus-dark.png'
 import { institutionalContent, SITE_LANGUAGES } from '../lib/institutional-content'
+import { loadPhilosophy } from '../lib/philosophy'
 import { CARD_SECTIONS, LINK_TARGETS, SECTION_LINKS } from '../lib/institutional-pages'
 import type { InstitutionalPageId, SiteLang } from '../lib/institutional-pages'
 
@@ -40,6 +41,7 @@ const image = new URL(socialImage.src, siteUrl).href
 const isBeta = versionInfo.version.startsWith('0.')
 const contributionEnabled = siteConfig.page_home.contributionLinks.enable
 const hasToc = page === 'privacy'
+const philosophy = page === 'philosophy' ? await loadPhilosophy(lang) : undefined
 const sectionLinks = (id: string) => (SECTION_LINKS[page][id] ?? []).map((key) => ({
   ...LINK_TARGETS[key],
   label: content.links[key],
@@ -106,6 +108,15 @@ const groups = [
               {t.sections.map(({ id, title }) => <li><a href={`#${id}`}>{title}</a></li>)}
             </ol>
           </nav>
+        )}
+
+        {philosophy && (
+          <article
+            class="institutional-prose institutional-markdown"
+            lang={philosophy.translated ? undefined : 'en'}
+            dir={philosophy.translated ? undefined : 'ltr'}
+            set:html={philosophy.html}
+          />
         )}
 
         {groups.map(({ sections, grid }) => (

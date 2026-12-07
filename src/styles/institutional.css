@@ -67,6 +67,32 @@
   padding-inline-start: 1.25rem;
 }
 
+.institutional-markdown h2 {
+  margin-block-start: 44px;
+}
+
+.institutional-markdown p,
+.institutional-markdown li {
+  color: var(--lp-fg-muted);
+}
+
+.institutional-markdown hr {
+  margin: 56px 0 28px;
+  border: 0;
+  border-block-start: 1px solid var(--lp-border);
+}
+
+/* The closing line is the document's last paragraph. */
+.institutional-markdown hr + p {
+  color: var(--lp-fg);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.institutional-markdown a {
+  color: var(--lp-accent);
+}
+
 .institutional-cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
