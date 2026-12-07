@@ -1,0 +1,29 @@
+---
+import { ORGANIZATION } from '../lib/institutional-pages'
+
+interface Props {
+  /** Rendered height in pixels; the width follows the artwork's proportion. */
+  height?: number
+}
+
+const { height = 32 } = Astro.props
+const width = Math.round((height * 1009) / 270)
+---
+
+<a class="orbitbits-logo" href={ORGANIZATION.url} target="_blank" rel="noopener noreferrer">
+  <img src={`${import.meta.env.BASE_URL}brand/orbitbits.svg`} alt={ORGANIZATION.name} width={width} height={height} />
+</a>
+
+<style>
+  .orbitbits-logo {
+    display: inline-block;
+    line-height: 0;
+  }
+
+  /* The artwork carries its own dark background, so it reads on both themes. */
+  .orbitbits-logo img {
+    display: block;
+    max-width: 100%;
+    margin: 0;
+  }
+</style>

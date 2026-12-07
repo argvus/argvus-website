@@ -19,7 +19,6 @@
   },
   "ownership": {
     "statement": "一个独立的开源项目，归 {org} 所有并由其维护。",
-    "footer": "ARGVUS — {org} 旗下项目。",
     "title": "归属与组织",
     "about": [
       "ARGVUS 是一个开源项目，归 {org} 所有并由其维护。",

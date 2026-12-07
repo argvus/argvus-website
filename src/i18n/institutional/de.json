@@ -19,7 +19,6 @@
   },
   "ownership": {
     "statement": "Ein eigenständiges Open-Source-Projekt, das {org} gehört und dort gepflegt wird.",
-    "footer": "ARGVUS — Ein Projekt von {org}.",
     "title": "Eigentum und Organisation",
     "about": [
       "ARGVUS ist ein Open-Source-Projekt, das {org} gehört und dort gepflegt wird.",

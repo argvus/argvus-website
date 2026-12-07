@@ -763,9 +763,17 @@ footer .brand-wordmark {
 
 .hero-owner {
   max-width: 60ch;
-  margin: -20px auto 32px;
+  margin: -20px auto 14px;
   color: var(--lp-fg-muted);
   font-size: 0.9rem;
+}
+
+.hero-owner-logo {
+  margin: 0 0 32px;
+}
+
+.footer-col > .orbitbits-logo {
+  margin-top: 18px;
 }
 
 /* Underlined so the link stands out from the surrounding sentence without color alone. */
@@ -984,6 +992,7 @@ footer .brand-wordmark {
   .hero h1,
   .hero-lead,
   .hero-owner,
+  .hero-owner-logo,
   .hero-actions,
   .hero-install,
   .hero-shot,
@@ -993,7 +1002,8 @@ footer .brand-wordmark {
 
   .hero h1 { animation-delay: 0.08s; }
   .hero-lead { animation-delay: 0.16s; }
-  .hero-owner { animation-delay: 0.2s; }
+  .hero-owner,
+  .hero-owner-logo { animation-delay: 0.2s; }
   .hero-actions { animation-delay: 0.24s; }
   .hero-install { animation-delay: 0.3s; }
   .hero-shot { animation-delay: 0.38s; animation-duration: 1.1s; }

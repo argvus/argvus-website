@@ -11,6 +11,7 @@ import '../styles/institutional.css'
 import SiteHeader from './SiteHeader.astro'
 import SiteFooter from './SiteFooter.astro'
 import OrbitBitsText from './OrbitBitsText.astro'
+import OrbitBitsLogo from './OrbitBitsLogo.astro'
 import siteConfig from '../site-config.json'
 import versionInfo from '../../version.json'
 import { getImage } from 'astro:assets'
@@ -124,6 +125,7 @@ const groups = [
             <OrbitBitsText text={content.ownership.philosophy} />
           </p>
         )}
+        {philosophy && <p><OrbitBitsLogo height={40} /></p>}
 
         {groups.map(({ sections, grid }) => (
           <div class={grid ? 'institutional-cards' : 'institutional-prose'}>

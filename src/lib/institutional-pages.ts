@@ -42,7 +42,6 @@ export type LinkId =
 /** `{org}` in these texts marks where the OrbitBits link goes. */
 export interface OwnershipContent {
   statement: string
-  footer: string
   title: string
   about: string[]
   philosophy: string

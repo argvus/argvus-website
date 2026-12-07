@@ -19,7 +19,6 @@
   },
   "ownership": {
     "statement": "{org}가 소유하고 유지 관리하는 독립적인 오픈 소스 프로젝트입니다.",
-    "footer": "ARGVUS — {org} 프로젝트.",
     "title": "소유 및 조직",
     "about": [
       "ARGVUS는 {org}가 소유하고 유지 관리하는 오픈 소스 프로젝트입니다.",

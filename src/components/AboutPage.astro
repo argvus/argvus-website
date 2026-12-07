@@ -1,7 +1,7 @@
 ---
 import OrbitBitsText from './OrbitBitsText.astro'
+import OrbitBitsLogo from './OrbitBitsLogo.astro'
 import { institutionalContent } from '../lib/institutional-content'
-import { ORGANIZATION } from '../lib/institutional-pages'
 import argvusPronunciationEn from '../midia/audio/spoken-argvus/men/argvus-en.mp3'
 import '@fontsource/ibm-plex-sans/400.css'
 import '@fontsource/ibm-plex-sans/500.css'
@@ -219,11 +219,7 @@ if (lang === 'pt-pt') adaptEuropeanPortuguese(t)
           <section class="about-text about-ownership" aria-labelledby="ownership-title">
             <h2 id="ownership-title">{ownership.title}</h2>
             {ownership.about.map((paragraph) => <p><OrbitBitsText text={paragraph} plain /></p>)}
-            <p>
-              <a class="btn btn-secondary" href={ORGANIZATION.url} target="_blank" rel="noopener noreferrer">
-                orbitbits.com <span aria-hidden="true">↗&#xFE0E;</span>
-              </a>
-            </p>
+            <p><OrbitBitsLogo height={48} /></p>
           </section>
 
           <p class="about-maintainer">

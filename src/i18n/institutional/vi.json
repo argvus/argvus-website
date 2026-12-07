@@ -19,7 +19,6 @@
   },
   "ownership": {
     "statement": "Một dự án mã nguồn mở độc lập, thuộc sở hữu và được duy trì bởi {org}.",
-    "footer": "ARGVUS — Một dự án của {org}.",
     "title": "Quyền sở hữu và tổ chức",
     "about": [
       "ARGVUS là dự án mã nguồn mở thuộc sở hữu và được duy trì bởi {org}.",

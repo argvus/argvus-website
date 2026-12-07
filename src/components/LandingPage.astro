@@ -1,5 +1,6 @@
 ---
 import OrbitBitsText from './OrbitBitsText.astro'
+import OrbitBitsLogo from './OrbitBitsLogo.astro'
 import { institutionalContent } from '../lib/institutional-content'
 import { ORGANIZATION } from '../lib/institutional-pages'
 import { Image, getImage } from 'astro:assets'
@@ -921,6 +922,7 @@ const ccFirst = ccSteps[0].items[0]
 
           <p class="hero-lead">{t.heroLead}</p>
           <p class="hero-owner"><OrbitBitsText text={institutionalContent(lang).ownership.statement} /></p>
+          <p class="hero-owner-logo"><OrbitBitsLogo height={34} /></p>
 
           <div class="hero-actions">
             <a class="btn btn-primary" href={link('docs/getting-started/installation/')}>

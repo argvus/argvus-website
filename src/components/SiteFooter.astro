@@ -1,5 +1,6 @@
 ---
-import OrbitBitsText from './OrbitBitsText.astro'
+import OrbitBitsLogo from './OrbitBitsLogo.astro'
+import OrbitBitsCopyright from './OrbitBitsCopyright.astro'
 import siteTranslations from '../i18n/site-locales.json'
 import { adaptEuropeanPortuguese } from '../lib/i18n/portuguese.ts'
 import siteLanguages from '../lib/site-languages.json'
@@ -38,7 +39,7 @@ const t = isPT
     }
 if (lang !== 'en' && !lang.startsWith('pt-')) Object.assign(t, siteTranslations[lang].footer)
 if (lang === 'pt-pt') adaptEuropeanPortuguese(t)
-const { nav: institutionalNav, ownership } = institutionalContent(lang)
+const institutionalNav = institutionalContent(lang).nav
 const [aboutLink, ...otherResourceLinks] = t.resourceLinks
 const resourceLinks = [
   aboutLink,
@@ -77,6 +78,7 @@ const wordmarkUrl = `${base}brand/argvus-wordmark.svg`
           <img class="brand-wordmark" src={wordmarkUrl} alt="ARGVUS" width="178" height="20" />
         </a>
         <p>{t.tagline}</p>
+        <OrbitBitsLogo height={30} />
       </div>
       <div class="footer-col">
         <h4>{t.docs}</h4>
@@ -100,7 +102,7 @@ const wordmarkUrl = `${base}brand/argvus-wordmark.svg`
       </div>
     </div>
     <div class="footer-meta">
-      <span>© {new Date().getFullYear()} <OrbitBitsText text={ownership.footer} /></span>
+      <OrbitBitsCopyright />
       <span aria-hidden="true">·</span>
       <a href="https://github.com/argvus/argvus/blob/main/LICENSE">{t.license}</a>
       <span class="footer-feedback">{t.feedback}</span>

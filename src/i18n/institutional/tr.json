@@ -19,7 +19,6 @@
   },
   "ownership": {
     "statement": "Sahipliği ve bakımı {org} tarafından üstlenilen bağımsız bir açık kaynak projesi.",
-    "footer": "ARGVUS — Bir {org} projesi.",
     "title": "Sahiplik ve organizasyon",
     "about": [
       "ARGVUS, sahipliği ve bakımı {org} tarafından üstlenilen bir açık kaynak projesidir.",
