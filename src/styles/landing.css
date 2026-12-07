@@ -3164,7 +3164,7 @@ body[data-parallax-enabled='true'] [data-reveal].is-revealed {
 
 .footer-news-links a {
   white-space: normal;
-  text-align: center;
+  text-align: start;
   min-width: 0;
 }
 
