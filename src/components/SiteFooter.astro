@@ -2,6 +2,8 @@
 import siteTranslations from '../i18n/site-locales.json'
 import { adaptEuropeanPortuguese } from '../lib/i18n/portuguese.ts'
 import siteLanguages from '../lib/site-languages.json'
+import { institutionalContent } from '../lib/institutional-content'
+import { INSTITUTIONAL_PAGES } from '../lib/institutional-pages'
 
 interface Props { lang: 'en' | 'pt-br' | 'pt-pt' | 'es' | 'fr' | 'it' | 'zh' | 'ja' | 'de' | 'ru' | 'ko' | 'hi' | 'ar' | 'bn' | 'id' | 'ur' | 'vi' | 'tr' }
 
@@ -35,6 +37,13 @@ const t = isPT
     }
 if (lang !== 'en' && !lang.startsWith('pt-')) Object.assign(t, siteTranslations[lang].footer)
 if (lang === 'pt-pt') adaptEuropeanPortuguese(t)
+const institutionalNav = institutionalContent(lang).nav
+const [aboutLink, ...otherResourceLinks] = t.resourceLinks
+const resourceLinks = [
+  aboutLink,
+  ...INSTITUTIONAL_PAGES.map((page) => [institutionalNav[page], `${page}/`]),
+  ...otherResourceLinks,
+]
 const newsTitle = isPT ? 'Notícias' : lang === 'en' ? 'News' : siteTranslations[lang].header.navNews
 const newsLinks = siteLanguages.map(({ code, native }) => ({
   label: native,
@@ -74,7 +83,7 @@ const wordmarkUrl = `${base}brand/argvus-wordmark.svg`
       </div>
       <div class="footer-col">
         <h4>{t.resources}</h4>
-        <ul>{t.resourceLinks.map(([label, href]) => (
+        <ul>{resourceLinks.map(([label, href]) => (
           <li><a href={href.startsWith('http') ? href : link(href)}>{label}</a></li>
         ))}</ul>
       </div>

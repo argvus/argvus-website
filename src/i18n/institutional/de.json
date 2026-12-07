@@ -1,0 +1,70 @@
+{
+  "nav": { "menu": "Über uns", "about": "Über ARGVUS", "community": "Community", "philosophy": "Projektphilosophie", "privacy": "Datenschutzerklärung" },
+  "toc": "Auf dieser Seite",
+  "links": {
+    "feedback": "Feedback und Ideen auf GitHub",
+    "telegramChannel": "Offizieller Kanal",
+    "telegramGlobal": "Internationale Community",
+    "telegramBrazil": "Brasilianische Community",
+    "issues": "Issue-Tracker",
+    "security": "Sicherheitsrichtlinie",
+    "organization": "Alle Repositorys",
+    "contributing": "Richtlinien für Beiträge",
+    "repository": "Haupt-Repository",
+    "email": "hello.argvus@gmail.com",
+    "githubPrivacy": "Datenschutzerklärung von GitHub",
+    "googlePrivacy": "Datenschutzerklärung von Google (YouTube, Google Fonts)",
+    "paypalPrivacy": "Datenschutzerklärung von PayPal",
+    "telegramPrivacy": "Datenschutzerklärung von Telegram"
+  },
+  "community": {
+    "title": "Mach mit in der ARGVUS-Community",
+    "description": "So machst du bei ARGVUS mit: Fragen stellen, Fehler melden, Code, Dokumentation, Design und Übersetzungen beitragen und Erfahrungen teilen.",
+    "eyebrow": "Community",
+    "intro": [
+      "ARGVUS ist ein unabhängiges Open-Source-Projekt, das durch Zusammenarbeit, Wissensaustausch und echte Beteiligung der Community wächst.",
+      "Ob Anwender, Entwickler, Designer oder Linux-Fan: Es gibt viele Wege, mitzumachen und die Zukunft von ARGVUS mitzugestalten."
+    ],
+    "sections": [
+      { "id": "get-involved", "title": "Mitmachen", "paragraphs": ["Du musst nicht programmieren, um mitzumachen. Eine gute Frage, eine Fehlermeldung, eine bessere Übersetzung oder Hilfe für Neulinge bringen das Projekt voran. Dies ist eine offene, einladende Community und kein kommerzieller Kundendienst: Hier helfen Freiwillige."] },
+      { "id": "questions", "title": "Fragen und Ideen", "paragraphs": ["Stelle allgemeine Fragen, bringe Ideen ein und diskutiere Vorschläge im ARGVUS-Feedback-Repository oder in den Telegram-Gruppen."] },
+      { "id": "issues", "title": "Probleme melden", "paragraphs": ["Fehler oder unerwartetes Verhalten gefunden? Eröffne ein Issue und beschreibe, was du getan und erwartet hast, was passiert ist, deine ARGVUS-Version und relevante Logs. Sicherheitslücken bitte vertraulich melden, nicht in öffentlichen Issues."] },
+      { "id": "contribute", "title": "Zu ARGVUS beitragen", "paragraphs": ["Beiträge sind willkommen bei:"], "list": ["Softwareentwicklung", "Fehlerbehebungen und Verbesserungen", "Dokumentation", "Tests und Feedback", "Design und Benutzbarkeit", "Übersetzung und Lokalisierung"] },
+      { "id": "share", "title": "Erfahrungen teilen", "paragraphs": ["Zeig deine Konfiguration, erzähle, wie du ARGVUS nutzt, und teile Ideen und Vorschläge. Praxiserfahrung hilft zu entscheiden, was als Nächstes verbessert wird."] },
+      { "id": "guidelines", "title": "Community-Regeln", "list": ["Sei respektvoll und konstruktiv.", "Heiße Einsteiger und alle Erfahrungsstufen willkommen.", "Teile Wissen und hilf anderen.", "Melde Fehler nützlich und reproduzierbar.", "Respektiere andere Meinungen und technische Ansätze.", "Bleib beim Thema.", "Vermeide Spam, Belästigung und künstliches Engagement."] }
+    ]
+  },
+  "philosophy": {
+    "title": "Die Philosophie des ARGVUS-Projekts",
+    "description": "Vision, Werte und langfristige Ausrichtung von ARGVUS: Open Source, Unabhängigkeit, organisches Wachstum und Community.",
+    "eyebrow": "Philosophie",
+    "intro": ["Identität, Werte und langfristige Ausrichtung des Projekts."],
+    "sections": [
+      { "id": "vision", "title": "Unsere Vision", "paragraphs": ["ARGVUS ist ein unabhängiges Open-Source-Projekt. Wir sind überzeugt, dass gute Software durch Qualität, Nützlichkeit, Transparenz und eine starke Community wachsen sollte.", "Unser Ziel ist eine modulare Desktop-Umgebung für Linux, die Freiheit, Anpassbarkeit, Barrierefreiheit und ein stimmiges Nutzungserlebnis in den Vordergrund stellt.", "Software soll Anerkennung durch das verdienen, was sie leistet, nicht durch die Höhe des Werbebudgets."] },
+      { "id": "open-source", "title": "Open Source und Unabhängigkeit", "paragraphs": ["ARGVUS folgt der Open-Source-Philosophie und schätzt Transparenz, Zusammenarbeit und die Freiheit, Software zu erkunden, zu verändern und zu verbessern.", "Open-Source-Projekte sollten von ihrem Zweck und ihrer Community getragen werden, nicht von kommerziellem Druck oder künstlichen Wachstumszahlen.", "Richtung und Prioritäten des Projekts folgen seiner langfristigen Vision, seinen technischen Grundsätzen und den Bedürfnissen der Anwender."] },
+      { "id": "organic-growth", "title": "Organisches Wachstum", "paragraphs": ["Die Anerkennung eines Open-Source-Projekts sollte organisch verdient werden.", "ARGVUS setzt weder auf bezahlte Werbekampagnen noch auf gekaufte Sichtbarkeit, künstliches Engagement oder aufgeblähte Beliebtheitswerte, um schneller zu wachsen.", "Wir wollen keine GitHub-Sterne, Follower oder andere künstliche Anerkennung kaufen.", "Bekannt werden wollen wir stattdessen durch:"], "list": ["Echtes Interesse und echte Beteiligung der Community.", "Wertvolle Beiträge von Entwicklern.", "Technische Qualität und stetige Verbesserung.", "Transparente Entwicklung und Kommunikation.", "Praktischen Nutzen und gute Bedienung.", "Wissensaustausch und Zusammenarbeit im Open-Source-Ökosystem."], "after": ["Nachhaltiges Wachstum entsteht, wenn man etwas wirklich Wertvolles schafft.", "Es geht darum, keine Beliebtheit zu kaufen. Spenden, Sponsoring, Fördermittel und andere finanzielle Unterstützung für Entwicklung und Infrastruktur bleiben willkommen."] },
+      { "id": "community", "title": "Community und Zusammenarbeit", "paragraphs": ["Die Community ist ein wichtiger Teil des Open-Source-Ökosystems.", "Wir freuen uns über echtes Interesse, konstruktives Feedback, Beiträge, Diskussionen und die Zusammenarbeit mit allen, die unsere Vision teilen.", "Uns sind respektvolle Kommunikation, technischer Wissensaustausch und ein Umfeld wichtig, in dem Ideen offen diskutiert werden.", "Jeder sinnvolle Beitrag stärkt das Projekt."] },
+      { "id": "principles", "title": "Unsere Grundsätze", "list": [["Freiheit:", "Freiheit, Wahl und Kontrolle der Anwender über ihre Arbeitsumgebung achten."], ["Transparenz:", "Entwicklung, Entscheidungen und Richtung des Projekts offenhalten."], ["Unabhängigkeit:", "Identität und Richtung bewahren, ohne Grundsätze für kommerzielle Interessen aufzugeben."], ["Qualität:", "zuverlässige, nützliche und gut gestaltete Software bevorzugen."], ["Community:", "echte Zusammenarbeit, Beteiligung und Wissensaustausch fördern."], ["Nachhaltigkeit:", "für langfristige Entwicklung bauen statt für kurzfristige Beliebtheit."]] },
+      { "id": "commitment", "title": "Unser Versprechen", "paragraphs": ["ARGVUS jagt weder Zahlen noch Trends noch künstlicher Anerkennung hinterher.", "Es entsteht, um Probleme zu lösen, Ideen zu erkunden und ein sinnvolles Linux-Desktop-Erlebnis zu bieten.", "Uns ist eine kleine Community echter Anwender und Mitwirkender lieber als ein großes Publikum aus künstlichem Engagement.", "Unser Erfolg bemisst sich nicht an unserer Bekanntmachung, sondern am Wert, den wir schaffen, und an den Menschen, die sich bewusst dafür entscheiden."] }
+    ],
+    "closing": "ARGVUS — In Freiheit gebaut, von der Community getragen."
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "description": "Wie die offizielle ARGVUS-Website mit Besucherdaten umgeht: Browser-Speicher, Hosting, Dienste Dritter und deine Rechte.",
+    "eyebrow": "Datenschutz",
+    "updated": "Stand: 7. Dezember 2026",
+    "intro": ["Dieser Hinweis beschreibt den Umgang mit Daten auf der offiziellen ARGVUS-Website unter argvus.github.io."],
+    "sections": [
+      { "id": "introduction", "title": "Einleitung", "paragraphs": ["Diese Erklärung gilt nur für die Website: Startseite, institutionelle Seiten, Neuigkeiten und Dokumentation. Sie gilt nicht für die ARGVUS-Desktop-Umgebung, ihre Anwendungen, Software Dritter oder externe Dienste."] },
+      { "id": "information", "title": "Welche Daten anfallen", "paragraphs": ["Die Website hat keine Benutzerkonten, Kontaktformulare, Kommentare oder Newsletter und fordert keine personenbezogenen Daten an.", "Von dir gesendete Daten: Wenn du uns per E-Mail schreibst oder auf GitHub oder Telegram teilnimmst, erhalten wir, was du über diese Dienste sendest oder veröffentlichst.", "Technische Daten: Die Website wird auf GitHub Pages gehostet. Als Hoster verarbeitet GitHub technische Daten zu Anfragen und gibt an, IP-Adressen von Besuchern aus Sicherheitsgründen zu protokollieren. Dafür gilt die Datenschutzerklärung von GitHub."] },
+      { "id": "cookies", "title": "Cookies und Tracking", "paragraphs": ["Der Code der Website setzt keine Cookies und enthält keine Analyse-, Werbe- oder Tracking-Skripte. Schriften und Symbole liefert die Website selbst aus, und die Suche in der Dokumentation läuft in deinem Browser.", "Einige Einstellungen werden im Speicher deines Browsers abgelegt:"], "list": [["starlight-theme:", "deine Wahl des hellen oder dunklen Themas (localStorage). Beim Systemthema wird sie entfernt."], ["sl-sidebar-state:", "der Zustand der Seitenleiste der Dokumentation (sessionStorage)."]], "after": ["Das Dokumentationswerkzeug kann ähnliche Oberflächeneinstellungen speichern. Alle lassen sich über das Löschen der Website-Daten im Browser entfernen.", "Die Seiten des Paket-Repositorys unter /packages/ werden getrennt gepflegt. Sie laden Schriften von Google Fonts, wodurch dein Browser Google kontaktiert, und speichern deine Themen- und Sprachwahl (argvus-packages-language) im Browser."] },
+      { "id": "third-parties", "title": "Dienste Dritter", "paragraphs": ["Für diese Dienste gelten deren eigene Datenschutzerklärungen:"], "list": [["GitHub:", "hostet die Website, den Quellcode und die Issues."], ["YouTube:", "Das Video der Startseite wird erst nach deinem Klick zum Abspielen von youtube-nocookie.com geladen. Ohne JavaScript öffnet der Link YouTube."], ["PayPal:", "Spendenlinks führen zu PayPal; die Website verarbeitet keine Zahlungen."], ["Telegram:", "Community-Links öffnen Telegram."]], "after": ["Andere externe Links führen zu Websites, auf die wir keinen Einfluss haben."] },
+      { "id": "retention", "title": "Speicherdauer", "paragraphs": ["Die Website führt keine Besucherdatenbank. Einstellungen im localStorage bleiben, bis du sie entfernst; sessionStorage wird beim Schließen des Tabs gelöscht.", "Für per E-Mail gesendete Nachrichten ist derzeit keine feste Aufbewahrungsfrist festgelegt. Hosting-Protokolle und Daten externer Dienste werden nach deren Richtlinien gespeichert."] },
+      { "id": "security", "title": "Datensicherheit", "paragraphs": ["Die Website ist statisch, wird über HTTPS ausgeliefert und führt keine Besucherkonten. Das verringert Risiken, doch absolute Sicherheit einer Website oder Übertragung im Internet kann nicht garantiert werden."] },
+      { "id": "rights", "title": "Deine Rechte", "paragraphs": ["Je nach Wohnort stehen dir Rechte an deinen personenbezogenen Daten zu. In Brasilien sieht das allgemeine Datenschutzgesetz (LGPD, Gesetz Nr. 13.709/2018) unter anderem vor:"], "list": ["Bestätigung der Verarbeitung und Auskunft über die Daten.", "Berichtigung unvollständiger, unrichtiger oder veralteter Daten.", "Anonymisierung, Sperrung oder Löschung unnötiger oder übermäßiger Daten.", "Auskunft darüber, mit wem Daten geteilt wurden.", "Widerruf der Einwilligung, sofern die Verarbeitung darauf beruht."], "after": ["Um ein Recht zu Daten auszuüben, die du uns gesendet hast, nutze den Kontakt unten. Bei Daten von GitHub, Google, PayPal oder Telegram wende dich an den jeweiligen Dienst. Du kannst dich auch an eine Datenschutzbehörde wenden, in Brasilien die ANPD."] },
+      { "id": "updates", "title": "Änderungen dieser Erklärung", "paragraphs": ["Diese Erklärung kann angepasst werden, wenn sich Funktionen der Website oder der Umgang mit Daten ändern. Das Datum oben zeigt den letzten Stand."] },
+      { "id": "contact", "title": "Kontakt", "paragraphs": ["Bei Datenschutzfragen zu dieser Website schreibe an die offizielle Adresse des Projekts. Gib in öffentlichen Issues keine persönlichen oder sensiblen Daten an."] }
+    ]
+  }
+}

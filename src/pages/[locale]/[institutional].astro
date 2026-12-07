@@ -1,0 +1,19 @@
+---
+import InstitutionalPage from '../../components/InstitutionalPage.astro'
+import { INSTITUTIONAL_PAGES } from '../../lib/institutional-pages'
+import type { InstitutionalPageId, SiteLang } from '../../lib/institutional-pages'
+import siteLanguages from '../../lib/site-languages.json'
+
+export function getStaticPaths() {
+  return siteLanguages
+    .filter(({ code }) => code !== 'en')
+    .flatMap(({ code }) => INSTITUTIONAL_PAGES.map((institutional) => ({
+      params: { locale: code, institutional },
+    })))
+}
+
+const lang = Astro.params.locale as SiteLang
+const page = Astro.params.institutional as InstitutionalPageId
+---
+
+<InstitutionalPage lang={lang} page={page} />

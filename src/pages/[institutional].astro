@@ -1,0 +1,13 @@
+---
+import InstitutionalPage from '../components/InstitutionalPage.astro'
+import { INSTITUTIONAL_PAGES } from '../lib/institutional-pages'
+import type { InstitutionalPageId } from '../lib/institutional-pages'
+
+export function getStaticPaths() {
+  return INSTITUTIONAL_PAGES.map((institutional) => ({ params: { institutional } }))
+}
+
+const page = Astro.params.institutional as InstitutionalPageId
+---
+
+<InstitutionalPage lang="en" page={page} />

@@ -1,0 +1,70 @@
+{
+  "nav": { "menu": "Sobre", "about": "Sobre o ARGVUS", "community": "Comunidade", "philosophy": "Filosofia do projeto", "privacy": "Política de Privacidade" },
+  "toc": "Nesta página",
+  "links": {
+    "feedback": "Feedback e ideias no GitHub",
+    "telegramChannel": "Canal oficial",
+    "telegramGlobal": "Comunidade global",
+    "telegramBrazil": "Comunidade brasileira",
+    "issues": "Rastreador de problemas",
+    "security": "Política de segurança",
+    "organization": "Todos os repositórios",
+    "contributing": "Guia de contribuição",
+    "repository": "Repositório principal",
+    "email": "hello.argvus@gmail.com",
+    "githubPrivacy": "Declaração de privacidade do GitHub",
+    "googlePrivacy": "Política de privacidade do Google (YouTube, Google Fonts)",
+    "paypalPrivacy": "Declaração de privacidade do PayPal",
+    "telegramPrivacy": "Política de privacidade do Telegram"
+  },
+  "community": {
+    "title": "Participe da comunidade ARGVUS",
+    "description": "Como participar do ARGVUS: tire dúvidas, relate problemas, contribua com código, documentação, design e tradução e compartilhe sua experiência.",
+    "eyebrow": "Comunidade",
+    "intro": [
+      "O ARGVUS é um projeto open source independente que cresce com colaboração, troca de conhecimento e participação genuína da comunidade.",
+      "Seja você usuário, desenvolvedor, designer ou entusiasta de Linux, há várias formas de participar e ajudar a construir o futuro do ARGVUS."
+    ],
+    "sections": [
+      { "id": "get-involved", "title": "Como participar", "paragraphs": ["Você não precisa programar para participar. Fazer uma boa pergunta, relatar um problema, melhorar uma tradução ou ajudar quem está chegando torna o projeto melhor. Esta é uma comunidade aberta e acolhedora, não um suporte comercial: quem ajuda são voluntários."] },
+      { "id": "questions", "title": "Dúvidas e ideias", "paragraphs": ["Faça perguntas gerais, proponha ideias e discuta sugestões no repositório de feedback do ARGVUS ou nos grupos do Telegram."] },
+      { "id": "issues", "title": "Relate problemas", "paragraphs": ["Encontrou um bug ou comportamento inesperado? Abra uma issue informando o que fez, o que esperava, o que aconteceu, sua versão do ARGVUS e os logs relevantes. Vulnerabilidades de segurança devem ser relatadas em privado, não em issues públicas."] },
+      { "id": "contribute", "title": "Contribua com o ARGVUS", "paragraphs": ["Desenvolvedores e colaboradores são bem-vindos em:"], "list": ["Desenvolvimento de software", "Correções e melhorias", "Documentação", "Testes e feedback", "Design e usabilidade", "Tradução e localização"] },
+      { "id": "share", "title": "Compartilhe sua experiência", "paragraphs": ["Mostre suas configurações, conte como usa o ARGVUS e compartilhe ideias e sugestões. A experiência real ajuda a decidir o que melhorar em seguida."] },
+      { "id": "guidelines", "title": "Diretrizes da comunidade", "list": ["Seja respeitoso e construtivo.", "Acolha iniciantes e diferentes níveis de experiência.", "Compartilhe conhecimento e ajude os outros.", "Envie relatos de bugs úteis e reproduzíveis.", "Respeite opiniões e abordagens técnicas diferentes.", "Mantenha as conversas focadas e relevantes.", "Evite spam, assédio e engajamento artificial."] }
+    ]
+  },
+  "philosophy": {
+    "title": "A filosofia do projeto ARGVUS",
+    "description": "A visão, os valores e a direção de longo prazo do ARGVUS: open source, independência, crescimento orgânico e comunidade.",
+    "eyebrow": "Filosofia",
+    "intro": ["A identidade, os valores e a direção de longo prazo do projeto."],
+    "sections": [
+      { "id": "vision", "title": "Nossa visão", "paragraphs": ["O ARGVUS é um projeto open source independente, construído sobre a convicção de que um bom software deve crescer por sua qualidade, utilidade, transparência e pela força da sua comunidade.", "Nosso objetivo é criar um ambiente de desktop modular para Linux que priorize a liberdade do usuário, a personalização, a acessibilidade e uma experiência de uso coesa.", "Acreditamos que um software deve conquistar reconhecimento pelo que entrega, e não pelo quanto se gasta para promovê-lo."] },
+      { "id": "open-source", "title": "Open source e independência", "paragraphs": ["O ARGVUS é desenvolvido segundo a filosofia open source, valorizando a transparência, a colaboração e a liberdade de explorar, modificar e melhorar o software.", "Acreditamos que projetos open source devem continuar movidos por seu propósito e sua comunidade, e não por pressão comercial ou métricas artificiais de crescimento.", "A direção e as prioridades do projeto são guiadas por sua visão de longo prazo, seus princípios técnicos e as necessidades de quem o usa."] },
+      { "id": "organic-growth", "title": "Crescimento orgânico", "paragraphs": ["Acreditamos que o reconhecimento de um projeto open source deve ser conquistado de forma orgânica.", "O ARGVUS não busca campanhas promocionais pagas, visibilidade comprada, engajamento artificial nem métricas de popularidade infladas para acelerar seu crescimento.", "Não pretendemos comprar estrelas no GitHub, seguidores ou qualquer outra forma de reconhecimento artificial.", "Em vez disso, queremos nos tornar conhecidos por meio de:"], "list": ["Interesse e participação genuínos da comunidade.", "Contribuições relevantes de desenvolvedores.", "Qualidade técnica e melhoria contínua.", "Desenvolvimento e comunicação transparentes.", "Utilidade no mundo real e boa experiência de uso.", "Troca de conhecimento e colaboração no ecossistema open source."], "after": ["Acreditamos que o crescimento sustentável vem de criar algo realmente valioso.", "A questão é não comprar popularidade. Doações, patrocínios, subsídios e outros apoios financeiros ao desenvolvimento e à infraestrutura continuam bem-vindos."] },
+      { "id": "community", "title": "Comunidade e colaboração", "paragraphs": ["A comunidade é parte importante do ecossistema open source.", "Recebemos de braços abertos o interesse genuíno, o feedback construtivo, as contribuições, as discussões e a colaboração de quem compartilha a nossa visão.", "Valorizamos a comunicação respeitosa, a troca de conhecimento técnico e um ambiente em que as ideias possam ser debatidas abertamente.", "Toda contribuição relevante ajuda a fortalecer o projeto."] },
+      { "id": "principles", "title": "Nossos princípios", "list": [["Liberdade:", "respeitar a liberdade, a escolha e o controle de cada pessoa sobre o próprio ambiente."], ["Transparência:", "manter abertos o desenvolvimento, as decisões e a direção do projeto."], ["Independência:", "preservar a identidade e a direção do projeto sem abrir mão dos princípios por interesses comerciais."], ["Qualidade:", "priorizar software confiável, útil e bem projetado."], ["Comunidade:", "incentivar colaboração, participação e troca de conhecimento genuínas."], ["Sustentabilidade:", "construir para o desenvolvimento de longo prazo, não para a popularidade imediata."]] },
+      { "id": "commitment", "title": "Nosso compromisso", "paragraphs": ["O ARGVUS não foi feito para perseguir números, modas ou reconhecimento artificial.", "Foi feito para resolver problemas, explorar ideias e entregar uma experiência de desktop Linux que faça sentido.", "Preferimos uma comunidade pequena de usuários e colaboradores genuínos a um grande público formado por engajamento artificial.", "Nosso sucesso não se mede pelo quanto somos divulgados, mas pelo valor que criamos e pelas pessoas que escolhem de verdade fazer parte disso."] }
+    ],
+    "closing": "ARGVUS — Construído com liberdade, movido pela comunidade."
+  },
+  "privacy": {
+    "title": "Política de Privacidade",
+    "description": "Como o site oficial do ARGVUS trata informações de visitantes: armazenamento no navegador, hospedagem, serviços de terceiros e seus direitos.",
+    "eyebrow": "Privacidade",
+    "updated": "Última atualização: 7 de dezembro de 2026",
+    "intro": ["Este aviso descreve as práticas de privacidade do site oficial do ARGVUS em argvus.github.io."],
+    "sections": [
+      { "id": "introduction", "title": "Introdução", "paragraphs": ["Esta política cobre somente o site: a página inicial, as páginas institucionais, as notícias e a documentação. Ela não cobre o ambiente de desktop ARGVUS, seus aplicativos, softwares de terceiros ou serviços externos."] },
+      { "id": "information", "title": "Informações coletadas", "paragraphs": ["O site não tem contas de usuário, formulários de contato, comentários nem newsletter, e não pede que você envie dados pessoais.", "Informações que você envia: se você nos escrever por e-mail ou participar no GitHub ou no Telegram, receberemos o que você decidir enviar ou publicar por esses serviços.", "Informações técnicas: o site é hospedado no GitHub Pages. Como provedor de hospedagem, o GitHub processa dados técnicos das requisições e informa que registra endereços IP de visitantes por motivos de segurança. Esse tratamento segue a declaração de privacidade do GitHub."] },
+      { "id": "cookies", "title": "Cookies e rastreamento", "paragraphs": ["O código do site não grava cookies e não inclui scripts de análise, publicidade ou rastreamento. Fontes e ícones são servidos pelo próprio site, e a busca da documentação roda no seu navegador.", "Algumas preferências ficam guardadas no armazenamento do seu navegador:"], "list": [["starlight-theme:", "sua escolha de tema claro ou escuro (localStorage). Escolher o tema do sistema a remove."], ["sl-sidebar-state:", "o estado da barra lateral da documentação (sessionStorage)."]], "after": ["A ferramenta de documentação pode guardar preferências de interface semelhantes. Você pode apagar todas limpando os dados do site no navegador.", "As páginas do repositório de pacotes em /packages/ são mantidas separadamente. Elas carregam fontes do Google Fonts, o que faz seu navegador contatar o Google, e guardam no navegador sua escolha de tema e de idioma (argvus-packages-language)."] },
+      { "id": "third-parties", "title": "Serviços de terceiros", "paragraphs": ["Estes serviços funcionam segundo suas próprias políticas de privacidade:"], "list": [["GitHub:", "hospeda o site, o código-fonte e o acompanhamento de problemas."], ["YouTube:", "o vídeo da página inicial só é carregado de youtube-nocookie.com depois que você clica para reproduzi-lo. Sem JavaScript, o link abre o YouTube."], ["PayPal:", "os links de doação levam ao PayPal; o site não processa pagamentos."], ["Telegram:", "os links da comunidade abrem o Telegram."]], "after": ["Outros links externos levam a sites que não controlamos."] },
+      { "id": "retention", "title": "Retenção de dados", "paragraphs": ["O site não mantém banco de dados de visitantes. Preferências em localStorage permanecem até que você as remova; o sessionStorage é apagado ao fechar a aba.", "Não há, no momento, prazo fixo de retenção definido para mensagens enviadas por e-mail. Logs de hospedagem e dados mantidos por serviços externos seguem as políticas de cada um."] },
+      { "id": "security", "title": "Segurança dos dados", "paragraphs": ["O site é estático, é servido por HTTPS e não mantém contas de visitantes. Essas medidas reduzem riscos, mas não é possível garantir segurança absoluta de nenhum site ou transmissão pela internet."] },
+      { "id": "rights", "title": "Seus direitos de privacidade", "paragraphs": ["Dependendo de onde você mora, pode haver direitos sobre seus dados pessoais. No Brasil, a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018) prevê direitos como:"], "list": ["Confirmação do tratamento e acesso aos dados.", "Correção de dados incompletos, inexatos ou desatualizados.", "Anonimização, bloqueio ou eliminação de dados desnecessários ou excessivos.", "Informação sobre com quem os dados foram compartilhados.", "Revogação do consentimento, quando o tratamento depender dele."], "after": ["Para exercer um direito sobre dados que você nos enviou, use o contato abaixo. Para dados mantidos por GitHub, Google, PayPal ou Telegram, procure o próprio serviço. Você também pode procurar a autoridade de proteção de dados, que no Brasil é a ANPD."] },
+      { "id": "updates", "title": "Atualizações desta política", "paragraphs": ["Esta política pode ser atualizada quando as funcionalidades do site ou as práticas de privacidade mudarem. A data no topo indica a revisão mais recente."] },
+      { "id": "contact", "title": "Contato", "paragraphs": ["Para dúvidas de privacidade sobre este site, escreva para o endereço oficial do projeto. Não inclua dados pessoais ou sensíveis em issues públicas."] }
+    ]
+  }
+}

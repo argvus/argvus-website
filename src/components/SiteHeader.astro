@@ -2,10 +2,11 @@
 import siteTranslations from '../i18n/site-locales.json'
 import { adaptEuropeanPortuguese } from '../lib/i18n/portuguese.ts'
 import siteLanguages from '../lib/site-languages.json'
+import { institutionalContent } from '../lib/institutional-content'
 
 interface Props {
   lang: 'en' | 'pt-br' | 'pt-pt' | 'es' | 'fr' | 'it' | 'zh' | 'ja' | 'de' | 'ru' | 'ko' | 'hi' | 'ar' | 'bn' | 'id' | 'ur' | 'vi' | 'tr'
-  page: 'home' | 'about' | 'news'
+  page: 'home' | 'about' | 'news' | 'community' | 'philosophy' | 'privacy'
   newsPath?: string
   isBeta: boolean
   contributionEnabled: boolean
@@ -21,7 +22,14 @@ const docsLocalePrefix = ['en', 'pt-pt', 'hi', 'ar', 'bn', 'id', 'ur', 'vi', 'tr
   ? ''
   : lang === 'pt-br' ? 'pt/' : lang === 'zh' ? 'zh-cn/' : `${lang}/`
 const link = (path: string) => base + (path.startsWith('docs/') ? docsLocalePrefix : lang !== 'en' && !path.startsWith('packages/') ? `${lang}/` : '') + path
-const languageBase = page === 'about' ? 'about/' : ''
+const languageBase = page === 'home' || page === 'news' ? '' : `${page}/`
+const institutionalNav = institutionalContent(lang).nav
+const aboutLinks = [
+  { id: 'about', label: institutionalNav.about, icon: 'fa-solid fa-circle-info' },
+  { id: 'community', label: institutionalNav.community, icon: 'fa-solid fa-users' },
+  { id: 'philosophy', label: institutionalNav.philosophy, icon: 'fa-solid fa-compass' },
+  { id: 'privacy', label: institutionalNav.privacy, icon: 'fa-solid fa-user-shield' },
+]
 const newsBase = `${base}news/${lang === 'en' ? '' : `${lang}/`}`
 const languageHref = (code: string) => page === 'news'
   ? `${base}news/${code === 'en' ? '' : `${code}/`}${newsPath ? `${newsPath}/` : ''}`
@@ -70,6 +78,15 @@ const rssHref = lang === 'en' ? `${base}news/feed.xml` : `${base}news/${lang}/fe
           </button>
           <div class="nav-dropdown-menu" data-nav-dropdown-menu hidden>
             <a class="nav-dropdown-item" href="https://argvus.github.io/packages/arch/"><i class="fa-brands fa-linux"></i>{t.navArchArch}</a>
+          </div>
+        </div>
+        <div class="nav-dropdown" data-nav-dropdown>
+          <button class="nav-link nav-dropdown-trigger" type="button" data-nav-dropdown-trigger>
+            <i class="fa-solid fa-circle-info"></i>{institutionalNav.menu}
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="nav-dropdown-menu" data-nav-dropdown-menu hidden>
+            {aboutLinks.map(({ id, label, icon }) => <a class="nav-dropdown-item" href={link(`${id}/`)} aria-current={page === id ? 'page' : undefined}><i class={icon}></i>{label}</a>)}
           </div>
         </div>
         <a class="nav-link" href={githubOrgUrl}><i class="fa-brands fa-github"></i>{t.github}</a>
@@ -196,7 +213,11 @@ const rssHref = lang === 'en' ? `${base}news/feed.xml` : `${base}news/${lang}/fe
       trigger.addEventListener('click', (event) => {
         event.stopPropagation()
         const menu = trigger.nextElementSibling
-        if (menu) menu.hidden = !menu.hidden
+        if (!(menu instanceof HTMLElement)) return
+        document.querySelectorAll<HTMLElement>('[data-nav-dropdown-menu]').forEach((other) => {
+          if (other !== menu) other.hidden = true
+        })
+        menu.hidden = !menu.hidden
       })
     })
 

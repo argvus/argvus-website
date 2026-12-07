@@ -1,0 +1,70 @@
+{
+  "nav": { "menu": "Giới thiệu", "about": "Giới thiệu về ARGVUS", "community": "Cộng đồng", "philosophy": "Triết lý dự án", "privacy": "Chính sách quyền riêng tư" },
+  "toc": "Trên trang này",
+  "links": {
+    "feedback": "Góp ý và ý tưởng trên GitHub",
+    "telegramChannel": "Kênh chính thức",
+    "telegramGlobal": "Cộng đồng toàn cầu",
+    "telegramBrazil": "Cộng đồng Brazil",
+    "issues": "Trình theo dõi sự cố",
+    "security": "Chính sách bảo mật",
+    "organization": "Tất cả kho mã",
+    "contributing": "Hướng dẫn đóng góp",
+    "repository": "Kho mã chính",
+    "email": "hello.argvus@gmail.com",
+    "githubPrivacy": "Tuyên bố quyền riêng tư của GitHub",
+    "googlePrivacy": "Chính sách quyền riêng tư của Google (YouTube, Google Fonts)",
+    "paypalPrivacy": "Tuyên bố quyền riêng tư của PayPal",
+    "telegramPrivacy": "Chính sách quyền riêng tư của Telegram"
+  },
+  "community": {
+    "title": "Tham gia cộng đồng ARGVUS",
+    "description": "Cách tham gia ARGVUS: đặt câu hỏi, báo lỗi, đóng góp mã, tài liệu, thiết kế, bản dịch và chia sẻ trải nghiệm.",
+    "eyebrow": "Cộng đồng",
+    "intro": [
+      "ARGVUS là một dự án mã nguồn mở độc lập, phát triển nhờ hợp tác, chia sẻ kiến thức và sự tham gia chân thành của cộng đồng.",
+      "Dù bạn là người dùng, lập trình viên, nhà thiết kế hay người yêu thích Linux, đều có nhiều cách để tham gia và góp phần định hình tương lai của ARGVUS."
+    ],
+    "sections": [
+      { "id": "get-involved", "title": "Tham gia", "paragraphs": ["Bạn không cần viết mã để tham gia. Đặt một câu hỏi hay, báo một lỗi, cải thiện bản dịch hoặc giúp người mới đều làm dự án tốt hơn. Đây là cộng đồng cởi mở và thân thiện, không phải dịch vụ hỗ trợ thương mại: người giúp đỡ là các tình nguyện viên."] },
+      { "id": "questions", "title": "Câu hỏi và ý tưởng", "paragraphs": ["Hãy đặt câu hỏi chung, đề xuất ý tưởng và thảo luận góp ý tại kho phản hồi của ARGVUS hoặc trong các nhóm Telegram."] },
+      { "id": "issues", "title": "Báo lỗi", "paragraphs": ["Bạn gặp lỗi hoặc hành vi bất thường? Hãy mở issue, nêu rõ bạn đã làm gì, mong đợi gì, điều gì xảy ra, phiên bản ARGVUS và nhật ký liên quan. Lỗ hổng bảo mật cần được báo riêng tư, không đăng công khai."] },
+      { "id": "contribute", "title": "Đóng góp cho ARGVUS", "paragraphs": ["Chào đón đóng góp trong các lĩnh vực:"], "list": ["Phát triển phần mềm", "Sửa lỗi và cải tiến", "Tài liệu", "Kiểm thử và phản hồi", "Thiết kế và tính dễ dùng", "Dịch thuật và bản địa hóa"] },
+      { "id": "share", "title": "Chia sẻ trải nghiệm", "paragraphs": ["Hãy giới thiệu cấu hình của bạn, kể cách bạn dùng ARGVUS và chia sẻ ý tưởng, đề xuất. Trải nghiệm thực tế giúp quyết định nên cải thiện gì tiếp theo."] },
+      { "id": "guidelines", "title": "Quy tắc cộng đồng", "list": ["Tôn trọng và mang tính xây dựng.", "Chào đón người mới và mọi trình độ.", "Chia sẻ kiến thức và giúp đỡ người khác.", "Báo lỗi hữu ích và có thể tái hiện.", "Tôn trọng ý kiến và cách tiếp cận kỹ thuật khác nhau.", "Giữ thảo luận đúng trọng tâm.", "Không spam, quấy rối hay tạo tương tác giả."] }
+    ]
+  },
+  "philosophy": {
+    "title": "Triết lý dự án ARGVUS",
+    "description": "Tầm nhìn, giá trị và định hướng lâu dài của ARGVUS: mã nguồn mở, độc lập, tăng trưởng tự nhiên và cộng đồng.",
+    "eyebrow": "Triết lý",
+    "intro": ["Bản sắc, giá trị và định hướng lâu dài của dự án."],
+    "sections": [
+      { "id": "vision", "title": "Tầm nhìn", "paragraphs": ["ARGVUS là dự án mã nguồn mở độc lập, xây dựng trên niềm tin rằng phần mềm tốt nên phát triển nhờ chất lượng, tính hữu ích, sự minh bạch và sức mạnh cộng đồng.", "Mục tiêu của chúng tôi là tạo ra một môi trường desktop dạng mô-đun cho Linux, ưu tiên tự do của người dùng, khả năng tùy biến, khả năng tiếp cận và trải nghiệm nhất quán.", "Chúng tôi tin phần mềm nên được ghi nhận nhờ những gì nó mang lại, không phải nhờ chi phí quảng bá."] },
+      { "id": "open-source", "title": "Mã nguồn mở và độc lập", "paragraphs": ["ARGVUS được phát triển theo triết lý mã nguồn mở, coi trọng minh bạch, hợp tác và quyền tự do khám phá, chỉnh sửa, cải tiến phần mềm.", "Chúng tôi tin các dự án mã nguồn mở nên được dẫn dắt bởi mục đích và cộng đồng, không phải áp lực thương mại hay số liệu tăng trưởng giả tạo.", "Định hướng và ưu tiên của dự án dựa trên tầm nhìn dài hạn, nguyên tắc kỹ thuật và nhu cầu người dùng."] },
+      { "id": "organic-growth", "title": "Tăng trưởng tự nhiên", "paragraphs": ["Chúng tôi tin sự công nhận dành cho dự án mã nguồn mở nên đến một cách tự nhiên.", "ARGVUS không theo đuổi chiến dịch quảng cáo trả phí, mua độ hiển thị, tương tác giả hay số liệu phổ biến thổi phồng để tăng trưởng nhanh.", "Chúng tôi không tìm cách mua sao GitHub, người theo dõi hay bất kỳ sự công nhận giả tạo nào.", "Thay vào đó, chúng tôi muốn được biết đến qua:"], "list": ["Sự quan tâm và tham gia chân thành của cộng đồng.", "Đóng góp có ý nghĩa của lập trình viên.", "Chất lượng kỹ thuật và cải tiến liên tục.", "Phát triển và trao đổi minh bạch.", "Tính hữu ích thực tế và trải nghiệm người dùng.", "Chia sẻ kiến thức và hợp tác trong hệ sinh thái mã nguồn mở."], "after": ["Chúng tôi tin tăng trưởng bền vững đến từ việc tạo ra thứ thực sự có giá trị.", "Ý ở đây là không mua sự nổi tiếng. Quyên góp, tài trợ, quỹ hỗ trợ và các nguồn tài chính khác cho phát triển và hạ tầng vẫn luôn được chào đón."] },
+      { "id": "community", "title": "Cộng đồng và hợp tác", "paragraphs": ["Cộng đồng là phần quan trọng của hệ sinh thái mã nguồn mở.", "Chúng tôi chào đón sự quan tâm chân thành, phản hồi xây dựng, đóng góp, thảo luận và hợp tác từ những người cùng tầm nhìn.", "Chúng tôi coi trọng giao tiếp tôn trọng, chia sẻ kiến thức kỹ thuật và môi trường nơi ý tưởng được bàn luận cởi mở.", "Mỗi đóng góp có ý nghĩa đều làm dự án mạnh hơn."] },
+      { "id": "principles", "title": "Nguyên tắc", "list": [["Tự do:", "tôn trọng quyền tự do, lựa chọn và kiểm soát của người dùng đối với môi trường máy tính của mình."], ["Minh bạch:", "công khai quá trình phát triển, quyết định và định hướng."], ["Độc lập:", "giữ bản sắc và hướng đi, không đánh đổi nguyên tắc vì lợi ích thương mại."], ["Chất lượng:", "ưu tiên phần mềm đáng tin cậy, hữu ích và được thiết kế tốt."], ["Cộng đồng:", "khuyến khích hợp tác, tham gia và chia sẻ kiến thức chân thành."], ["Bền vững:", "xây dựng cho lâu dài thay vì sự nổi tiếng nhất thời."]] },
+      { "id": "commitment", "title": "Cam kết", "paragraphs": ["ARGVUS không được tạo ra để chạy theo con số, trào lưu hay sự công nhận giả tạo.", "Nó được tạo ra để giải quyết vấn đề, khám phá ý tưởng và mang lại trải nghiệm desktop Linux có ý nghĩa.", "Chúng tôi thà có một cộng đồng nhỏ gồm người dùng và người đóng góp thật hơn là lượng khán giả lớn dựng từ tương tác giả.", "Thành công của chúng tôi không đo bằng mức độ quảng bá, mà bằng giá trị tạo ra và những người thực lòng chọn đồng hành."] }
+    ],
+    "closing": "ARGVUS — Xây bằng tự do, dẫn dắt bởi cộng đồng."
+  },
+  "privacy": {
+    "title": "Chính sách quyền riêng tư",
+    "description": "Trang web chính thức của ARGVUS xử lý thông tin khách truy cập thế nào: lưu trữ trình duyệt, máy chủ, dịch vụ bên thứ ba và quyền của bạn.",
+    "eyebrow": "Quyền riêng tư",
+    "updated": "Cập nhật lần cuối: ngày 7 tháng 12 năm 2026",
+    "intro": ["Thông báo này mô tả cách bảo vệ quyền riêng tư của trang web chính thức ARGVUS tại argvus.github.io."],
+    "sections": [
+      { "id": "introduction", "title": "Giới thiệu", "paragraphs": ["Chính sách này chỉ áp dụng cho trang web: trang chủ, các trang giới thiệu, tin tức và tài liệu. Không áp dụng cho môi trường desktop ARGVUS, các ứng dụng của nó, phần mềm bên thứ ba hay dịch vụ bên ngoài."] },
+      { "id": "information", "title": "Thông tin chúng tôi nhận", "paragraphs": ["Trang web không có tài khoản người dùng, biểu mẫu liên hệ, bình luận hay bản tin, và không yêu cầu bạn gửi dữ liệu cá nhân.", "Thông tin bạn chủ động gửi: nếu bạn gửi email hoặc tham gia trên GitHub, Telegram, chúng tôi nhận nội dung bạn chọn gửi hoặc đăng qua các dịch vụ đó.", "Thông tin kỹ thuật: trang web được lưu trữ trên GitHub Pages. Là nhà cung cấp máy chủ, GitHub xử lý dữ liệu kỹ thuật của yêu cầu và cho biết có ghi địa chỉ IP của khách truy cập vì mục đích bảo mật. Việc xử lý này theo tuyên bố quyền riêng tư của GitHub."] },
+      { "id": "cookies", "title": "Cookie và theo dõi", "paragraphs": ["Mã của trang web không đặt cookie và không có mã phân tích, quảng cáo hay theo dõi. Phông chữ và biểu tượng do chính trang web cung cấp, còn tìm kiếm tài liệu chạy ngay trong trình duyệt.", "Một số tùy chọn được lưu trong bộ nhớ của trình duyệt:"], "list": [["starlight-theme:", "lựa chọn giao diện sáng hoặc tối (localStorage). Chọn theo hệ thống sẽ xóa mục này."], ["sl-sidebar-state:", "trạng thái thanh bên của tài liệu (sessionStorage)."]], "after": ["Công cụ tài liệu có thể lưu các tùy chọn giao diện tương tự. Bạn có thể xóa tất cả bằng cách xóa dữ liệu trang trong trình duyệt.", "Các trang kho gói tại /packages/ được duy trì riêng. Chúng tải phông chữ từ Google Fonts, nghĩa là trình duyệt kết nối tới Google, và lưu lựa chọn giao diện, ngôn ngữ (argvus-packages-language) trong trình duyệt."] },
+      { "id": "third-parties", "title": "Dịch vụ bên thứ ba", "paragraphs": ["Các dịch vụ sau hoạt động theo chính sách riêng của họ:"], "list": [["GitHub:", "lưu trữ trang web, mã nguồn và theo dõi sự cố."], ["YouTube:", "video ở trang chủ chỉ được tải từ youtube-nocookie.com sau khi bạn bấm phát. Khi không có JavaScript, liên kết mở YouTube."], ["PayPal:", "liên kết quyên góp dẫn tới PayPal; trang web không xử lý thanh toán."], ["Telegram:", "liên kết cộng đồng mở Telegram."]], "after": ["Các liên kết ngoài khác dẫn tới những trang chúng tôi không kiểm soát."] },
+      { "id": "retention", "title": "Lưu giữ dữ liệu", "paragraphs": ["Trang web không lưu cơ sở dữ liệu khách truy cập. Tùy chọn trong localStorage tồn tại đến khi bạn xóa; sessionStorage bị xóa khi đóng thẻ.", "Hiện chưa quy định thời hạn lưu giữ cố định cho thư gửi qua email. Nhật ký máy chủ và dữ liệu của dịch vụ ngoài được lưu theo chính sách của họ."] },
+      { "id": "security", "title": "Bảo mật dữ liệu", "paragraphs": ["Trang web là trang tĩnh, phục vụ qua HTTPS và không có tài khoản khách. Các biện pháp này giảm rủi ro, nhưng không thể đảm bảo an toàn tuyệt đối cho bất kỳ trang web hay đường truyền Internet nào."] },
+      { "id": "rights", "title": "Quyền của bạn", "paragraphs": ["Tùy nơi sinh sống, bạn có thể có quyền đối với dữ liệu cá nhân. Tại Brazil, Luật Bảo vệ Dữ liệu Chung (LGPD, Luật số 13.709/2018) quy định các quyền như:"], "list": ["Xác nhận việc xử lý và truy cập dữ liệu.", "Chỉnh sửa dữ liệu thiếu, sai hoặc lỗi thời.", "Ẩn danh, chặn hoặc xóa dữ liệu không cần thiết hay quá mức.", "Được biết dữ liệu đã chia sẻ với ai.", "Rút lại sự đồng ý khi việc xử lý dựa trên đó."], "after": ["Để thực hiện quyền đối với dữ liệu bạn đã gửi cho chúng tôi, hãy dùng thông tin liên hệ bên dưới. Với dữ liệu do GitHub, Google, PayPal hoặc Telegram giữ, hãy liên hệ trực tiếp dịch vụ đó. Bạn cũng có thể liên hệ cơ quan bảo vệ dữ liệu, tại Brazil là ANPD."] },
+      { "id": "updates", "title": "Cập nhật chính sách", "paragraphs": ["Chính sách có thể được cập nhật khi tính năng trang web hoặc cách xử lý dữ liệu thay đổi. Ngày ở đầu trang là lần sửa đổi mới nhất."] },
+      { "id": "contact", "title": "Liên hệ", "paragraphs": ["Với câu hỏi về quyền riêng tư của trang web này, hãy gửi tới địa chỉ chính thức của dự án. Đừng đưa dữ liệu cá nhân hoặc nhạy cảm vào issue công khai."] }
+    ]
+  }
+}

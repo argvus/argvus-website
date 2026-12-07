@@ -1,0 +1,70 @@
+{
+  "nav": { "menu": "Hakkında", "about": "ARGVUS Hakkında", "community": "Topluluk", "philosophy": "Proje Felsefesi", "privacy": "Gizlilik Politikası" },
+  "toc": "Bu sayfada",
+  "links": {
+    "feedback": "GitHub'da geri bildirim ve fikirler",
+    "telegramChannel": "Resmi kanal",
+    "telegramGlobal": "Küresel topluluk",
+    "telegramBrazil": "Brezilya topluluğu",
+    "issues": "Sorun takipçisi",
+    "security": "Güvenlik politikası",
+    "organization": "Tüm depolar",
+    "contributing": "Katkı rehberi",
+    "repository": "Ana depo",
+    "email": "hello.argvus@gmail.com",
+    "githubPrivacy": "GitHub gizlilik bildirimi",
+    "googlePrivacy": "Google gizlilik politikası (YouTube, Google Fonts)",
+    "paypalPrivacy": "PayPal gizlilik bildirimi",
+    "telegramPrivacy": "Telegram gizlilik politikası"
+  },
+  "community": {
+    "title": "ARGVUS topluluğuna katılın",
+    "description": "ARGVUS'a nasıl katılırsınız: soru sorun, sorun bildirin; koda, belgelere, tasarıma ve çeviriye katkı verin, deneyiminizi paylaşın.",
+    "eyebrow": "Topluluk",
+    "intro": [
+      "ARGVUS; iş birliği, bilgi paylaşımı ve topluluğun içten katılımıyla büyüyen bağımsız bir açık kaynak projesidir.",
+      "İster kullanıcı, ister geliştirici, tasarımcı ya da Linux meraklısı olun, katılmanın ve ARGVUS'un geleceğine yön vermenin birçok yolu var."
+    ],
+    "sections": [
+      { "id": "get-involved", "title": "Katılın", "paragraphs": ["Katılmak için kod yazmanız gerekmez. İyi bir soru sormak, bir sorunu bildirmek, bir çeviriyi iyileştirmek ya da yeni gelene yardım etmek projeyi daha iyi yapar. Burası açık ve kucaklayıcı bir topluluktur, ticari bir destek hattı değil: yardımı gönüllüler sağlar."] },
+      { "id": "questions", "title": "Sorular ve fikirler", "paragraphs": ["Genel sorularınızı sorun, fikir önerin ve önerileri ARGVUS geri bildirim deposunda veya Telegram gruplarında tartışın."] },
+      { "id": "issues", "title": "Sorun bildirin", "paragraphs": ["Bir hata ya da beklenmedik davranış mı gördünüz? Ne yaptığınızı, ne beklediğinizi, ne olduğunu, ARGVUS sürümünüzü ve ilgili günlükleri belirterek bir issue açın. Güvenlik açıklarını herkese açık issue yerine özel olarak bildirin."] },
+      { "id": "contribute", "title": "ARGVUS'a katkıda bulunun", "paragraphs": ["Şu alanlarda katkılar memnuniyetle karşılanır:"], "list": ["Yazılım geliştirme", "Hata düzeltmeleri ve iyileştirmeler", "Belgeler", "Test ve geri bildirim", "Tasarım ve kullanılabilirlik", "Çeviri ve yerelleştirme"] },
+      { "id": "share", "title": "Deneyiminizi paylaşın", "paragraphs": ["Yapılandırmalarınızı gösterin, ARGVUS'u nasıl kullandığınızı anlatın, fikir ve önerilerinizi paylaşın. Gerçek kullanım deneyimi, sıradaki iyileştirmeleri belirlemeye yardımcı olur."] },
+      { "id": "guidelines", "title": "Topluluk kuralları", "list": ["Saygılı ve yapıcı olun.", "Yeni gelenleri ve her deneyim düzeyini hoş karşılayın.", "Bilginizi paylaşın ve başkalarına yardım edin.", "Yararlı ve yeniden üretilebilir hata raporları verin.", "Farklı görüşlere ve teknik yaklaşımlara saygı gösterin.", "Tartışmaları konuya odaklı tutun.", "Spam, taciz ve yapay etkileşimden kaçının."] }
+    ]
+  },
+  "philosophy": {
+    "title": "ARGVUS Proje Felsefesi",
+    "description": "ARGVUS'un vizyonu, değerleri ve uzun vadeli yönü: açık kaynak, bağımsızlık, organik büyüme ve topluluk.",
+    "eyebrow": "Felsefe",
+    "intro": ["Projenin kimliği, değerleri ve uzun vadeli yönü."],
+    "sections": [
+      { "id": "vision", "title": "Vizyonumuz", "paragraphs": ["ARGVUS, iyi yazılımın kalitesi, yararlılığı, şeffaflığı ve topluluğunun gücüyle büyümesi gerektiği inancıyla kurulmuş bağımsız bir açık kaynak projesidir.", "Amacımız; kullanıcı özgürlüğünü, özelleştirmeyi, erişilebilirliği ve bütünlüklü bir deneyimi önde tutan, Linux için modüler bir masaüstü ortamı oluşturmaktır.", "Yazılımın tanınırlığını tanıtıma harcanan parayla değil, sunduklarıyla kazanması gerektiğine inanıyoruz."] },
+      { "id": "open-source", "title": "Açık kaynak ve bağımsızlık", "paragraphs": ["ARGVUS; şeffaflığa, iş birliğine ve yazılımı inceleme, değiştirme ve geliştirme özgürlüğüne değer veren açık kaynak felsefesiyle geliştirilir.", "Açık kaynak projelerinin ticari baskı veya yapay büyüme ölçütleriyle değil, amaçları ve topluluklarıyla yönlenmesi gerektiğine inanıyoruz.", "Projenin yönü ve öncelikleri uzun vadeli vizyonu, teknik ilkeleri ve kullanıcılarının ihtiyaçlarıyla belirlenir."] },
+      { "id": "organic-growth", "title": "Organik büyüme", "paragraphs": ["Bir açık kaynak projesinin tanınırlığının organik biçimde kazanılması gerektiğine inanıyoruz.", "ARGVUS büyümeyi hızlandırmak için ücretli tanıtım kampanyalarına, satın alınmış görünürlüğe, yapay etkileşime veya şişirilmiş popülerlik rakamlarına başvurmaz.", "GitHub yıldızı, takipçi veya başka yapay bir tanınırlık satın almayı hedeflemiyoruz.", "Bunun yerine şunlarla tanınmayı amaçlıyoruz:"], "list": ["Topluluğun içten ilgisi ve katılımı.", "Geliştiricilerin anlamlı katkıları.", "Teknik kalite ve sürekli iyileştirme.", "Şeffaf geliştirme ve iletişim.", "Gerçek hayatta yararlılık ve kullanıcı deneyimi.", "Açık kaynak ekosisteminde bilgi paylaşımı ve iş birliği."], "after": ["Sürdürülebilir büyümenin gerçekten değerli bir şey üretmekten geldiğine inanıyoruz.", "Kastedilen popülerlik satın almamaktır. Geliştirme ve altyapı için bağışlar, sponsorluklar, hibeler ve diğer mali destekler memnuniyetle karşılanmaya devam eder."] },
+      { "id": "community", "title": "Topluluk ve iş birliği", "paragraphs": ["Topluluk, açık kaynak ekosisteminin önemli bir parçasıdır.", "Vizyonumuzu paylaşan geliştirici ve kullanıcıların içten ilgisini, yapıcı geri bildirimini, katkısını, tartışmasını ve iş birliğini hoş karşılıyoruz.", "Saygılı iletişime, teknik bilgi paylaşımına ve fikirlerin açıkça tartışılabildiği bir ortama değer veriyoruz.", "Her anlamlı katkı projeyi güçlendirir."] },
+      { "id": "principles", "title": "İlkelerimiz", "list": [["Özgürlük:", "kullanıcının kendi bilgisayar ortamı üzerindeki özgürlüğüne, seçimine ve denetimine saygı."], ["Şeffaflık:", "geliştirmede, kararlarda ve proje yönünde açıklık."], ["Bağımsızlık:", "ticari çıkarlar uğruna ilkelerden ödün vermeden kimliği ve yönü korumak."], ["Kalite:", "güvenilir, yararlı ve iyi tasarlanmış yazılımı öncelemek."], ["Topluluk:", "içten iş birliğini, katılımı ve bilgi paylaşımını teşvik etmek."], ["Sürdürülebilirlik:", "kısa süreli popülerlik yerine uzun vadeli gelişim için inşa etmek."]] },
+      { "id": "commitment", "title": "Taahhüdümüz", "paragraphs": ["ARGVUS rakamların, akımların veya yapay tanınırlığın peşinden koşmak için yapılmadı.", "Sorunları çözmek, fikirleri denemek ve anlamlı bir Linux masaüstü deneyimi sunmak için yapıldı.", "Yapay etkileşime dayanan büyük bir kitle yerine gerçek kullanıcı ve katkıcılardan oluşan küçük bir topluluğu tercih ederiz.", "Başarımız ne kadar tanıtıldığımızla değil, ürettiğimiz değerle ve gerçekten bunun parçası olmayı seçen insanlarla ölçülür."] }
+    ],
+    "closing": "ARGVUS — Özgürlükle inşa edildi, toplulukla ilerliyor."
+  },
+  "privacy": {
+    "title": "Gizlilik Politikası",
+    "description": "ARGVUS resmi web sitesi ziyaretçi bilgilerini nasıl ele alır: tarayıcı depolaması, barındırma, üçüncü taraf hizmetler ve haklarınız.",
+    "eyebrow": "Gizlilik",
+    "updated": "Son güncelleme: 7 Aralık 2026",
+    "intro": ["Bu bildirim, argvus.github.io adresindeki ARGVUS resmi web sitesinin gizlilik uygulamalarını açıklar."],
+    "sections": [
+      { "id": "introduction", "title": "Giriş", "paragraphs": ["Bu politika yalnızca web sitesini kapsar: ana sayfa, kurumsal sayfalar, haberler ve belgeler. ARGVUS masaüstü ortamını, uygulamalarını, üçüncü taraf yazılımları veya dış hizmetleri kapsamaz."] },
+      { "id": "information", "title": "Aldığımız bilgiler", "paragraphs": ["Sitede kullanıcı hesabı, iletişim formu, yorum veya bülten yoktur ve kişisel bilgi göndermeniz istenmez.", "Sizin gönderdiğiniz bilgiler: bize e-posta yazarsanız veya GitHub ya da Telegram'da katılırsanız, bu hizmetler üzerinden göndermeyi veya yayımlamayı seçtiklerinizi alırız.", "Teknik bilgiler: site GitHub Pages üzerinde barındırılır. Barındırma sağlayıcısı olarak GitHub, isteklere ait teknik verileri işler ve güvenlik amacıyla ziyaretçi IP adreslerini kaydettiğini belirtir. Bu işleme GitHub gizlilik bildirimi uygulanır."] },
+      { "id": "cookies", "title": "Çerezler ve izleme", "paragraphs": ["Sitenin kodu çerez yerleştirmez ve analiz, reklam veya izleme betiği içermez. Yazı tipleri ve simgeler sitenin kendisinden sunulur, belge araması tarayıcınızda çalışır.", "Bazı tercihler tarayıcınızın depolama alanında tutulur:"], "list": [["starlight-theme:", "açık veya koyu tema seçiminiz (localStorage). Sistem temasını seçince silinir."], ["sl-sidebar-state:", "belge kenar çubuğunun durumu (sessionStorage)."]], "after": ["Belgeleme aracı benzer arayüz tercihlerini saklayabilir. Tarayıcıda site verilerini temizleyerek hepsini silebilirsiniz.", "/packages/ altındaki paket deposu sayfaları ayrı yürütülür. Google Fonts'tan yazı tipi yükler, yani tarayıcınız Google ile iletişim kurar, ve tema ile dil seçiminizi (argvus-packages-language) tarayıcıda saklar."] },
+      { "id": "third-parties", "title": "Üçüncü taraf hizmetler", "paragraphs": ["Bu hizmetler kendi gizlilik politikalarına göre çalışır:"], "list": [["GitHub:", "siteyi, kaynak kodu ve sorun takibini barındırır."], ["YouTube:", "ana sayfadaki video yalnızca oynatmak için tıkladığınızda youtube-nocookie.com üzerinden yüklenir. JavaScript yoksa bağlantı YouTube'u açar."], ["PayPal:", "bağış bağlantıları PayPal'a götürür; site ödeme işlemez."], ["Telegram:", "topluluk bağlantıları Telegram'ı açar."]], "after": ["Diğer dış bağlantılar denetimimizde olmayan sitelere gider."] },
+      { "id": "retention", "title": "Veri saklama", "paragraphs": ["Site ziyaretçi veritabanı tutmaz. localStorage tercihleri siz silene kadar kalır; sessionStorage sekme kapanınca temizlenir.", "E-postayla gönderilen iletiler için şu anda belirlenmiş sabit bir saklama süresi yoktur. Barındırma günlükleri ve dış hizmetlerdeki veriler onların politikalarına göre saklanır."] },
+      { "id": "security", "title": "Veri güvenliği", "paragraphs": ["Site statiktir, HTTPS üzerinden sunulur ve ziyaretçi hesabı tutmaz. Bu önlemler riski azaltır, ancak hiçbir sitenin veya internet iletiminin mutlak güvenliği garanti edilemez."] },
+      { "id": "rights", "title": "Gizlilik haklarınız", "paragraphs": ["Yaşadığınız yere göre kişisel verileriniz üzerinde haklarınız olabilir. Brezilya'da Genel Veri Koruma Yasası (LGPD, 13.709/2018 sayılı yasa) şu hakları içerir:"], "list": ["İşlemenin teyidi ve verilere erişim.", "Eksik, yanlış veya güncel olmayan verilerin düzeltilmesi.", "Gereksiz veya aşırı verilerin anonimleştirilmesi, engellenmesi veya silinmesi.", "Verilerin kimlerle paylaşıldığına dair bilgi.", "İşleme rızaya dayanıyorsa rızanın geri çekilmesi."], "after": ["Bize gönderdiğiniz verilere ilişkin bir hakkı kullanmak için aşağıdaki iletişim adresini kullanın. GitHub, Google, PayPal veya Telegram'ın tuttuğu veriler için doğrudan ilgili hizmete başvurun. Ayrıca veri koruma kurumuna da başvurabilirsiniz; Brezilya'da bu ANPD'dir."] },
+      { "id": "updates", "title": "Politika güncellemeleri", "paragraphs": ["Sitenin özellikleri veya gizlilik uygulamaları değiştiğinde bu politika güncellenebilir. Üstteki tarih son düzenlemeyi gösterir."] },
+      { "id": "contact", "title": "İletişim", "paragraphs": ["Bu siteyle ilgili gizlilik sorularınız için projenin resmi adresine yazın. Herkese açık issue'lara kişisel veya hassas veri eklemeyin."] }
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+---
+import '@fontsource/ibm-plex-sans/400.css'
+import '@fontsource/ibm-plex-sans/500.css'
+import '@fontsource/ibm-plex-sans/600.css'
+import '@fontsource/ibm-plex-sans/700.css'
+import '@fontsource/ibm-plex-mono/400.css'
+import '@fontsource/ibm-plex-mono/600.css'
+import '@fortawesome/fontawesome-free/css/all.min.css'
+import '../styles/landing.css'
+import '../styles/institutional.css'
+import SiteHeader from './SiteHeader.astro'
+import SiteFooter from './SiteFooter.astro'
+import siteConfig from '../site-config.json'
+import versionInfo from '../../version.json'
+import { getImage } from 'astro:assets'
+import previewImage from '../images/desktop/preview-theme-argvus-dark.png'
+import { institutionalContent, SITE_LANGUAGES } from '../lib/institutional-content'
+import { CARD_SECTIONS, LINK_TARGETS, SECTION_LINKS } from '../lib/institutional-pages'
+import type { InstitutionalPageId, SiteLang } from '../lib/institutional-pages'
+
+interface Props {
+  lang: SiteLang
+  page: InstitutionalPageId
+}
+
+const { lang, page } = Astro.props
+const content = institutionalContent(lang)
+const t = content[page]
+const language = SITE_LANGUAGES.find(({ code }) => code === lang)!
+const base = import.meta.env.BASE_URL
+const siteUrl = 'https://argvus.github.io'
+const urlFor = (code: string) => {
+  const prefix = code === 'en' ? '' : code + '/'
+  return siteUrl + base + prefix + page + '/'
+}
+const canonical = urlFor(lang)
+const title = `${t.title} — ARGVUS`
+const socialImage = await getImage({ src: previewImage, width: 1200, height: 630, fit: 'cover', format: 'png' })
+const image = new URL(socialImage.src, siteUrl).href
+const isBeta = versionInfo.version.startsWith('0.')
+const contributionEnabled = siteConfig.page_home.contributionLinks.enable
+const hasToc = page === 'privacy'
+const sectionLinks = (id: string) => (SECTION_LINKS[page][id] ?? []).map((key) => ({
+  ...LINK_TARGETS[key],
+  label: content.links[key],
+}))
+const isCard = (id: string) => page === 'community' && id in CARD_SECTIONS
+// Cards are contiguous, so they split the page into lead, card grid and the rest.
+const lead = t.sections.slice(0, Math.max(0, t.sections.findIndex(({ id }) => isCard(id))))
+const cards = t.sections.filter(({ id }) => isCard(id))
+const rest = t.sections.filter((section) => !lead.includes(section) && !cards.includes(section))
+const groups = [
+  { sections: lead, grid: false },
+  { sections: cards, grid: true },
+  { sections: rest, grid: false },
+].filter(({ sections }) => sections.length > 0)
+---
+
+<!doctype html>
+<html lang={language.htmlLang} dir={lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'} data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={t.description} />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href={canonical} />
+    {SITE_LANGUAGES.map(({ code, htmlLang }) => <link rel="alternate" hreflang={htmlLang} href={urlFor(code)} />)}
+    <link rel="alternate" hreflang="x-default" href={urlFor('en')} />
+    <link rel="icon" type="image/png" href={`${base}favicon.png`} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ARGVUS" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={t.description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={image} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={t.description} />
+    <meta name="twitter:image" content={image} />
+    <script is:inline>
+      // Aplica o tema antes do primeiro paint, sincronizado com a docs (chave do Starlight).
+      ;(function () {
+        var stored = localStorage.getItem('starlight-theme')
+        var light = matchMedia('(prefers-color-scheme: light)').matches
+        document.documentElement.dataset.theme =
+          stored === 'light' || stored === 'dark' ? stored : light ? 'light' : 'dark'
+      })()
+    </script>
+  </head>
+  <body class="institutional-site">
+    <SiteHeader lang={lang} page={page} isBeta={isBeta} contributionEnabled={contributionEnabled} />
+    <main class:list={['section', 'institutional', `institutional-${page}`]}>
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">{t.eyebrow}</span>
+          <h1>{t.title}</h1>
+          {t.intro.map((paragraph) => <p>{paragraph}</p>)}
+          {t.updated && <p class="institutional-updated">{t.updated}</p>}
+        </header>
+
+        {hasToc && (
+          <nav class="institutional-toc" aria-labelledby="toc-title">
+            <h2 id="toc-title">{content.toc}</h2>
+            <ol>
+              {t.sections.map(({ id, title }) => <li><a href={`#${id}`}>{title}</a></li>)}
+            </ol>
+          </nav>
+        )}
+
+        {groups.map(({ sections, grid }) => (
+          <div class={grid ? 'institutional-cards' : 'institutional-prose'}>
+            {sections.map((section) => (
+              <section id={section.id} class={grid ? 'institutional-card' : undefined}>
+                <h2>
+                  {grid && <i class={CARD_SECTIONS[section.id]} aria-hidden="true"></i>}
+                  {section.title}
+                </h2>
+                {section.paragraphs?.map((paragraph) => <p>{paragraph}</p>)}
+                {section.list && (
+                  <ul>
+                    {section.list.map((item) => Array.isArray(item)
+                      ? <li><strong>{item[0]}</strong> {item[1]}</li>
+                      : <li>{item}</li>)}
+                  </ul>
+                )}
+                {section.after?.map((paragraph) => <p>{paragraph}</p>)}
+                {sectionLinks(section.id).length > 0 && (
+                  <ul class="institutional-links">
+                    {sectionLinks(section.id).map(({ href, icon, label }) => (
+                      <li><a href={href}><i class={icon} aria-hidden="true"></i>{label}</a></li>
+                    ))}
+                  </ul>
+                )}
+              </section>
+            ))}
+          </div>
+        ))}
+
+        {t.closing && <p class="institutional-closing">{t.closing}</p>}
+      </div>
+    </main>
+    <SiteFooter lang={lang} />
+  </body>
+</html>

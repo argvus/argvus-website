@@ -1,0 +1,70 @@
+{
+  "nav": { "menu": "Tentang", "about": "Tentang ARGVUS", "community": "Komunitas", "philosophy": "Filosofi Proyek", "privacy": "Kebijakan Privasi" },
+  "toc": "Di halaman ini",
+  "links": {
+    "feedback": "Masukan dan ide di GitHub",
+    "telegramChannel": "Kanal resmi",
+    "telegramGlobal": "Komunitas global",
+    "telegramBrazil": "Komunitas Brasil",
+    "issues": "Pelacak masalah",
+    "security": "Kebijakan keamanan",
+    "organization": "Semua repositori",
+    "contributing": "Panduan kontribusi",
+    "repository": "Repositori utama",
+    "email": "hello.argvus@gmail.com",
+    "githubPrivacy": "Pernyataan privasi GitHub",
+    "googlePrivacy": "Kebijakan privasi Google (YouTube, Google Fonts)",
+    "paypalPrivacy": "Pernyataan privasi PayPal",
+    "telegramPrivacy": "Kebijakan privasi Telegram"
+  },
+  "community": {
+    "title": "Bergabunglah dengan komunitas ARGVUS",
+    "description": "Cara ikut serta di ARGVUS: bertanya, melaporkan masalah, berkontribusi pada kode, dokumentasi, desain, dan terjemahan, serta berbagi pengalaman.",
+    "eyebrow": "Komunitas",
+    "intro": [
+      "ARGVUS adalah proyek sumber terbuka independen yang tumbuh lewat kolaborasi, berbagi pengetahuan, dan partisipasi tulus komunitas.",
+      "Baik Anda pengguna, pengembang, desainer, maupun penggemar Linux, ada banyak cara untuk ikut serta dan membentuk masa depan ARGVUS."
+    ],
+    "sections": [
+      { "id": "get-involved", "title": "Ikut terlibat", "paragraphs": ["Anda tidak harus menulis kode untuk ikut serta. Mengajukan pertanyaan yang baik, melaporkan masalah, memperbaiki terjemahan, atau membantu pendatang baru membuat proyek lebih baik. Ini komunitas yang terbuka dan ramah, bukan layanan pelanggan komersial: bantuan diberikan oleh relawan."] },
+      { "id": "questions", "title": "Pertanyaan dan ide", "paragraphs": ["Ajukan pertanyaan umum, usulkan ide, dan diskusikan saran di repositori masukan ARGVUS atau di grup Telegram."] },
+      { "id": "issues", "title": "Laporkan masalah", "paragraphs": ["Menemukan bug atau perilaku tak terduga? Buka issue yang menjelaskan apa yang Anda lakukan, apa yang diharapkan, apa yang terjadi, versi ARGVUS Anda, dan log terkait. Laporkan kerentanan keamanan secara privat, bukan di issue publik."] },
+      { "id": "contribute", "title": "Berkontribusi ke ARGVUS", "paragraphs": ["Kontribusi disambut di bidang:"], "list": ["Pengembangan perangkat lunak", "Perbaikan bug dan peningkatan", "Dokumentasi", "Pengujian dan masukan", "Desain dan kegunaan", "Penerjemahan dan lokalisasi"] },
+      { "id": "share", "title": "Bagikan pengalaman Anda", "paragraphs": ["Tunjukkan konfigurasi Anda, ceritakan cara Anda memakai ARGVUS, serta bagikan ide dan saran. Pengalaman nyata membantu menentukan apa yang diperbaiki berikutnya."] },
+      { "id": "guidelines", "title": "Pedoman komunitas", "list": ["Bersikap hormat dan membangun.", "Sambut pemula dan semua tingkat pengalaman.", "Bagikan pengetahuan dan bantu sesama.", "Sampaikan laporan bug yang berguna dan dapat direproduksi.", "Hormati pendapat dan pendekatan teknis yang berbeda.", "Jaga diskusi tetap fokus dan relevan.", "Hindari spam, pelecehan, dan keterlibatan buatan."] }
+    ]
+  },
+  "philosophy": {
+    "title": "Filosofi Proyek ARGVUS",
+    "description": "Visi, nilai, dan arah jangka panjang ARGVUS: sumber terbuka, kemandirian, pertumbuhan organik, dan komunitas.",
+    "eyebrow": "Filosofi",
+    "intro": ["Identitas, nilai, dan arah jangka panjang proyek."],
+    "sections": [
+      { "id": "vision", "title": "Visi kami", "paragraphs": ["ARGVUS adalah proyek sumber terbuka independen yang dibangun atas keyakinan bahwa perangkat lunak hebat seharusnya tumbuh lewat kualitas, kegunaan, transparansi, dan kekuatan komunitasnya.", "Tujuan kami adalah menciptakan lingkungan desktop modular untuk Linux yang mengutamakan kebebasan pengguna, kustomisasi, aksesibilitas, dan pengalaman yang padu.", "Kami percaya perangkat lunak harus diakui karena apa yang diberikannya, bukan karena besarnya biaya promosi."] },
+      { "id": "open-source", "title": "Sumber terbuka dan kemandirian", "paragraphs": ["ARGVUS dikembangkan dengan filosofi sumber terbuka yang menghargai transparansi, kolaborasi, serta kebebasan menjelajahi, mengubah, dan menyempurnakan perangkat lunak.", "Kami percaya proyek sumber terbuka harus tetap digerakkan oleh tujuan dan komunitasnya, bukan tekanan komersial atau metrik pertumbuhan buatan.", "Arah dan prioritas proyek dipandu visi jangka panjang, prinsip teknis, dan kebutuhan penggunanya."] },
+      { "id": "organic-growth", "title": "Pertumbuhan organik", "paragraphs": ["Kami percaya pengakuan terhadap proyek sumber terbuka harus diraih secara organik.", "ARGVUS tidak mengejar kampanye promosi berbayar, visibilitas yang dibeli, keterlibatan buatan, atau angka popularitas yang digelembungkan untuk mempercepat pertumbuhan.", "Kami tidak berupaya membeli bintang GitHub, pengikut, atau bentuk pengakuan buatan lainnya.", "Sebaliknya, kami ingin dikenal melalui:"], "list": ["Minat dan partisipasi tulus komunitas.", "Kontribusi pengembang yang bermakna.", "Kualitas teknis dan perbaikan berkelanjutan.", "Pengembangan dan komunikasi yang transparan.", "Kegunaan nyata dan pengalaman pengguna.", "Berbagi pengetahuan dan kolaborasi dalam ekosistem sumber terbuka."], "after": ["Kami percaya pertumbuhan berkelanjutan lahir dari menciptakan sesuatu yang benar-benar bernilai.", "Intinya adalah tidak membeli popularitas. Donasi, sponsor, hibah, dan dukungan dana lain untuk pengembangan serta infrastruktur tetap disambut."] },
+      { "id": "community", "title": "Komunitas dan kolaborasi", "paragraphs": ["Komunitas adalah bagian penting ekosistem sumber terbuka.", "Kami menyambut minat tulus, masukan membangun, kontribusi, diskusi, dan kolaborasi dari pengembang serta pengguna yang sevisi.", "Kami menghargai komunikasi yang saling menghormati, berbagi pengetahuan teknis, dan ruang tempat ide bisa dibahas secara terbuka.", "Setiap kontribusi yang bermakna menguatkan proyek."] },
+      { "id": "principles", "title": "Prinsip kami", "list": [["Kebebasan:", "menghormati kebebasan, pilihan, dan kendali pengguna atas lingkungan komputasinya."], ["Transparansi:", "menjaga keterbukaan dalam pengembangan, keputusan, dan arah proyek."], ["Kemandirian:", "menjaga identitas dan arah proyek tanpa mengorbankan prinsip demi kepentingan komersial."], ["Kualitas:", "mengutamakan perangkat lunak yang andal, berguna, dan dirancang baik."], ["Komunitas:", "mendorong kolaborasi, partisipasi, dan berbagi pengetahuan yang tulus."], ["Keberlanjutan:", "membangun untuk jangka panjang, bukan popularitas sesaat."]] },
+      { "id": "commitment", "title": "Komitmen kami", "paragraphs": ["ARGVUS tidak dibuat untuk mengejar angka, tren, atau pengakuan buatan.", "Ia dibuat untuk memecahkan masalah, menjajaki ide, dan menghadirkan pengalaman desktop Linux yang bermakna.", "Kami lebih memilih komunitas kecil berisi pengguna dan kontributor tulus daripada audiens besar yang dibangun dari keterlibatan buatan.", "Keberhasilan kami tidak diukur dari luasnya promosi, melainkan dari nilai yang kami ciptakan dan orang-orang yang sungguh memilih menjadi bagiannya."] }
+    ],
+    "closing": "ARGVUS — Dibangun dengan kebebasan, digerakkan komunitas."
+  },
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "description": "Cara situs resmi ARGVUS menangani informasi pengunjung: penyimpanan peramban, hosting, layanan pihak ketiga, dan hak Anda.",
+    "eyebrow": "Privasi",
+    "updated": "Terakhir diperbarui: 7 Desember 2026",
+    "intro": ["Pemberitahuan ini menjelaskan praktik privasi situs resmi ARGVUS di argvus.github.io."],
+    "sections": [
+      { "id": "introduction", "title": "Pendahuluan", "paragraphs": ["Kebijakan ini hanya mencakup situs web: halaman utama, halaman kelembagaan, berita, dan dokumentasi. Tidak mencakup lingkungan desktop ARGVUS, aplikasinya, perangkat lunak pihak ketiga, atau layanan eksternal."] },
+      { "id": "information", "title": "Informasi yang kami terima", "paragraphs": ["Situs ini tidak memiliki akun pengguna, formulir kontak, komentar, atau buletin, dan tidak meminta Anda mengirim data pribadi.", "Informasi yang Anda kirim: jika Anda mengirim email atau berpartisipasi di GitHub atau Telegram, kami menerima apa yang Anda pilih untuk dikirim atau dipublikasikan melalui layanan tersebut.", "Informasi teknis: situs ini dihosting di GitHub Pages. Sebagai penyedia hosting, GitHub memproses data teknis permintaan dan menyatakan mencatat alamat IP pengunjung demi keamanan. Pemrosesan itu mengikuti pernyataan privasi GitHub."] },
+      { "id": "cookies", "title": "Cookie dan pelacakan", "paragraphs": ["Kode situs tidak memasang cookie dan tidak memuat skrip analitik, iklan, atau pelacakan. Fon dan ikon disajikan situs itu sendiri, dan pencarian dokumentasi berjalan di peramban Anda.", "Beberapa preferensi disimpan di penyimpanan peramban Anda:"], "list": [["starlight-theme:", "pilihan tema terang atau gelap (localStorage). Memilih tema sistem akan menghapusnya."], ["sl-sidebar-state:", "keadaan bilah samping dokumentasi (sessionStorage)."]], "after": ["Perangkat dokumentasi dapat menyimpan preferensi antarmuka serupa. Semuanya dapat dihapus dengan membersihkan data situs di peramban.", "Halaman repositori paket di /packages/ dikelola terpisah. Halaman itu memuat fon dari Google Fonts, sehingga peramban Anda menghubungi Google, dan menyimpan pilihan tema serta bahasa (argvus-packages-language) di peramban."] },
+      { "id": "third-parties", "title": "Layanan pihak ketiga", "paragraphs": ["Layanan berikut berjalan menurut kebijakan privasinya sendiri:"], "list": [["GitHub:", "menghosting situs, kode sumber, dan pelacakan masalah."], ["YouTube:", "video di halaman utama baru dimuat dari youtube-nocookie.com setelah Anda mengklik putar. Tanpa JavaScript, tautan membuka YouTube."], ["PayPal:", "tautan donasi mengarah ke PayPal; situs tidak memproses pembayaran."], ["Telegram:", "tautan komunitas membuka Telegram."]], "after": ["Tautan eksternal lain mengarah ke situs yang tidak kami kendalikan."] },
+      { "id": "retention", "title": "Penyimpanan data", "paragraphs": ["Situs tidak menyimpan basis data pengunjung. Preferensi di localStorage bertahan sampai Anda menghapusnya; sessionStorage dihapus saat tab ditutup.", "Saat ini belum ada jangka waktu penyimpanan tetap untuk pesan yang dikirim lewat email. Log hosting dan data pada layanan eksternal disimpan menurut kebijakan masing-masing."] },
+      { "id": "security", "title": "Keamanan data", "paragraphs": ["Situs ini statis, disajikan lewat HTTPS, dan tidak menyimpan akun pengunjung. Langkah ini mengurangi risiko, tetapi keamanan mutlak situs atau transmisi internet tidak dapat dijamin."] },
+      { "id": "rights", "title": "Hak privasi Anda", "paragraphs": ["Tergantung tempat tinggal, Anda mungkin memiliki hak atas data pribadi. Di Brasil, Undang-Undang Umum Perlindungan Data (LGPD, UU No. 13.709/2018) memberikan hak antara lain:"], "list": ["Konfirmasi pemrosesan dan akses ke data.", "Perbaikan data yang tidak lengkap, tidak akurat, atau usang.", "Anonimisasi, pemblokiran, atau penghapusan data yang tidak perlu atau berlebihan.", "Informasi tentang dengan siapa data dibagikan.", "Penarikan persetujuan jika pemrosesan bergantung padanya."], "after": ["Untuk menggunakan hak atas data yang Anda kirim kepada kami, gunakan kontak di bawah. Untuk data pada GitHub, Google, PayPal, atau Telegram, hubungi layanan tersebut. Anda juga dapat menghubungi otoritas perlindungan data, yaitu ANPD di Brasil."] },
+      { "id": "updates", "title": "Pembaruan kebijakan", "paragraphs": ["Kebijakan ini dapat diperbarui bila fitur situs atau praktik privasi berubah. Tanggal di bagian atas menunjukkan revisi terbaru."] },
+      { "id": "contact", "title": "Kontak", "paragraphs": ["Untuk pertanyaan privasi tentang situs ini, tulis ke alamat resmi proyek. Jangan sertakan data pribadi atau sensitif di issue publik."] }
+    ]
+  }
+}
