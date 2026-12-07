@@ -2839,15 +2839,6 @@ export const sidebarConfig = [
         }
       },
       {
-        "slug": "docs/argvus-waybar",
-        "label": "Waybar",
-        "translations": {
-          "ar": "ﻡﺎﻬﻤﻟﺍ ﻂﻳﺮﺷﻭ Waybar ﺕﺍﺯﻭﺎﺠﺗ",
-          "bn-BD": "ওয়েবার এবং টাস্কবার  ওভাররাইড করে",
-          "de": "Waybar- und Taskleiste-Overrides"
-        }
-      },
-      {
         "slug": "docs/argvus-portal",
         "label": "Portal",
         "translations": {
