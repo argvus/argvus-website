@@ -759,9 +759,8 @@ const quickInstallCmd = 'curl -fsSL https://argvus.github.io/install.sh | sh'
 // Chave pública publicada em https://argvus.github.io/packages/arch/argvus.gpg
 // (`gpg --show-keys --with-fingerprint`); atualizar aqui se a chave for trocada.
 const signingKey = {
-  fingerprint: 'D184 1B51 1196 2DF1 EA31  249F 3B2A 7830 46E0 6762',
-  uid: 'William da Costa Canin <hello.williamcanin@gmail.com>',
-  type: 'RSA 4096',
+  fingerprint: 'DE28 149E 82A4 6E51 82C4  2E71 6FC4 9061 3020 3368',
+  uid: 'OrbitBits Release Signing Key <contact.orbitbits@gmail.com>',
 }
 
 // Prévia social (Open Graph/Twitter) em 1200×630 a partir da captura real do desktop.
@@ -1388,7 +1387,7 @@ const ccFirst = ccSteps[0].items[0]
                   <i class="fa-regular fa-copy" aria-hidden="true"></i>
                 </button>
               </div>
-              <p class="install-key-meta">{signingKey.type} · {signingKey.uid}</p>
+              <p class="install-key-meta">{signingKey.uid}</p>
               <p class="install-key-hint">{t.installVerifyHint}</p>
             </div>
             <div class="install-notes">
