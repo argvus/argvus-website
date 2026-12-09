@@ -74,7 +74,7 @@ Some features are optional packages. For example, programming-agent integrations
 On a fresh Arch Linux installation, the documented quick start is:
 
 ```sh
-curl -fsSL https://argvus.github.io/install.sh | sh
+curl -fsSL https://argvus.orbitbits.com/install.sh | sh
 ```
 
 The installer configures the ARGVUS package repository and installs the `argvus` package with its dependencies. Then log out and choose **ARGVUS** in your display manager, or start an ARGVUS session from a TTY.
@@ -87,10 +87,10 @@ argvus --control-center
 argvus welcome
 ```
 
-ARGVUS is built for **Arch Linux**, **Wayland** and **Hyprland**; it is not a standalone Linux distribution. Check the [installation guide](https://argvus.github.io/docs/getting-started/installation/) for requirements, manual setup and the current package details before installing.
+ARGVUS is built for **Arch Linux**, **Wayland** and **Hyprland**; it is not a standalone Linux distribution. Check the [installation guide](https://argvus.orbitbits.com/docs/getting-started/installation/) for requirements, manual setup and the current package details before installing.
 
 ## Explore ARGVUS
 
-Start with the [user documentation](https://argvus.github.io/docs/intro/) for setup and daily use, or explore the [ARGVUS source repository](https://github.com/argvus/argvus) and the [ARGVUS organization on GitHub](https://github.com/argvus/) to discover individual components.
+Start with the [user documentation](https://argvus.orbitbits.com/docs/intro/) for setup and daily use, or explore the [ARGVUS source repository](https://github.com/argvus/argvus) and the [ARGVUS organization on GitHub](https://github.com/argvus/) to discover individual components.
 
 Welcome to a desktop that is modular under the hood and coordinated where it matters. **Welcome to ARGVUS.**

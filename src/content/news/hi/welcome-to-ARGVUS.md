@@ -79,7 +79,7 @@ ARGVUS कई छोटी सुविधाएँ शामिल या ए�
 Arch Linux की नई स्थापना पर दस्तावेज़ में दिया गया त्वरित तरीका यह है:
 
 ```sh
-curl -fsSL https://argvus.github.io/install.sh | sh
+curl -fsSL https://argvus.orbitbits.com/install.sh | sh
 ```
 
 इंस्टॉलर ARGVUS पैकेज रिपॉज़िटरी कॉन्फ़िगर करता है और निर्भरताओं सहित `argvus` पैकेज इंस्टॉल करता है। फिर लॉग आउट करें और डिस्प्ले मैनेजर में **ARGVUS** चुनें, या TTY से ARGVUS सत्र शुरू करें।
@@ -92,10 +92,10 @@ argvus --control-center
 argvus welcome
 ```
 
-ARGVUS **Arch Linux**, **Wayland** और **Hyprland** के लिए बनाया गया है; यह स्वतंत्र Linux वितरण नहीं है। इंस्टॉल करने से पहले आवश्यकताओं, मैन्युअल सेटअप और वर्तमान पैकेज विवरण के लिए [इंस्टॉलेशन गाइड](https://argvus.github.io/docs/getting-started/installation/) देखें।
+ARGVUS **Arch Linux**, **Wayland** और **Hyprland** के लिए बनाया गया है; यह स्वतंत्र Linux वितरण नहीं है। इंस्टॉल करने से पहले आवश्यकताओं, मैन्युअल सेटअप और वर्तमान पैकेज विवरण के लिए [इंस्टॉलेशन गाइड](https://argvus.orbitbits.com/docs/getting-started/installation/) देखें।
 
 ## ARGVUS को जानें
 
-सेटअप और रोज़मर्रा के उपयोग के लिए [उपयोगकर्ता दस्तावेज़](https://argvus.github.io/docs/intro/) से शुरुआत करें। अलग-अलग घटकों को जानने के लिए [ARGVUS स्रोत रिपॉज़िटरी](https://github.com/argvus/argvus) और [GitHub पर ARGVUS संगठन](https://github.com/argvus/) भी देखें।
+सेटअप और रोज़मर्रा के उपयोग के लिए [उपयोगकर्ता दस्तावेज़](https://argvus.orbitbits.com/docs/intro/) से शुरुआत करें। अलग-अलग घटकों को जानने के लिए [ARGVUS स्रोत रिपॉज़िटरी](https://github.com/argvus/argvus) और [GitHub पर ARGVUS संगठन](https://github.com/argvus/) भी देखें।
 
 ऐसे डेस्कटॉप में आपका स्वागत है जो भीतर से मॉड्यूलर है और जहाँ ज़रूरी है वहाँ समन्वित है। **ARGVUS में आपका स्वागत है।**

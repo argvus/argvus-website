@@ -79,7 +79,7 @@ Beberapa fitur tersedia sebagai paket opsional. Misalnya, integrasi agen pemrogr
 Pada instalasi Arch Linux yang baru, panduan memulai cepat yang terdokumentasi adalah:
 
 ```sh
-curl -fsSL https://argvus.github.io/install.sh | sh
+curl -fsSL https://argvus.orbitbits.com/install.sh | sh
 ```
 
 Pemasang mengonfigurasi repositori paket ARGVUS dan memasang paket `argvus` beserta dependensinya. Setelah itu, keluar dari sesi dan pilih **ARGVUS** di display manager, atau mulai sesi ARGVUS dari TTY.
@@ -92,10 +92,10 @@ argvus --control-center
 argvus welcome
 ```
 
-ARGVUS dibuat untuk **Arch Linux**, **Wayland**, dan **Hyprland**; ini bukan distribusi Linux mandiri. Sebelum memasang, lihat [panduan instalasi](https://argvus.github.io/docs/getting-started/installation/) untuk persyaratan, penyiapan manual, dan detail paket terkini.
+ARGVUS dibuat untuk **Arch Linux**, **Wayland**, dan **Hyprland**; ini bukan distribusi Linux mandiri. Sebelum memasang, lihat [panduan instalasi](https://argvus.orbitbits.com/docs/getting-started/installation/) untuk persyaratan, penyiapan manual, dan detail paket terkini.
 
 ## Jelajahi ARGVUS
 
-Mulailah dari [dokumentasi pengguna](https://argvus.github.io/docs/intro/) untuk penyiapan dan penggunaan sehari-hari, atau jelajahi [repositori sumber ARGVUS](https://github.com/argvus/argvus) serta [organisasi ARGVUS di GitHub](https://github.com/argvus/) untuk mengenal komponen-komponen individual.
+Mulailah dari [dokumentasi pengguna](https://argvus.orbitbits.com/docs/intro/) untuk penyiapan dan penggunaan sehari-hari, atau jelajahi [repositori sumber ARGVUS](https://github.com/argvus/argvus) serta [organisasi ARGVUS di GitHub](https://github.com/argvus/) untuk mengenal komponen-komponen individual.
 
 Selamat datang di desktop yang modular di balik layar dan terkoordinasi pada bagian yang penting. **Selamat datang di ARGVUS.**

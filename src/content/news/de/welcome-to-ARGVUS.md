@@ -79,7 +79,7 @@ Einige Funktionen sind optionale Pakete. Programmieragent-Integrationen und Spie
 Für eine neue Arch-Linux-Installation lautet der dokumentierte Schnellstart:
 
 ```sh
-curl -fsSL https://argvus.github.io/install.sh | sh
+curl -fsSL https://argvus.orbitbits.com/install.sh | sh
 ```
 
 Das Installationsprogramm richtet das ARGVUS-Paket-Repository ein und installiert das Paket `argvus` samt Abhängigkeiten. Melden Sie sich anschließend ab und wählen Sie **ARGVUS** in Ihrem Display-Manager oder starten Sie eine ARGVUS-Sitzung über ein TTY.
@@ -92,10 +92,10 @@ argvus --control-center
 argvus welcome
 ```
 
-ARGVUS wurde für **Arch Linux**, **Wayland** und **Hyprland** entwickelt und ist keine eigenständige Linux-Distribution. Lesen Sie vor der Installation die [Installationsanleitung](https://argvus.github.io/docs/getting-started/installation/), um Anforderungen, manuelle Einrichtung und aktuelle Paketdetails zu prüfen.
+ARGVUS wurde für **Arch Linux**, **Wayland** und **Hyprland** entwickelt und ist keine eigenständige Linux-Distribution. Lesen Sie vor der Installation die [Installationsanleitung](https://argvus.orbitbits.com/docs/getting-started/installation/), um Anforderungen, manuelle Einrichtung und aktuelle Paketdetails zu prüfen.
 
 ## ARGVUS entdecken
 
-Beginnen Sie mit der [Benutzerdokumentation](https://argvus.github.io/docs/intro/) zur Einrichtung und täglichen Nutzung oder erkunden Sie das [ARGVUS-Quellcode-Repository](https://github.com/argvus/argvus) und die [ARGVUS-Organisation auf GitHub](https://github.com/argvus/), um die einzelnen Komponenten kennenzulernen.
+Beginnen Sie mit der [Benutzerdokumentation](https://argvus.orbitbits.com/docs/intro/) zur Einrichtung und täglichen Nutzung oder erkunden Sie das [ARGVUS-Quellcode-Repository](https://github.com/argvus/argvus) und die [ARGVUS-Organisation auf GitHub](https://github.com/argvus/), um die einzelnen Komponenten kennenzulernen.
 
 Willkommen bei einem Desktop, der unter der Oberfläche modular und dort koordiniert ist, wo es darauf ankommt. **Willkommen bei ARGVUS.**

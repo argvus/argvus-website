@@ -79,7 +79,7 @@ ARGVUS روزمرہ کے کام آسانی سے کرنے کے لیے متعدد 
 Arch Linux کی نئی تنصیب پر دستاویزی فوری آغاز یہ ہے:
 
 ```sh
-curl -fsSL https://argvus.github.io/install.sh | sh
+curl -fsSL https://argvus.orbitbits.com/install.sh | sh
 ```
 
 انسٹالر ARGVUS پیکیج ریپوزٹری ترتیب دیتا ہے اور انحصار کے ساتھ `argvus` پیکیج نصب کرتا ہے۔ اس کے بعد لاگ آؤٹ کریں اور اپنے ڈسپلے مینیجر میں **ARGVUS** منتخب کریں، یا TTY سے ARGVUS سیشن شروع کریں۔
@@ -92,10 +92,10 @@ argvus --control-center
 argvus welcome
 ```
 
-ARGVUS کو **Arch Linux**، **Wayland** اور **Hyprland** کے لیے بنایا گیا ہے؛ یہ خود مختار Linux ڈسٹری بیوشن نہیں ہے۔ نصب کرنے سے پہلے تقاضوں، دستی سیٹ اپ اور پیکیجز کی موجودہ تفصیل کے لیے [انسٹالیشن گائیڈ](https://argvus.github.io/docs/getting-started/installation/) دیکھیں۔
+ARGVUS کو **Arch Linux**، **Wayland** اور **Hyprland** کے لیے بنایا گیا ہے؛ یہ خود مختار Linux ڈسٹری بیوشن نہیں ہے۔ نصب کرنے سے پہلے تقاضوں، دستی سیٹ اپ اور پیکیجز کی موجودہ تفصیل کے لیے [انسٹالیشن گائیڈ](https://argvus.orbitbits.com/docs/getting-started/installation/) دیکھیں۔
 
 ## ARGVUS دریافت کریں
 
-سیٹ اپ اور روزمرہ استعمال کے لیے [صارف دستاویزات](https://argvus.github.io/docs/intro/) سے آغاز کریں، یا انفرادی اجزا جاننے کے لیے [ARGVUS سورس ریپوزٹری](https://github.com/argvus/argvus) اور [GitHub پر ARGVUS تنظیم](https://github.com/argvus/) دیکھیں۔
+سیٹ اپ اور روزمرہ استعمال کے لیے [صارف دستاویزات](https://argvus.orbitbits.com/docs/intro/) سے آغاز کریں، یا انفرادی اجزا جاننے کے لیے [ARGVUS سورس ریپوزٹری](https://github.com/argvus/argvus) اور [GitHub پر ARGVUS تنظیم](https://github.com/argvus/) دیکھیں۔
 
 ایسے ڈیسک ٹاپ میں خوش آمدید جو اندر سے ماڈیولر اور جہاں اہم ہو وہاں مربوط ہے۔ **ARGVUS میں خوش آمدید۔**

@@ -79,7 +79,7 @@ ARGVUSには、よく使う作業を手早く行える小さな便利機能が�
 Arch Linuxを新規インストールした場合、ドキュメントに記載されたクイックスタートは次のとおりです。
 
 ```sh
-curl -fsSL https://argvus.github.io/install.sh | sh
+curl -fsSL https://argvus.orbitbits.com/install.sh | sh
 ```
 
 インストーラーはARGVUSのパッケージリポジトリを設定し、依存関係とともに`argvus`パッケージをインストールします。その後ログアウトし、ディスプレイマネージャーで**ARGVUS**を選ぶか、TTYからARGVUSセッションを起動してください。
@@ -92,10 +92,10 @@ argvus --control-center
 argvus welcome
 ```
 
-ARGVUSは**Arch Linux**、**Wayland**、**Hyprland**向けに作られており、単体で動作するLinuxディストリビューションではありません。インストール前に[インストールガイド](https://argvus.github.io/docs/getting-started/installation/)で要件、手動セットアップ、最新のパッケージ情報を確認してください。
+ARGVUSは**Arch Linux**、**Wayland**、**Hyprland**向けに作られており、単体で動作するLinuxディストリビューションではありません。インストール前に[インストールガイド](https://argvus.orbitbits.com/docs/getting-started/installation/)で要件、手動セットアップ、最新のパッケージ情報を確認してください。
 
 ## ARGVUSを知る
 
-セットアップと日常的な使い方は[ユーザードキュメント](https://argvus.github.io/docs/intro/)から始めてください。また、個々のコンポーネントについては[ARGVUSのソースリポジトリ](https://github.com/argvus/argvus)や[GitHub上のARGVUS組織](https://github.com/argvus/)をご覧ください。
+セットアップと日常的な使い方は[ユーザードキュメント](https://argvus.orbitbits.com/docs/intro/)から始めてください。また、個々のコンポーネントについては[ARGVUSのソースリポジトリ](https://github.com/argvus/argvus)や[GitHub上のARGVUS組織](https://github.com/argvus/)をご覧ください。
 
 内部はモジュール化され、大切なところでは連携するデスクトップへようこそ。**ARGVUSへようこそ。**

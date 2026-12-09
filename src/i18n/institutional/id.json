@@ -107,7 +107,7 @@
     "description": "Cara situs resmi ARGVUS menangani informasi pengunjung: penyimpanan peramban, hosting, layanan pihak ketiga, dan hak Anda.",
     "eyebrow": "Privasi",
     "updated": "Terakhir diperbarui: 7 Desember 2026",
-    "intro": ["Pemberitahuan ini menjelaskan praktik privasi situs resmi ARGVUS di argvus.github.io."],
+    "intro": ["Pemberitahuan ini menjelaskan praktik privasi situs resmi ARGVUS di argvus.orbitbits.com."],
     "sections": [
       { "id": "introduction", "title": "Pendahuluan", "paragraphs": ["Kebijakan ini hanya mencakup situs web: halaman utama, halaman kelembagaan, berita, dan dokumentasi. Tidak mencakup lingkungan desktop ARGVUS, aplikasinya, perangkat lunak pihak ketiga, atau layanan eksternal."] },
       { "id": "information", "title": "Informasi yang kami terima", "paragraphs": ["Situs ini tidak memiliki akun pengguna, formulir kontak, komentar, atau buletin, dan tidak meminta Anda mengirim data pribadi.", "Informasi yang Anda kirim: jika Anda mengirim email atau berpartisipasi di GitHub atau Telegram, kami menerima apa yang Anda pilih untuk dikirim atau dipublikasikan melalui layanan tersebut.", "Informasi teknis: situs ini dihosting di GitHub Pages. Sebagai penyedia hosting, GitHub memproses data teknis permintaan dan menyatakan mencatat alamat IP pengunjung demi keamanan. Pemrosesan itu mengikuti pernyataan privasi GitHub."] },

@@ -186,9 +186,9 @@ The site uses `starlight-versions`. The version list comes from `version.json`: 
 
 ## Sitemap
 
-`npm run build` leaves a single `dist/sitemap.xml` with the site's URLs. `src/public/robots.txt` points to `https://argvus.github.io/sitemap.xml`. `scripts/create-sitemap-alias.mjs` runs after the Astro build. If Astro wrote one `sitemap-N.xml` file, the script copies it to `dist/sitemap.xml`, then deletes the numbered file and Astro's `sitemap-index.xml`. If Astro wrote several numbered files, it copies `sitemap-index.xml` to `dist/sitemap.xml` instead, so the index that lists them is served under the same address. Astro splits the sitemap into several files only when a sitemap would exceed the protocol's limit of 50,000 URLs per file.
+`npm run build` leaves a single `dist/sitemap.xml` with the site's URLs. `src/public/robots.txt` points to `https://argvus.orbitbits.com/sitemap.xml`. `scripts/create-sitemap-alias.mjs` runs after the Astro build. If Astro wrote one `sitemap-N.xml` file, the script copies it to `dist/sitemap.xml`, then deletes the numbered file and Astro's `sitemap-index.xml`. If Astro wrote several numbered files, it copies `sitemap-index.xml` to `dist/sitemap.xml` instead, so the index that lists them is served under the same address. Astro splits the sitemap into several files only when a sitemap would exceed the protocol's limit of 50,000 URLs per file.
 
-To register the sitemap, submit `https://argvus.github.io/sitemap.xml` to Google Search Console.
+To register the sitemap, submit `https://argvus.orbitbits.com/sitemap.xml` to Google Search Console.
 
 ## Maintenance mode
 

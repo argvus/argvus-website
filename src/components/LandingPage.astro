@@ -59,7 +59,7 @@ const langPrefix = lang === 'en' ? '' : `${lang}/`
 const docsLocalePrefix = ['en', 'pt-pt', 'hi', 'ar', 'bn', 'id', 'ur', 'vi', 'tr'].includes(lang)
   ? ''
   : lang === 'pt-br' ? 'pt/' : lang === 'zh' ? 'zh-cn/' : `${lang}/`
-const siteUrl = 'https://argvus.github.io'
+const siteUrl = 'https://argvus.orbitbits.com'
 const githubOrgUrl = 'https://github.com/orgs/argvus'
 // Logo servido pelo próprio site (cópia de argvus-logo/svg, em src/public/brand).
 const logotypeUrl = `${import.meta.env.BASE_URL}brand/argvus-logo.svg`
@@ -214,7 +214,7 @@ const t = isPT
       themesEyebrow: 'Temas',
       themesTitle: '33 temas, dois modos, um só sistema',
       themesSubtitle:
-        'Famílias visuais compartilhadas, cada uma com os modos Fixo e Espaçado. Todos disponíveis como pacotes Arch Linux no repositório oficial do ARGVUS.',
+        'Famílias visuais compartilhadas, cada uma com os modos Fixo e Espaçado. Todos disponíveis como pacotes Arch Linux no repositório assinado da OrbitBits.',
       themesAccentLabel: 'Acento independente',
       themesTabsAria: 'Categoria de temas',
       themesDarkTab: 'Temas Dark',
@@ -230,7 +230,7 @@ const t = isPT
       themeModeFloat: 'Espaçado',
       archTitle: 'Cada passo, à vista',
       archSubtitle:
-        'O comando do topo da página faz tudo isso sozinho. Se você prefere ver e executar cada comando, siga os três passos abaixo: eles adicionam o repositório assinado do ARGVUS ao pacman e instalam o metapacote argvus. Navegue como no Control Center — setas para escolher, Enter para copiar.',
+        'O comando do topo da página faz tudo isso sozinho. Se você prefere ver e executar cada comando, siga os três passos abaixo: eles adicionam ao pacman o repositório assinado da OrbitBits, onde os pacotes do ARGVUS são publicados, e instalam o metapacote argvus. Navegue como no Control Center — setas para escolher, Enter para copiar.',
       ccTitle: 'Instalação avançada',
       ccSubtitle: 'Repositório assinado + metapacote argvus, passo a passo',
       ccRepository: 'Repositório',
@@ -244,15 +244,15 @@ const t = isPT
       ccGridAria: 'Passos da instalação avançada',
       ccSteps: {
         key: { title: 'Chave de assinatura', description: 'Confie na chave do empacotador' },
-        repo: { title: 'Repositório', description: 'Habilite argvus e argvus-extras' },
+        repo: { title: 'Repositório', description: 'Habilite o repositório orbitbits' },
         install: { title: 'Instalar', description: 'Sincronize e instale o desktop' },
       },
       ccItems: {
-        download: { label: 'Baixar a chave', note: 'Salva a chave pública de assinatura do ARGVUS em /tmp/argvus.gpg.' },
+        download: { label: 'Baixar a chave', note: 'Salva a chave pública de assinatura da OrbitBits em /tmp/orbitbits.gpg.' },
         import: { label: 'Importar no pacman', note: 'Adiciona a chave ao chaveiro do pacman.' },
-        keyId: { label: 'Ler o ID da chave', note: 'Extrai o ID da chave para a variável ARGVUS_KEY.' },
-        sign: { label: 'Assinar localmente', note: 'Marca a chave do ARGVUS como confiável nesta máquina.' },
-        conf: { label: 'Instalar argvus.conf', note: 'Baixa a definição dos repositórios para /etc/pacman.d/argvus.conf.' },
+        verify: { label: 'Conferir a impressão digital', note: 'Mostra a impressão digital da chave importada; compare com a que aparece abaixo antes de confiar nela.' },
+        sign: { label: 'Assinar localmente', note: 'Marca a chave da OrbitBits, que assina os pacotes do ARGVUS, como confiável nesta máquina.' },
+        conf: { label: 'Instalar orbitbits.conf', note: 'Baixa a definição do repositório para /etc/pacman.d/orbitbits.conf.' },
         include: { label: 'Incluir no pacman.conf', note: 'Adiciona a linha Include ao /etc/pacman.conf. Execute uma única vez.' },
         pacman: { label: 'Instalar o ARGVUS', note: 'Sincroniza as bases e instala o metapacote argvus; as dependências vêm do mesmo repositório.' },
         session: { label: 'Iniciar a sessão', note: 'Saia da sessão atual e escolha a sessão ARGVUS na tela de login.' },
@@ -262,7 +262,7 @@ const t = isPT
       installRequirementsList: ['Arch Linux x86_64', 'Hyprland 0.57.0 (Wayland)', 'GPU com suporte a Wayland/KMS'],
       installVm: 'Máquinas virtuais',
       installChanges:
-        'O que muda no sistema: a chave do ARGVUS entra no chaveiro do pacman, /etc/pacman.d/argvus.conf é criado e o pacman.conf ganha uma linha Include. A instalação não grava nada no seu $HOME.',
+        'O que muda no sistema: a chave da OrbitBits entra no chaveiro do pacman, /etc/pacman.d/orbitbits.conf é criado e o pacman.conf ganha uma linha Include. A instalação não grava nada no seu $HOME.',
       installVerify: 'Verifique a chave de assinatura',
       installVerifyHint: 'Compare com a saída de pacman-key --finger antes de assinar localmente.',
       installSource: 'Código-fonte dos pacotes',
@@ -295,7 +295,7 @@ const t = isPT
       ],
       footerResources: 'Recursos',
       footerResourcesLinks: [
-        { label: 'Repositório Arch Linux', href: 'packages/arch/' },
+        { label: 'Repositório Arch Linux', href: 'https://packages.orbitbits.com/arch/' },
       ],
       footerProject: 'Projeto',
       footerAbout: 'Sobre o ARGVUS',
@@ -453,7 +453,7 @@ const t = isPT
       themesEyebrow: 'Themes',
       themesTitle: '33 themes, two modes, one system',
       themesSubtitle:
-        'Shared visual families, each with Sticky and Spaced modes. All available as Arch Linux packages from the official ARGVUS repository.',
+        'Shared visual families, each with Sticky and Spaced modes. All available as Arch Linux packages from the signed OrbitBits repository.',
       themesAccentLabel: 'Independent accent',
       themesTabsAria: 'Theme category',
       themesDarkTab: 'Dark themes',
@@ -469,7 +469,7 @@ const t = isPT
       themeModeFloat: 'Spaced',
       archTitle: 'Every step, in plain sight',
       archSubtitle:
-        'The command at the top of the page does all of this for you. If you would rather see and run each command yourself, follow the three steps below: they add the signed ARGVUS repository to pacman and install the argvus metapackage. Browse it like the Control Center — arrow keys to choose, Enter to copy.',
+        'The command at the top of the page does all of this for you. If you would rather see and run each command yourself, follow the three steps below: they add the signed OrbitBits repository, where the ARGVUS packages are published, to pacman and install the argvus metapackage. Browse it like the Control Center — arrow keys to choose, Enter to copy.',
       ccTitle: 'Advanced installation',
       ccSubtitle: 'Signed repository + argvus metapackage, step by step',
       ccRepository: 'Repository',
@@ -483,15 +483,15 @@ const t = isPT
       ccGridAria: 'Advanced installation steps',
       ccSteps: {
         key: { title: 'Signing key', description: 'Trust the packager key' },
-        repo: { title: 'Repository', description: 'Enable argvus and argvus-extras' },
+        repo: { title: 'Repository', description: 'Enable the orbitbits repository' },
         install: { title: 'Install', description: 'Sync and install the desktop' },
       },
       ccItems: {
-        download: { label: 'Download the key', note: 'Saves the ARGVUS public signing key to /tmp/argvus.gpg.' },
+        download: { label: 'Download the key', note: 'Saves the OrbitBits public signing key to /tmp/orbitbits.gpg.' },
         import: { label: 'Import into pacman', note: 'Adds the key to the pacman keyring.' },
-        keyId: { label: 'Read the key ID', note: 'Extracts the key ID into the ARGVUS_KEY variable.' },
-        sign: { label: 'Sign it locally', note: 'Marks the ARGVUS key as trusted on this machine.' },
-        conf: { label: 'Install argvus.conf', note: 'Downloads the repository definition to /etc/pacman.d/argvus.conf.' },
+        verify: { label: 'Check the fingerprint', note: 'Shows the fingerprint of the imported key; compare it with the one below before trusting it.' },
+        sign: { label: 'Sign it locally', note: 'Marks the OrbitBits key, which signs the ARGVUS packages, as trusted on this machine.' },
+        conf: { label: 'Install orbitbits.conf', note: 'Downloads the repository definition to /etc/pacman.d/orbitbits.conf.' },
         include: { label: 'Include in pacman.conf', note: 'Adds the Include line to /etc/pacman.conf. Run it only once.' },
         pacman: { label: 'Install ARGVUS', note: 'Syncs the databases and installs the argvus metapackage; dependencies come from the same repository.' },
         session: { label: 'Start the session', note: 'Log out of the current session and pick the ARGVUS session on the login screen.' },
@@ -501,7 +501,7 @@ const t = isPT
       installRequirementsList: ['Arch Linux x86_64', 'Hyprland 0.57.0 (Wayland)', 'A GPU with Wayland/KMS support'],
       installVm: 'Virtual machines',
       installChanges:
-        'What changes on your system: the ARGVUS key is added to the pacman keyring, /etc/pacman.d/argvus.conf is created and pacman.conf gets one Include line. Installation writes nothing to your $HOME.',
+        'What changes on your system: the OrbitBits key is added to the pacman keyring, /etc/pacman.d/orbitbits.conf is created and pacman.conf gets one Include line. Installation writes nothing to your $HOME.',
       installVerify: 'Verify the signing key',
       installVerifyHint: 'Compare it with the output of pacman-key --finger before signing it locally.',
       installSource: 'Package source code',
@@ -534,7 +534,7 @@ const t = isPT
       ],
       footerResources: 'Resources',
       footerResourcesLinks: [
-        { label: 'Arch Linux Repository', href: 'packages/arch/' },
+        { label: 'Arch Linux Repository', href: 'https://packages.orbitbits.com/arch/' },
       ],
       footerProject: 'Project',
       footerAbout: 'About ARGVUS',
@@ -754,10 +754,15 @@ const heroKeycaps = t.keyLabels.map((label: string, i: number) => ({
 const heroStack = ['Hyprland', 'Wayland', 'Quickshell', 'Rust', 'Arch Linux']
 // O accent do título é "digitado" letra a letra só com CSS (atraso por índice).
 const heroAccentChars = Array.from(t.heroAccent)
-const quickInstallCmd = 'curl -fsSL https://argvus.github.io/install.sh | sh'
+const quickInstallCmd = 'curl -fsSL https://argvus.orbitbits.com/install.sh | sh'
 
-// Chave pública publicada em https://argvus.github.io/packages/arch/argvus.gpg
-// (`gpg --show-keys --with-fingerprint`); atualizar aqui se a chave for trocada.
+// Os pacotes do ARGVUS são publicados no repositório [orbitbits] de
+// packages.orbitbits.com e assinados com a chave da OrbitBits, publicada em
+// https://packages.orbitbits.com/keys/orbitbits.gpg (`gpg --show-keys --with-fingerprint`).
+// Atualizar aqui e em src/public/repo-install.sh se a chave for trocada.
+const packagesRepository = 'https://packages.orbitbits.com/arch'
+const signingKeyUrl = 'https://packages.orbitbits.com/keys/orbitbits.gpg'
+const signingKeyFingerprint = 'DE28149E82A46E5182C42E716FC4906130203368'
 const signingKey = {
   fingerprint: 'DE28 149E 82A4 6E51 82C4  2E71 6FC4 9061 3020 3368',
   uid: 'OrbitBits Release Signing Key <contact.orbitbits@gmail.com>',
@@ -773,18 +778,18 @@ const ccSteps = [
     id: 'key',
     icon: 'fa-solid fa-key',
     items: [
-      { id: 'download', command: 'curl -fsSLo /tmp/argvus.gpg https://argvus.github.io/packages/arch/argvus.gpg' },
-      { id: 'import', command: 'sudo pacman-key --add /tmp/argvus.gpg' },
-      { id: 'keyId', command: `ARGVUS_KEY="$(gpg --show-keys --with-colons /tmp/argvus.gpg | grep '^pub:' | head -n1 | cut -d: -f5)"` },
-      { id: 'sign', command: 'sudo pacman-key --lsign-key "$ARGVUS_KEY"' },
+      { id: 'download', command: `curl -fsSLo /tmp/orbitbits.gpg ${signingKeyUrl}` },
+      { id: 'import', command: 'sudo pacman-key --add /tmp/orbitbits.gpg' },
+      { id: 'verify', command: `pacman-key --finger ${signingKeyFingerprint}` },
+      { id: 'sign', command: `sudo pacman-key --lsign-key ${signingKeyFingerprint}` },
     ],
   },
   {
     id: 'repo',
     icon: 'fa-solid fa-box-archive',
     items: [
-      { id: 'conf', command: 'curl -fsSL https://argvus.github.io/packages/arch/argvus.conf | sudo tee /etc/pacman.d/argvus.conf' },
-      { id: 'include', command: 'echo "Include = /etc/pacman.d/argvus.conf" | sudo tee -a /etc/pacman.conf' },
+      { id: 'conf', command: `curl -fsSL ${packagesRepository}/orbitbits.conf | sudo tee /etc/pacman.d/orbitbits.conf` },
+      { id: 'include', command: 'echo "Include = /etc/pacman.d/orbitbits.conf" | sudo tee -a /etc/pacman.conf' },
     ],
   },
   {
@@ -1332,7 +1337,7 @@ const ccFirst = ccSteps[0].items[0]
             <p class="cc-subtitle">{t.ccSubtitle}</p>
             <div class="cc-search">
               <span class="cc-search-label">{t.ccRepository}:</span>
-              <span class="cc-search-value">https://argvus.github.io/packages/arch</span>
+              <span class="cc-search-value">{packagesRepository}</span>
             </div>
             <div class="cc-grid" role="group" aria-label={t.ccGridAria}>
               {ccSteps.map((step, stepIndex) => (

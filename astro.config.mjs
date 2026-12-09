@@ -31,7 +31,7 @@ const pkgVersion = getPackageVersion()
 const docsRedirects = getDocsRedirects()
 
 export default defineConfig({
-  site: 'https://argvus.github.io',
+  site: 'https://argvus.orbitbits.com',
   base: '/',
   srcDir: './src',
   publicDir: './src/public',

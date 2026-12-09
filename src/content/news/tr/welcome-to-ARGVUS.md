@@ -79,7 +79,7 @@ Bazı özellikler isteğe bağlı paketler olarak sunulur. Örneğin programlama
 Yeni bir Arch Linux kurulumunda belgelenen hızlı başlangıç şöyledir:
 
 ```sh
-curl -fsSL https://argvus.github.io/install.sh | sh
+curl -fsSL https://argvus.orbitbits.com/install.sh | sh
 ```
 
 Yükleyici ARGVUS paket deposunu yapılandırır ve `argvus` paketini bağımlılıklarıyla birlikte yükler. Ardından oturumu kapatıp görüntü yöneticinizden **ARGVUS**'u seçin veya TTY üzerinden bir ARGVUS oturumu başlatın.
@@ -92,10 +92,10 @@ argvus --control-center
 argvus welcome
 ```
 
-ARGVUS **Arch Linux**, **Wayland** ve **Hyprland** için geliştirilmiştir; bağımsız bir Linux dağıtımı değildir. Yüklemeden önce gereksinimler, elle kurulum ve güncel paket bilgileri için [kurulum kılavuzuna](https://argvus.github.io/docs/getting-started/installation/) bakın.
+ARGVUS **Arch Linux**, **Wayland** ve **Hyprland** için geliştirilmiştir; bağımsız bir Linux dağıtımı değildir. Yüklemeden önce gereksinimler, elle kurulum ve güncel paket bilgileri için [kurulum kılavuzuna](https://argvus.orbitbits.com/docs/getting-started/installation/) bakın.
 
 ## ARGVUS'u keşfedin
 
-Kurulum ve günlük kullanım için [kullanıcı belgeleriyle](https://argvus.github.io/docs/intro/) başlayın veya tek tek bileşenleri keşfetmek için [ARGVUS kaynak deposunu](https://github.com/argvus/argvus) ve [GitHub'daki ARGVUS organizasyonunu](https://github.com/argvus/) inceleyin.
+Kurulum ve günlük kullanım için [kullanıcı belgeleriyle](https://argvus.orbitbits.com/docs/intro/) başlayın veya tek tek bileşenleri keşfetmek için [ARGVUS kaynak deposunu](https://github.com/argvus/argvus) ve [GitHub'daki ARGVUS organizasyonunu](https://github.com/argvus/) inceleyin.
 
 Altyapısı modüler, önemli noktalarda koordineli bir masaüstüne hoş geldiniz. **ARGVUS'a hoş geldiniz.**

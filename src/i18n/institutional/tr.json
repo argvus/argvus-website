@@ -107,7 +107,7 @@
     "description": "ARGVUS resmi web sitesi ziyaretçi bilgilerini nasıl ele alır: tarayıcı depolaması, barındırma, üçüncü taraf hizmetler ve haklarınız.",
     "eyebrow": "Gizlilik",
     "updated": "Son güncelleme: 7 Aralık 2026",
-    "intro": ["Bu bildirim, argvus.github.io adresindeki ARGVUS resmi web sitesinin gizlilik uygulamalarını açıklar."],
+    "intro": ["Bu bildirim, argvus.orbitbits.com adresindeki ARGVUS resmi web sitesinin gizlilik uygulamalarını açıklar."],
     "sections": [
       { "id": "introduction", "title": "Giriş", "paragraphs": ["Bu politika yalnızca web sitesini kapsar: ana sayfa, kurumsal sayfalar, haberler ve belgeler. ARGVUS masaüstü ortamını, uygulamalarını, üçüncü taraf yazılımları veya dış hizmetleri kapsamaz."] },
       { "id": "information", "title": "Aldığımız bilgiler", "paragraphs": ["Sitede kullanıcı hesabı, iletişim formu, yorum veya bülten yoktur ve kişisel bilgi göndermeniz istenmez.", "Sizin gönderdiğiniz bilgiler: bize e-posta yazarsanız veya GitHub ya da Telegram'da katılırsanız, bu hizmetler üzerinden göndermeyi veya yayımlamayı seçtiklerinizi alırız.", "Teknik bilgiler: site GitHub Pages üzerinde barındırılır. Barındırma sağlayıcısı olarak GitHub, isteklere ait teknik verileri işler ve güvenlik amacıyla ziyaretçi IP adreslerini kaydettiğini belirtir. Bu işleme GitHub gizlilik bildirimi uygulanır."] },

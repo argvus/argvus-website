@@ -107,7 +107,7 @@
     "description": "Come il sito ufficiale di ARGVUS tratta le informazioni dei visitatori: memoria del browser, hosting, servizi di terzi e i tuoi diritti.",
     "eyebrow": "Privacy",
     "updated": "Ultimo aggiornamento: 7 dicembre 2026",
-    "intro": ["Questa informativa descrive le pratiche sulla privacy del sito ufficiale di ARGVUS su argvus.github.io."],
+    "intro": ["Questa informativa descrive le pratiche sulla privacy del sito ufficiale di ARGVUS su argvus.orbitbits.com."],
     "sections": [
       { "id": "introduction", "title": "Introduzione", "paragraphs": ["Questa informativa riguarda solo il sito web: pagina iniziale, pagine istituzionali, notizie e documentazione. Non riguarda l'ambiente desktop ARGVUS, le sue applicazioni, il software di terzi o i servizi esterni."] },
       { "id": "information", "title": "Informazioni raccolte", "paragraphs": ["Il sito non ha account utente, moduli di contatto, commenti né newsletter e non ti chiede di inviare dati personali.", "Informazioni che invii: se ci scrivi via e-mail o partecipi su GitHub o Telegram, riceviamo ciò che scegli di inviare o pubblicare tramite quei servizi.", "Informazioni tecniche: il sito è ospitato su GitHub Pages. In qualità di fornitore di hosting, GitHub tratta dati tecnici sulle richieste e dichiara di registrare gli indirizzi IP dei visitatori per motivi di sicurezza. Tale trattamento segue l'informativa sulla privacy di GitHub."] },

@@ -107,7 +107,7 @@
     "description": "Wie die offizielle ARGVUS-Website mit Besucherdaten umgeht: Browser-Speicher, Hosting, Dienste Dritter und deine Rechte.",
     "eyebrow": "Datenschutz",
     "updated": "Stand: 7. Dezember 2026",
-    "intro": ["Dieser Hinweis beschreibt den Umgang mit Daten auf der offiziellen ARGVUS-Website unter argvus.github.io."],
+    "intro": ["Dieser Hinweis beschreibt den Umgang mit Daten auf der offiziellen ARGVUS-Website unter argvus.orbitbits.com."],
     "sections": [
       { "id": "introduction", "title": "Einleitung", "paragraphs": ["Diese Erklärung gilt nur für die Website: Startseite, institutionelle Seiten, Neuigkeiten und Dokumentation. Sie gilt nicht für die ARGVUS-Desktop-Umgebung, ihre Anwendungen, Software Dritter oder externe Dienste."] },
       { "id": "information", "title": "Welche Daten anfallen", "paragraphs": ["Die Website hat keine Benutzerkonten, Kontaktformulare, Kommentare oder Newsletter und fordert keine personenbezogenen Daten an.", "Von dir gesendete Daten: Wenn du uns per E-Mail schreibst oder auf GitHub oder Telegram teilnimmst, erhalten wir, was du über diese Dienste sendest oder veröffentlichst.", "Technische Daten: Die Website wird auf GitHub Pages gehostet. Als Hoster verarbeitet GitHub technische Daten zu Anfragen und gibt an, IP-Adressen von Besuchern aus Sicherheitsgründen zu protokollieren. Dafür gilt die Datenschutzerklärung von GitHub."] },

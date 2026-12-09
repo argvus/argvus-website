@@ -79,7 +79,7 @@ ARGVUS সেশন → Hyprland
 নতুন Arch Linux ইনস্টলেশনের জন্য নথিভুক্ত দ্রুত শুরুর পদ্ধতি:
 
 ```sh
-curl -fsSL https://argvus.github.io/install.sh | sh
+curl -fsSL https://argvus.orbitbits.com/install.sh | sh
 ```
 
 ইনস্টলার ARGVUS প্যাকেজ রিপোজিটরি কনফিগার করে এবং নির্ভরতাসহ `argvus` প্যাকেজ ইনস্টল করে। এরপর লগ আউট করে ডিসপ্লে ম্যানেজারে **ARGVUS** বেছে নিন, অথবা TTY থেকে ARGVUS সেশন চালু করুন।
@@ -92,10 +92,10 @@ argvus --control-center
 argvus welcome
 ```
 
-ARGVUS **Arch Linux**, **Wayland** ও **Hyprland**-এর জন্য তৈরি; এটি স্বতন্ত্র Linux ডিস্ট্রিবিউশন নয়। ইনস্টল করার আগে প্রয়োজনীয়তা, হাতে করা সেটআপ এবং বর্তমান প্যাকেজের তথ্য জানতে [ইনস্টলেশন গাইড](https://argvus.github.io/docs/getting-started/installation/) দেখুন।
+ARGVUS **Arch Linux**, **Wayland** ও **Hyprland**-এর জন্য তৈরি; এটি স্বতন্ত্র Linux ডিস্ট্রিবিউশন নয়। ইনস্টল করার আগে প্রয়োজনীয়তা, হাতে করা সেটআপ এবং বর্তমান প্যাকেজের তথ্য জানতে [ইনস্টলেশন গাইড](https://argvus.orbitbits.com/docs/getting-started/installation/) দেখুন।
 
 ## ARGVUS ঘুরে দেখুন
 
-সেটআপ ও দৈনন্দিন ব্যবহারের জন্য [ব্যবহারকারী ডকুমেন্টেশন](https://argvus.github.io/docs/intro/) দিয়ে শুরু করুন। আলাদা উপাদানগুলো জানতে [ARGVUS সোর্স রিপোজিটরি](https://github.com/argvus/argvus) এবং [GitHub-এ ARGVUS সংস্থা](https://github.com/argvus/) ঘুরে দেখুন।
+সেটআপ ও দৈনন্দিন ব্যবহারের জন্য [ব্যবহারকারী ডকুমেন্টেশন](https://argvus.orbitbits.com/docs/intro/) দিয়ে শুরু করুন। আলাদা উপাদানগুলো জানতে [ARGVUS সোর্স রিপোজিটরি](https://github.com/argvus/argvus) এবং [GitHub-এ ARGVUS সংস্থা](https://github.com/argvus/) ঘুরে দেখুন।
 
 এমন একটি ডেস্কটপে স্বাগতম, যার ভেতরটা মডিউলার এবং যেখানে দরকার সেখানে সমন্বিত। **ARGVUS-এ স্বাগতম।**

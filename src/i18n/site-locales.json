@@ -158,7 +158,7 @@
       "aboutSupportPaypal": "Al contribuir a través de PayPal, la cuenta correcta se muestra como",
       "themesEyebrow": "Temas",
       "themesTitle": "33 temas, dos modos, un sistema",
-      "themesSubtitle": "Familias visuales compartidas, cada una con modos Fijo y Espaciado. Todos disponibles como paquetes Arch Linux desde el repositorio oficial de ARGVUS.",
+      "themesSubtitle": "Familias visuales compartidas, cada una con modos Fijo y Espaciado. Todos disponibles como paquetes Arch Linux desde el repositorio firmado de OrbitBits.",
       "themesAccentLabel": "Acento independiente",
       "themesTabsAria": "Categoría temática",
       "themesDarkTab": "Temas oscuros",
@@ -168,7 +168,7 @@
       "themeModeSticky": "Fijo",
       "themeModeFloat": "Espaciado",
       "archTitle": "Cada paso, a la vista",
-      "archSubtitle": "El comando en la parte superior de la página hace todo esto por usted. Si prefiere ver y ejecutar cada comando usted mismo, siga los tres pasos a continuación: agregan el repositorio ARGVUS firmado a pacman e instalan el metapaquete argvus. Examínelo como si fuera el Centro de control: teclas de flecha para elegir, Enter para copiar.",
+      "archSubtitle": "El comando en la parte superior de la página hace todo esto por usted. Si prefiere ver y ejecutar cada comando usted mismo, siga los tres pasos a continuación: agregan a pacman el repositorio firmado de OrbitBits, donde se publican los paquetes de ARGVUS, e instalan el metapaquete argvus. Examínelo como si fuera el Centro de control: teclas de flecha para elegir, Enter para copiar.",
       "ccTitle": "Instalación avanzada",
       "ccSubtitle": "Repositorio firmado + metapaquete argvus, paso a paso\ncomando __T008__",
       "ccRepository": "Repositorio",
@@ -187,7 +187,7 @@
         },
         "repo": {
           "title": "Repositorio",
-          "description": "Habilitar argvus y argvus-extras"
+          "description": "Habilitar el repositorio orbitbits"
         },
         "install": {
           "title": "Instalar",
@@ -197,23 +197,23 @@
       "ccItems": {
         "download": {
           "label": "Descargar la clave",
-          "note": "Guarda la clave pública de firma de ARGVUS en /tmp/argvus.gpg."
+          "note": "Guarda la clave pública de firma de OrbitBits en /tmp/orbitbits.gpg."
         },
         "import": {
           "label": "Importar a pacman",
           "note": "Agrega la clave al llavero de pacman."
         },
-        "keyId": {
-          "label": "Leer el ID de la clave",
-          "note": "Extrae el ID de clave en la variable ARGVUS_KEY."
+        "verify": {
+          "label": "Comprobar la huella digital",
+          "note": "Muestra la huella digital de la clave importada; compárela con la de abajo antes de confiar en ella."
         },
         "sign": {
           "label": "Firmarlo localmente",
-          "note": "Marca la clave ARGVUS como confiable en esta máquina."
+          "note": "Marca la clave de OrbitBits, que firma los paquetes ARGVUS, como confiable en esta máquina."
         },
         "conf": {
-          "label": "Instalar argvus.conf",
-          "note": "Descarga la definición del repositorio en /etc/pacman.d/argvus.conf."
+          "label": "Instalar orbitbits.conf",
+          "note": "Descarga la definición del repositorio en /etc/pacman.d/orbitbits.conf."
         },
         "include": {
           "label": "Incluir en pacman.conf",
@@ -236,7 +236,7 @@
         "Una GPU compatible con Wayland/KMS"
       ],
       "installVm": "Máquinas virtuales",
-      "installChanges": "Qué cambiará en el sistema: se añadirá la clave de ARGVUS al anillo de claves de pacman, se creará /etc/pacman.d/argvus.conf y se añadirá una línea Include a pacman.conf. La instalación no escribe nada en $HOME.",
+      "installChanges": "Qué cambiará en el sistema: se añadirá la clave de OrbitBits al anillo de claves de pacman, se creará /etc/pacman.d/orbitbits.conf y se añadirá una línea Include a pacman.conf. La instalación no escribe nada en $HOME.",
       "installVerify": "Verificar la clave de firma",
       "installVerifyHint": "Compárelo con la salida de pacman-key --finger antes de firmarlo localmente.",
       "installSource": "Código fuente del paquete",
@@ -283,7 +283,7 @@
       "footerResourcesLinks": [
         {
           "label": "Repositorio Arch Linux\nProyecto __T020__",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "__T021__ Acerca de ARGVUS",
@@ -412,7 +412,7 @@
         ],
         [
           "Repositorio Arch Linux",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "Comunidad",
@@ -618,7 +618,7 @@
       "aboutSupportPaypal": "Lors d'une contribution via PayPal, le compte correct est affiché comme",
       "themesEyebrow": "Thèmes",
       "themesTitle": "33 thèmes, deux modes, un système",
-      "themesSubtitle": "Familles visuelles partagées, chacune avec les modes Fixe et Espacé. Tous disponibles sous forme de packages Arch Linux à partir du référentiel officiel ARGVUS.",
+      "themesSubtitle": "Familles visuelles partagées, chacune avec les modes Fixe et Espacé. Tous disponibles sous forme de packages Arch Linux à partir du référentiel signé OrbitBits.",
       "themesAccentLabel": "Accent indépendant",
       "themesTabsAria": "Catégorie thématique",
       "themesDarkTab": "Thèmes sombres",
@@ -628,7 +628,7 @@
       "themeModeSticky": "Fixe",
       "themeModeFloat": "Espacé",
       "archTitle": "Chaque étape, bien en vue",
-      "archSubtitle": "La commande en haut de la page fait tout cela pour vous. Si vous préférez voir et exécuter chaque commande vous-même, suivez les trois étapes ci-dessous : ils ajoutent le référentiel ARGVUS signé à pacman et installent le métapaquet argvus. Parcourez-le comme le Centre de contrôle : touches fléchées pour choisir, Entrée pour copier.",
+      "archSubtitle": "La commande en haut de la page fait tout cela pour vous. Si vous préférez voir et exécuter chaque commande vous-même, suivez les trois étapes ci-dessous : elles ajoutent à pacman le référentiel signé OrbitBits, où sont publiés les packages ARGVUS, et installent le métapaquet argvus. Parcourez-le comme le Centre de contrôle : touches fléchées pour choisir, Entrée pour copier.",
       "ccTitle": "Installation avancée",
       "ccSubtitle": "Dépôt signé + métapaquet argvus, étape par étape\nCommande __T008__",
       "ccRepository": "Dépôt",
@@ -647,7 +647,7 @@
         },
         "repo": {
           "title": "Dépôt",
-          "description": "Activer argvus et argvus-extras"
+          "description": "Activer le référentiel orbitbits"
         },
         "install": {
           "title": "Installer",
@@ -657,23 +657,23 @@
       "ccItems": {
         "download": {
           "label": "Télécharger la clé",
-          "note": "Enregistre la clé publique de signature ARGVUS dans /tmp/argvus.gpg."
+          "note": "Enregistre la clé publique de signature OrbitBits dans /tmp/orbitbits.gpg."
         },
         "import": {
           "label": "Importer dans Pacman",
           "note": "Ajoute la clé au trousseau Pacman."
         },
-        "keyId": {
-          "label": "Lire l'ID de la clé",
-          "note": "Extrait l'ID de clé dans la variable ARGVUS_KEY."
+        "verify": {
+          "label": "Vérifier l’empreinte",
+          "note": "Affiche l’empreinte de la clé importée ; comparez-la avec celle ci-dessous avant de lui faire confiance."
         },
         "sign": {
           "label": "Signez-le localement",
-          "note": "Marque la clé ARGVUS comme étant fiable sur cette machine."
+          "note": "Marque la clé OrbitBits, qui signe les packages ARGVUS, comme étant fiable sur cette machine."
         },
         "conf": {
-          "label": "Installer argvus.conf",
-          "note": "Télécharge la définition du dépôt dans /etc/pacman.d/argvus.conf."
+          "label": "Installer orbitbits.conf",
+          "note": "Télécharge la définition du dépôt dans /etc/pacman.d/orbitbits.conf."
         },
         "include": {
           "label": "Inclure dans pacman.conf",
@@ -696,7 +696,7 @@
         "Un GPU compatible avec Wayland/KMS"
       ],
       "installVm": "Machines virtuelles",
-      "installChanges": "Modifications apportées au système : la clé ARGVUS est ajoutée au trousseau de clés de pacman, /etc/pacman.d/argvus.conf est créé et une ligne Include est ajoutée à pacman.conf. L’installation n’écrit rien dans $HOME.",
+      "installChanges": "Modifications apportées au système : la clé OrbitBits est ajoutée au trousseau de clés de pacman, /etc/pacman.d/orbitbits.conf est créé et une ligne Include est ajoutée à pacman.conf. L’installation n’écrit rien dans $HOME.",
       "installVerify": "Vérifier la clé de signature",
       "installVerifyHint": "Comparez-le avec la sortie de pacman-key --finger avant de le signer localement.",
       "installSource": "Code source du package",
@@ -743,7 +743,7 @@
       "footerResourcesLinks": [
         {
           "label": "Dépôt Arch Linux\nProjet __T020__",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "__T021__ À propos d'ARGVUS",
@@ -872,7 +872,7 @@
         ],
         [
           "Dépôt Arch Linux",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "Communauté",
@@ -1078,7 +1078,7 @@
       "aboutSupportPaypal": "Quando si contribuisce tramite PayPal, il conto corretto viene visualizzato come",
       "themesEyebrow": "Temi",
       "themesTitle": "33 temi, due modalità, un sistema",
-      "themesSubtitle": "Famiglie visive condivise, ciascuna con modalità Fisso e Spaziato. Tutti disponibili come pacchetti Arch Linux dal repository ufficiale ARGVUS.",
+      "themesSubtitle": "Famiglie visive condivise, ciascuna con modalità Fisso e Spaziato. Tutti disponibili come pacchetti Arch Linux dal repository firmato OrbitBits.",
       "themesAccentLabel": "Accento indipendente",
       "themesTabsAria": "Categoria tematica",
       "themesDarkTab": "Temi scuri",
@@ -1088,7 +1088,7 @@
       "themeModeSticky": "Fisso",
       "themeModeFloat": "Spaziato",
       "archTitle": "Ogni passo, in bella vista",
-      "archSubtitle": "Il comando nella parte superiore della pagina fa tutto questo per te. Se preferisci vedere ed eseguire tu stesso ogni comando, segui i tre passaggi seguenti: aggiungono il repository ARGVUS firmato a pacman e installano il metapacchetto argvus. Sfoglialo come il Centro di controllo: tasti freccia per scegliere, Invio per copiare.",
+      "archSubtitle": "Il comando nella parte superiore della pagina fa tutto questo per te. Se preferisci vedere ed eseguire tu stesso ogni comando, segui i tre passaggi seguenti: aggiungono a pacman il repository firmato OrbitBits, dove vengono pubblicati i pacchetti ARGVUS, e installano il metapacchetto argvus. Sfoglialo come il Centro di controllo: tasti freccia per scegliere, Invio per copiare.",
       "ccTitle": "Installazione avanzata",
       "ccSubtitle": "Repository firmato + metapacchetto argvus, passo dopo passo\ncomando __T008__",
       "ccRepository": "Archivio",
@@ -1107,7 +1107,7 @@
         },
         "repo": {
           "title": "Archivio",
-          "description": "Abilita argvus e argvus-extras"
+          "description": "Abilita il repository orbitbits"
         },
         "install": {
           "title": "Installa",
@@ -1117,23 +1117,23 @@
       "ccItems": {
         "download": {
           "label": "Scarica la chiave",
-          "note": "Salva la chiave pubblica di firma ARGVUS in /tmp/argvus.gpg."
+          "note": "Salva la chiave pubblica di firma OrbitBits in /tmp/orbitbits.gpg."
         },
         "import": {
           "label": "Importa in pacman",
           "note": "Aggiunge la chiave al portachiavi di pacman."
         },
-        "keyId": {
-          "label": "Leggi l'ID della chiave",
-          "note": "Estrae l'ID della chiave nella variabile ARGVUS_KEY."
+        "verify": {
+          "label": "Verifica l’impronta",
+          "note": "Mostra l’impronta della chiave importata; confrontala con quella sotto prima di fidarti."
         },
         "sign": {
           "label": "Firmalo localmente",
-          "note": "Contrassegna la chiave ARGVUS come attendibile su questa macchina."
+          "note": "Contrassegna la chiave OrbitBits, che firma i pacchetti ARGVUS, come attendibile su questa macchina."
         },
         "conf": {
-          "label": "Installa argvus.conf",
-          "note": "Scarica la definizione del repository in /etc/pacman.d/argvus.conf."
+          "label": "Installa orbitbits.conf",
+          "note": "Scarica la definizione del repository in /etc/pacman.d/orbitbits.conf."
         },
         "include": {
           "label": "Includi in pacman.conf",
@@ -1156,7 +1156,7 @@
         "Una GPU compatibile con Wayland/KMS"
       ],
       "installVm": "Macchine virtuali",
-      "installChanges": "Modifiche al sistema: la chiave ARGVUS viene aggiunta al portachiavi di pacman, viene creato /etc/pacman.d/argvus.conf e viene aggiunta una riga Include a pacman.conf. L’installazione non scrive nulla in $HOME.",
+      "installChanges": "Modifiche al sistema: la chiave OrbitBits viene aggiunta al portachiavi di pacman, viene creato /etc/pacman.d/orbitbits.conf e viene aggiunta una riga Include a pacman.conf. L’installazione non scrive nulla in $HOME.",
       "installVerify": "Verifica la chiave di firma",
       "installVerifyHint": "Confrontalo con l'output di pacman-key --finger prima di firmarlo localmente.",
       "installSource": "Codice sorgente del pacchetto",
@@ -1203,7 +1203,7 @@
       "footerResourcesLinks": [
         {
           "label": "Repository di Arch Linux",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "Progetto",
@@ -1332,7 +1332,7 @@
         ],
         [
           "Repository di Arch Linux",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "Comunità",
@@ -1538,7 +1538,7 @@
       "aboutSupportPaypal": "通过 PayPal 捐款时，正确的帐户显示为",
       "themesEyebrow": "主题",
       "themesTitle": "33 个主题，两种模式，一套系统",
-      "themesSubtitle": "共享视觉系列，每个视觉系列都有 固定 和 间距 模式。所有这些都可以作为 Arch Linux 软件包从官方 ARGVUS 存储库中获取。",
+      "themesSubtitle": "共享视觉系列，每个视觉系列都有 固定 和 间距 模式。所有这些都可以作为 Arch Linux 软件包从签名的 OrbitBits 存储库中获取。",
       "themesAccentLabel": "独立口音",
       "themesTabsAria": "主题类别",
       "themesDarkTab": "黑暗主题",
@@ -1548,7 +1548,7 @@
       "themeModeSticky": "固定",
       "themeModeFloat": "间距",
       "archTitle": "每一步，都一目了然",
-      "archSubtitle": "页面顶部的命令可以为您完成所有这些操作。如果您想自己查看并运行每个命令，请按照以下三个步骤操作：将签名的 ARGVUS 存储库添加到 pacman 并安装 argvus 元包。像控制中心一样浏览它 - 箭头键进行选择，Enter 进行复制。",
+      "archSubtitle": "页面顶部的命令可以为您完成所有这些操作。如果您想自己查看并运行每个命令，请按照以下三个步骤操作：将签名的 OrbitBits 存储库（ARGVUS 软件包在此发布）添加到 pacman 并安装 argvus 元包。像控制中心一样浏览它 - 箭头键进行选择，Enter 进行复制。",
       "ccTitle": "高级安装",
       "ccSubtitle": "签名存储库 + argvus 元包，一步一步",
       "ccRepository": "存储库",
@@ -1567,7 +1567,7 @@
         },
         "repo": {
           "title": "存储库",
-          "description": "启用 argvus 和 argvus-extras"
+          "description": "启用 orbitbits 存储库"
         },
         "install": {
           "title": "安装",
@@ -1577,23 +1577,23 @@
       "ccItems": {
         "download": {
           "label": "下载密钥",
-          "note": "将 ARGVUS 公共签名密钥保存到 /tmp/argvus.gpg。"
+          "note": "将 OrbitBits 公共签名密钥保存到 /tmp/orbitbits.gpg。"
         },
         "import": {
           "label": "导入 pacman",
           "note": "将密钥添加到 pacman 密钥环。"
         },
-        "keyId": {
-          "label": "读取钥匙ID",
-          "note": "将密钥 ID 提取到 ARGVUS_KEY 变量中。"
+        "verify": {
+          "label": "检查指纹",
+          "note": "显示已导入密钥的指纹；信任之前，请将其与下方的指纹进行比较。"
         },
         "sign": {
           "label": "在本地签名",
-          "note": "将 ARGVUS 密钥标记为在此计算机上受信任。"
+          "note": "将签名 ARGVUS 软件包的 OrbitBits 密钥标记为在此计算机上受信任。"
         },
         "conf": {
-          "label": "安装 argvus.conf",
-          "note": "将仓库定义下载到 /etc/pacman.d/argvus.conf。"
+          "label": "安装 orbitbits.conf",
+          "note": "将仓库定义下载到 /etc/pacman.d/orbitbits.conf。"
         },
         "include": {
           "label": "包含在 pacman.conf 中",
@@ -1616,7 +1616,7 @@
         "支持 Wayland/KMS 的 GPU"
       ],
       "installVm": "虚拟机",
-      "installChanges": "系统将发生以下更改：ARGVUS 密钥会添加到 pacman 密钥环，/etc/pacman.d/argvus.conf 会被创建，并且 pacman.conf 中会添加一行 Include。安装过程不会写入 $HOME。",
+      "installChanges": "系统将发生以下更改：OrbitBits 密钥会添加到 pacman 密钥环，/etc/pacman.d/orbitbits.conf 会被创建，并且 pacman.conf 中会添加一行 Include。安装过程不会写入 $HOME。",
       "installVerify": "验证签名密钥",
       "installVerifyHint": "在本地签名之前将其与 pacman-key --finger 的输出进行比较。",
       "installSource": "包源码",
@@ -1663,7 +1663,7 @@
       "footerResourcesLinks": [
         {
           "label": "Arch Linux 存储库",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "项目",
@@ -1792,7 +1792,7 @@
         ],
         [
           "Arch Linux 存储库",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "社区",
@@ -1998,7 +1998,7 @@
       "aboutSupportPaypal": "PayPal 経由で寄付する場合、正しいアカウントは次のように表示されます。",
       "themesEyebrow": "テーマ",
       "themesTitle": "33 のテーマ、2 つのモード、1 つのシステム",
-      "themesSubtitle": "それぞれが固定 モードと スペース モードを備えた共有ビジュアル ファミリ。すべては、公式 ARGVUS リポジトリから Arch Linux パッケージとして入手できます。",
+      "themesSubtitle": "それぞれが固定 モードと スペース モードを備えた共有ビジュアル ファミリ。すべては、署名付きの OrbitBits リポジトリから Arch Linux パッケージとして入手できます。",
       "themesAccentLabel": "独立したアクセント",
       "themesTabsAria": "テーマ カテゴリ",
       "themesDarkTab": "ダークテーマ",
@@ -2008,7 +2008,7 @@
       "themeModeSticky": "固定",
       "themeModeFloat": "スペース",
       "archTitle": "すべてのステップを目に見える形で",
-      "archSubtitle": "ページの上部にあるコマンドは、これらすべてを自動的に実行します。各コマンドを自分で確認して実行したい場合は、以下の 3 つの手順に従ってください。署名された ARGVUS リポジトリが pacman に追加され、argvus メタパッケージがインストールされます。コントロール センターのように参照します。矢印キーで選択し、Enter キーでコピーします。",
+      "archSubtitle": "ページの上部にあるコマンドは、これらすべてを自動的に実行します。各コマンドを自分で確認して実行したい場合は、以下の 3 つの手順に従ってください。ARGVUS パッケージが公開されている署名付きの OrbitBits リポジトリを pacman に追加し、argvus メタパッケージをインストールします。コントロール センターのように参照します。矢印キーで選択し、Enter キーでコピーします。",
       "ccTitle": "高度なインストール",
       "ccSubtitle": "署名付きリポジトリ + argvus メタパッケージ、ステップバイステップ",
       "ccRepository": "リポジトリ",
@@ -2027,7 +2027,7 @@
         },
         "repo": {
           "title": "リポジトリ",
-          "description": "argvus と argvus-extras を有効にする"
+          "description": "orbitbits リポジトリを有効にする"
         },
         "install": {
           "title": "インストール",
@@ -2037,23 +2037,23 @@
       "ccItems": {
         "download": {
           "label": "キーをダウンロードします",
-          "note": "ARGVUS の公開署名鍵を /tmp/argvus.gpg に保存します。"
+          "note": "OrbitBits の公開署名鍵を /tmp/orbitbits.gpg に保存します。"
         },
         "import": {
           "label": "pacman へのインポート",
           "note": "pacman キーリングにキーを追加します。"
         },
-        "keyId": {
-          "label": "キー ID を読み取ります",
-          "note": "キー ID を ARGVUS_KEY 変数に抽出します。"
+        "verify": {
+          "label": "フィンガープリントを確認します",
+          "note": "インポートされた鍵のフィンガープリントを表示します。信頼する前に、下記のものと比較してください。"
         },
         "sign": {
           "label": "ローカルで署名する",
-          "note": "ARGVUS キーをこのマシン上で信頼できるものとしてマークします。"
+          "note": "ARGVUS パッケージに署名する OrbitBits の鍵を、このマシン上で信頼できるものとしてマークします。"
         },
         "conf": {
-          "label": "argvus.conf をインストールする",
-          "note": "リポジトリ定義を /etc/pacman.d/argvus.conf にダウンロードします。"
+          "label": "orbitbits.conf をインストールする",
+          "note": "リポジトリ定義を /etc/pacman.d/orbitbits.conf にダウンロードします。"
         },
         "include": {
           "label": "pacman.conf に含める",
@@ -2076,7 +2076,7 @@
         "Wayland/KMS に対応した GPU"
       ],
       "installVm": "仮想マシン",
-      "installChanges": "システムには次の変更が加わります。ARGVUS の鍵が pacman のキーリングに追加され、/etc/pacman.d/argvus.conf が作成され、pacman.conf に Include 行が追加されます。インストールによって $HOME に書き込まれることはありません。",
+      "installChanges": "システムには次の変更が加わります。OrbitBits の鍵が pacman のキーリングに追加され、/etc/pacman.d/orbitbits.conf が作成され、pacman.conf に Include 行が追加されます。インストールによって $HOME に書き込まれることはありません。",
       "installVerify": "署名キーを検証する",
       "installVerifyHint": "ローカルで署名する前に、pacman-key --finger の出力と比較してください。",
       "installSource": "パッケージのソース コード",
@@ -2123,7 +2123,7 @@
       "footerResourcesLinks": [
         {
           "label": "Arch Linux リポジトリ",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "プロジェクト",
@@ -2252,7 +2252,7 @@
         ],
         [
           "Arch Linux リポジトリ",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "コミュニティ",
@@ -2458,7 +2458,7 @@
       "aboutSupportPaypal": "Bei Beiträgen über PayPal wird das richtige Konto als angezeigt",
       "themesEyebrow": "Themen",
       "themesTitle": "33 Themen, zwei Modi, ein System",
-      "themesSubtitle": "Gemeinsame visuelle Familien, jeweils mit den Modi „Fixiert“ und „Abstand“. Alle als Arch Linux-Pakete im offiziellen ARGVUS-Repository verfügbar.",
+      "themesSubtitle": "Gemeinsame visuelle Familien, jeweils mit den Modi „Fixiert“ und „Abstand“. Alle als Arch Linux-Pakete im signierten OrbitBits-Repository verfügbar.",
       "themesAccentLabel": "Unabhängiger Akzent",
       "themesTabsAria": "Themenkategorie",
       "themesDarkTab": "Dunkle Themen",
@@ -2468,7 +2468,7 @@
       "themeModeSticky": "Fixiert",
       "themeModeFloat": "Abstand",
       "archTitle": "Jeder Schritt, deutlich sichtbar",
-      "archSubtitle": "Der Befehl oben auf der Seite erledigt das alles für Sie. Wenn Sie jeden Befehl lieber selbst sehen und ausführen möchten, führen Sie die folgenden drei Schritte aus: Sie fügen das signierte ARGVUS-Repository zu Pacman hinzu und installieren das argvus-Metapaket. Durchsuchen Sie es wie im Kontrollzentrum – Pfeiltasten zum Auswählen, Eingabetaste zum Kopieren.",
+      "archSubtitle": "Der Befehl oben auf der Seite erledigt das alles für Sie. Wenn Sie jeden Befehl lieber selbst sehen und ausführen möchten, führen Sie die folgenden drei Schritte aus: Sie fügen das signierte OrbitBits-Repository, in dem die ARGVUS-Pakete veröffentlicht werden, zu Pacman hinzu und installieren das argvus-Metapaket. Durchsuchen Sie es wie im Kontrollzentrum – Pfeiltasten zum Auswählen, Eingabetaste zum Kopieren.",
       "ccTitle": "Erweiterte Installation",
       "ccSubtitle": "Signiertes Repository + argvus-Metapaket, Schritt für Schritt",
       "ccRepository": "Repository",
@@ -2487,7 +2487,7 @@
         },
         "repo": {
           "title": "Repository",
-          "description": "Aktivieren Sie argvus und argvus-extras"
+          "description": "Aktivieren Sie das orbitbits-Repository"
         },
         "install": {
           "title": "Installieren",
@@ -2497,23 +2497,23 @@
       "ccItems": {
         "download": {
           "label": "Laden Sie den Schlüssel herunter",
-          "note": "Speichert den öffentlichen ARGVUS-Signierschlüssel unter /tmp/argvus.gpg."
+          "note": "Speichert den öffentlichen OrbitBits-Signierschlüssel unter /tmp/orbitbits.gpg."
         },
         "import": {
           "label": "In Pacman importieren",
           "note": "Fügt den Schlüssel zum Pacman-Schlüsselbund hinzu."
         },
-        "keyId": {
-          "label": "Lesen Sie die Schlüssel-ID",
-          "note": "Extrahiert die Schlüssel-ID in die Variable ARGVUS_KEY."
+        "verify": {
+          "label": "Fingerabdruck prüfen",
+          "note": "Zeigt den Fingerabdruck des importierten Schlüssels an; vergleichen Sie ihn vor dem Vertrauen mit dem unten stehenden."
         },
         "sign": {
           "label": "Lokal signieren",
-          "note": "Markiert den ARGVUS-Schlüssel auf diesem Computer als vertrauenswürdig."
+          "note": "Markiert den OrbitBits-Schlüssel, der die ARGVUS-Pakete signiert, auf diesem Computer als vertrauenswürdig."
         },
         "conf": {
-          "label": "Installieren Sie argvus.conf",
-          "note": "Lädt die Repository-Definition nach /etc/pacman.d/argvus.conf herunter."
+          "label": "Installieren Sie orbitbits.conf",
+          "note": "Lädt die Repository-Definition nach /etc/pacman.d/orbitbits.conf herunter."
         },
         "include": {
           "label": "In pacman.conf aufnehmen",
@@ -2536,7 +2536,7 @@
         "Eine GPU mit Wayland/KMS-Unterstützung"
       ],
       "installVm": "Virtuelle Maschinen",
-      "installChanges": "Folgendes ändert sich auf dem System: Der ARGVUS-Schlüssel wird dem pacman-Schlüsselbund hinzugefügt, /etc/pacman.d/argvus.conf wird erstellt und pacman.conf erhält eine Include-Zeile. Die Installation schreibt nichts in $HOME.",
+      "installChanges": "Folgendes ändert sich auf dem System: Der OrbitBits-Schlüssel wird dem pacman-Schlüsselbund hinzugefügt, /etc/pacman.d/orbitbits.conf wird erstellt und pacman.conf erhält eine Include-Zeile. Die Installation schreibt nichts in $HOME.",
       "installVerify": "Überprüfen Sie den Signaturschlüssel",
       "installVerifyHint": "Vergleichen Sie es mit der Ausgabe von pacman-key --finger, bevor Sie es lokal signieren.",
       "installSource": "Paketquellcode",
@@ -2583,7 +2583,7 @@
       "footerResourcesLinks": [
         {
           "label": "Arch Linux-Repository",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "Projekt",
@@ -2712,7 +2712,7 @@
         ],
         [
           "Arch Linux-Repository",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "Gemeinschaft",
@@ -2918,7 +2918,7 @@
       "aboutSupportPaypal": "При пополнении через PayPal правильный аккаунт отображается как",
       "themesEyebrow": "Темы",
       "themesTitle": "33 темы, два режима, одна система",
-      "themesSubtitle": "Общие визуальные семейства, каждое из которых имеет режимы «Закреплённый» и «Интервальный». Все они доступны в виде пакетов Arch Linux из официального репозитория ARGVUS.",
+      "themesSubtitle": "Общие визуальные семейства, каждое из которых имеет режимы «Закреплённый» и «Интервальный». Все они доступны в виде пакетов Arch Linux из подписанного репозитория OrbitBits.",
       "themesAccentLabel": "Независимый акцент",
       "themesTabsAria": "Категория темы",
       "themesDarkTab": "Темные темы",
@@ -2928,7 +2928,7 @@
       "themeModeSticky": "Закреплённый",
       "themeModeFloat": "Интервальный",
       "archTitle": "Каждый шаг на виду",
-      "archSubtitle": "Команда вверху страницы сделает все это за вас. Если вы предпочитаете просматривать и запускать каждую команду самостоятельно, выполните три следующих шага: добавьте подписанный репозиторий ARGVUS в pacman и установите метапакет argvus. Просматривайте его как Центр управления — клавиши со стрелками для выбора, Enter для копирования.",
+      "archSubtitle": "Команда вверху страницы сделает все это за вас. Если вы предпочитаете просматривать и запускать каждую команду самостоятельно, выполните три следующих шага: добавьте подписанный репозиторий OrbitBits, в котором публикуются пакеты ARGVUS, в pacman и установите метапакет argvus. Просматривайте его как Центр управления — клавиши со стрелками для выбора, Enter для копирования.",
       "ccTitle": "Расширенная установка",
       "ccSubtitle": "Подписанный репозиторий + метапакет argvus, шаг за шагом",
       "ccRepository": "Репозиторий",
@@ -2947,7 +2947,7 @@
         },
         "repo": {
           "title": "Репозиторий",
-          "description": "Включить argvus и argvus-extras"
+          "description": "Включить репозиторий orbitbits"
         },
         "install": {
           "title": "Установить",
@@ -2957,23 +2957,23 @@
       "ccItems": {
         "download": {
           "label": "Скачать ключ",
-          "note": "Сохраняет открытый ключ подписи ARGVUS в /tmp/argvus.gpg."
+          "note": "Сохраняет открытый ключ подписи OrbitBits в /tmp/orbitbits.gpg."
         },
         "import": {
           "label": "Импорт в pacman",
           "note": "Добавляет ключ в связку ключей pacman."
         },
-        "keyId": {
-          "label": "Прочитайте идентификатор ключа",
-          "note": "Извлекает идентификатор ключа в переменную ARGVUS_KEY."
+        "verify": {
+          "label": "Проверить отпечаток",
+          "note": "Показывает отпечаток импортированного ключа; сравните его с приведённым ниже, прежде чем доверять ему."
         },
         "sign": {
           "label": "Подпишите его локально",
-          "note": "Помечает ключ ARGVUS как доверенный на этом компьютере."
+          "note": "Помечает ключ OrbitBits, которым подписаны пакеты ARGVUS, как доверенный на этом компьютере."
         },
         "conf": {
-          "label": "Установите argvus.conf",
-          "note": "Загружает описание репозитория в /etc/pacman.d/argvus.conf."
+          "label": "Установите orbitbits.conf",
+          "note": "Загружает описание репозитория в /etc/pacman.d/orbitbits.conf."
         },
         "include": {
           "label": "Включить в pacman.conf",
@@ -2996,7 +2996,7 @@
         "Графический процессор с поддержкой Wayland/KMS"
       ],
       "installVm": "Виртуальные машины",
-      "installChanges": "В системе произойдут следующие изменения: ключ ARGVUS будет добавлен в связку ключей pacman, будет создан файл /etc/pacman.d/argvus.conf, а в pacman.conf добавится строка Include. Установка ничего не записывает в $HOME.",
+      "installChanges": "В системе произойдут следующие изменения: ключ OrbitBits будет добавлен в связку ключей pacman, будет создан файл /etc/pacman.d/orbitbits.conf, а в pacman.conf добавится строка Include. Установка ничего не записывает в $HOME.",
       "installVerify": "Проверка ключа подписи",
       "installVerifyHint": "Сравните его с выводом pacman-key --finger, прежде чем подписывать его локально.",
       "installSource": "Исходный код пакета",
@@ -3043,7 +3043,7 @@
       "footerResourcesLinks": [
         {
           "label": "Репозиторий Arch Linux",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "Проект",
@@ -3172,7 +3172,7 @@
         ],
         [
           "Репозиторий Arch Linux",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "Сообщество",
@@ -3378,7 +3378,7 @@
       "aboutSupportPaypal": "PayPal을 통해 기부할 때 올바른 계정이 다음과 같이 표시됩니다.",
       "themesEyebrow": "테마",
       "themesTitle": "33가지 테마, 2가지 모드, 1가지 시스템",
-      "themesSubtitle": "각각 고정 및 간격 모드가 있는 공유 시각적 계열입니다. 모두 공식 ARGVUS 저장소에서 Arch Linux 패키지로 제공됩니다.",
+      "themesSubtitle": "각각 고정 및 간격 모드가 있는 공유 시각적 계열입니다. 모두 서명된 OrbitBits 저장소에서 Arch Linux 패키지로 제공됩니다.",
       "themesAccentLabel": "독립된 악센트",
       "themesTabsAria": "테마 카테고리",
       "themesDarkTab": "어두운 테마",
@@ -3388,7 +3388,7 @@
       "themeModeSticky": "고정",
       "themeModeFloat": "간격",
       "archTitle": "모든 단계가 눈에 잘 띄게",
-      "archSubtitle": "페이지 상단의 명령이 이 모든 작업을 수행합니다. 각 명령을 직접 보고 실행하려면 아래 세 단계를 따르세요. 서명된 ARGVUS 저장소를 pacman에 추가하고 argvus 메타패키지를 설치합니다. 제어 센터처럼 찾아보세요. 선택하려면 화살표 키를, 복사하려면 Enter 키를 누르세요.",
+      "archSubtitle": "페이지 상단의 명령이 이 모든 작업을 수행합니다. 각 명령을 직접 보고 실행하려면 아래 세 단계를 따르세요. ARGVUS 패키지가 게시된 서명된 OrbitBits 저장소를 pacman에 추가하고 argvus 메타패키지를 설치합니다. 제어 센터처럼 찾아보세요. 선택하려면 화살표 키를, 복사하려면 Enter 키를 누르세요.",
       "ccTitle": "고급 설치",
       "ccSubtitle": "서명된 저장소 + argvus 메타패키지, 단계별",
       "ccRepository": "저장소",
@@ -3407,7 +3407,7 @@
         },
         "repo": {
           "title": "저장소",
-          "description": "argvus 및 argvus-extras 활성화"
+          "description": "orbitbits 저장소 활성화"
         },
         "install": {
           "title": "설치",
@@ -3417,23 +3417,23 @@
       "ccItems": {
         "download": {
           "label": "키 다운로드",
-          "note": "ARGVUS 공개 서명 키를 /tmp/argvus.gpg에 저장합니다."
+          "note": "OrbitBits 공개 서명 키를 /tmp/orbitbits.gpg에 저장합니다."
         },
         "import": {
           "label": "팩맨으로 가져오기",
           "note": "팩맨 키링에 키를 추가합니다."
         },
-        "keyId": {
-          "label": "키 ID 읽기",
-          "note": "키 ID를 ARGVUS_KEY 변수로 추출합니다."
+        "verify": {
+          "label": "지문 확인",
+          "note": "가져온 키의 지문을 표시합니다. 신뢰하기 전에 아래 지문과 비교하세요."
         },
         "sign": {
           "label": "로컬로 서명하세요.",
-          "note": "이 시스템에서 ARGVUS 키를 신뢰할 수 있는 것으로 표시합니다."
+          "note": "ARGVUS 패키지에 서명하는 OrbitBits 키를 이 시스템에서 신뢰할 수 있는 것으로 표시합니다."
         },
         "conf": {
-          "label": "argvus.conf 설치",
-          "note": "저장소 정의를 /etc/pacman.d/argvus.conf에 다운로드합니다."
+          "label": "orbitbits.conf 설치",
+          "note": "저장소 정의를 /etc/pacman.d/orbitbits.conf에 다운로드합니다."
         },
         "include": {
           "label": "pacman.conf에 포함",
@@ -3456,7 +3456,7 @@
         "Wayland/KMS를 지원하는 GPU"
       ],
       "installVm": "가상 머신",
-      "installChanges": "시스템에 다음 변경 사항이 적용됩니다. ARGVUS 키가 pacman 키링에 추가되고, /etc/pacman.d/argvus.conf가 생성되며, pacman.conf에 Include 줄이 추가됩니다. 설치 과정은 $HOME에 아무것도 기록하지 않습니다.",
+      "installChanges": "시스템에 다음 변경 사항이 적용됩니다. OrbitBits 키가 pacman 키링에 추가되고, /etc/pacman.d/orbitbits.conf가 생성되며, pacman.conf에 Include 줄이 추가됩니다. 설치 과정은 $HOME에 아무것도 기록하지 않습니다.",
       "installVerify": "서명 키를 확인하세요",
       "installVerifyHint": "로컬로 서명하기 전에 pacman-key --finger의 출력과 비교하십시오.",
       "installSource": "패키지 소스 코드",
@@ -3503,7 +3503,7 @@
       "footerResourcesLinks": [
         {
           "label": "아치 리눅스 리포지토리",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "프로젝트",
@@ -3632,7 +3632,7 @@
         ],
         [
           "아치 리눅스 리포지토리",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "커뮤니티",
@@ -3838,7 +3838,7 @@
       "aboutSupportPaypal": "PayPal के माध्यम से योगदान करते समय, सही खाता इस प्रकार प्रदर्शित होता है",
       "themesEyebrow": "विषय",
       "themesTitle": "33 थीम, दो मोड, एक सिस्टम",
-      "themesSubtitle": "साझा दृश्य परिवार, प्रत्येक फिक्स्ड और स्पेस्ड मोड के साथ। सभी आधिकारिक ARGVUS रिपोजिटरी से Arch Linux पैकेज के रूप में उपलब्ध हैं।",
+      "themesSubtitle": "साझा दृश्य परिवार, प्रत्येक फिक्स्ड और स्पेस्ड मोड के साथ। सभी हस्ताक्षरित OrbitBits रिपोजिटरी से Arch Linux पैकेज के रूप में उपलब्ध हैं।",
       "themesAccentLabel": "स्वतंत्र उच्चारण",
       "themesTabsAria": "विषयगत श्रेणी",
       "themesDarkTab": "डार्क थीम",
@@ -3848,7 +3848,7 @@
       "themeModeSticky": "स्थिर",
       "themeModeFloat": "अंतरालयुक्त",
       "archTitle": "हर कदम, दृष्टि में",
-      "archSubtitle": "पृष्ठ के शीर्ष पर स्थित आदेश आपके लिए यह सब करता है। यदि आप प्रत्येक कमांड को स्वयं देखना और चलाना पसंद करते हैं, तो नीचे दिए गए तीन चरणों का पालन करें: हस्ताक्षरित ARGVUS रिपॉजिटरी को pacman में जोड़ें और argvus मेटापैकेज इंस्टॉल करें। इसकी जांच ऐसे करें जैसे कि यह नियंत्रण केंद्र हो: चुनने के लिए तीर कुंजी, कॉपी करने के लिए Enter।",
+      "archSubtitle": "पृष्ठ के शीर्ष पर स्थित आदेश आपके लिए यह सब करता है। यदि आप प्रत्येक कमांड को स्वयं देखना और चलाना पसंद करते हैं, तो नीचे दिए गए तीन चरणों का पालन करें: हस्ताक्षरित OrbitBits रिपोजिटरी, जहाँ ARGVUS पैकेज प्रकाशित होते हैं, को pacman में जोड़ें और argvus मेटापैकेज इंस्टॉल करें। इसकी जांच ऐसे करें जैसे कि यह नियंत्रण केंद्र हो: चुनने के लिए तीर कुंजी, कॉपी करने के लिए Enter।",
       "ccTitle": "उन्नत स्थापना",
       "ccSubtitle": "हस्ताक्षरित रिपॉजिटरी + मेटापैकेज argvus, चरण दर चरण \n कमांड __T008__",
       "ccRepository": "भण्डार",
@@ -3867,7 +3867,7 @@
         },
         "repo": {
           "title": "भण्डार",
-          "description": "argvus और argvus-अतिरिक्त सक्षम करें"
+          "description": "orbitbits रिपोजिटरी सक्षम करें"
         },
         "install": {
           "title": "स्थापित करें",
@@ -3877,23 +3877,23 @@
       "ccItems": {
         "download": {
           "label": "कुंजी डाउनलोड करें",
-          "note": "Guarda la clave pública de firma de ARGVUS en /tmp/argvus.gpg."
+          "note": "OrbitBits की सार्वजनिक हस्ताक्षर कुंजी /tmp/orbitbits.gpg में सहेजें।"
         },
         "import": {
           "label": "pacman पर आयात करें",
           "note": "pacman की चाबी की चेन में कुंजी जोड़ें।"
         },
-        "keyId": {
-          "label": "कुंजी आईडी पढ़ें",
-          "note": "कुंजी आईडी को ARGVUS_KEY वेरिएबल में निकालता है।"
+        "verify": {
+          "label": "फिंगरप्रिंट जांचें",
+          "note": "आयात की गई कुंजी का फिंगरप्रिंट दिखाता है; भरोसा करने से पहले इसे नीचे दिए गए फिंगरप्रिंट से मिलाएं।"
         },
         "sign": {
           "label": "इस पर स्थानीय रूप से हस्ताक्षर करें",
-          "note": "इस मशीन पर कुंजी ARGVUS को विश्वसनीय के रूप में चिह्नित करें।"
+          "note": "ARGVUS पैकेज पर हस्ताक्षर करने वाली OrbitBits कुंजी को इस मशीन पर विश्वसनीय के रूप में चिह्नित करें।"
         },
         "conf": {
-          "label": "argvus इंस्टॉल करें.conf",
-          "note": "/etc/pacman.d/argvus.conf. पर रिपोजिटरी परिभाषा डाउनलोड करें"
+          "label": "orbitbits.conf इंस्टॉल करें",
+          "note": "/etc/pacman.d/orbitbits.conf पर रिपोजिटरी परिभाषा डाउनलोड करें।"
         },
         "include": {
           "label": "pacman.conf में शामिल करें",
@@ -3916,7 +3916,7 @@
         "Wayland/KMS के साथ संगत एक GPU"
       ],
       "installVm": "आभासी मशीनें",
-      "installChanges": "सिस्टम में क्या परिवर्तन होगा: ARGVUS की कुंजी को pacman की कुंजी रिंग में जोड़ा जाएगा, /etc/pacman.d/argvus.conf बनाया जाएगा, और एक Include लाइन को pacman.conf में जोड़ा जाएगा। इंस्टॉलेशन $HOME पर कुछ भी नहीं लिखता है।",
+      "installChanges": "सिस्टम में क्या परिवर्तन होगा: OrbitBits की कुंजी को pacman की कुंजी रिंग में जोड़ा जाएगा, /etc/pacman.d/orbitbits.conf बनाया जाएगा, और pacman.conf में एक Include लाइन जोड़ी जाएगी। इंस्टॉलेशन $HOME पर कुछ भी नहीं लिखता है।",
       "installVerify": "हस्ताक्षर कुंजी सत्यापित करें",
       "installVerifyHint": "स्थानीय रूप से हस्ताक्षर करने से पहले इसकी तुलना pacman-key --finger के आउटपुट से करें।",
       "installSource": "पैकेज स्रोत कोड",
@@ -3963,7 +3963,7 @@
       "footerResourcesLinks": [
         {
           "label": "Repositorio Arch Linux\nProyecto __T020__",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "__T021__ के बारे में ARGVUS",
@@ -4092,7 +4092,7 @@
         ],
         [
           "Arch Linux रिपॉज़िटरी",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "समुदाय",
@@ -4298,7 +4298,7 @@
       "aboutSupportPaypal": "عند المساهمة من خلال PayPal، يتم عرض الحساب الصحيح كـ",
       "themesEyebrow": "المواضيع",
       "themesTitle": "33 موضوعًا، وضعان، ونظام واحد",
-      "themesSubtitle": "عائلات مرئية مشتركة، لكل منها أوضاع ثابتة ومتباعدة. كلها متاحة كحزم Arch Linux من مستودع ARGVUS الرسمي.",
+      "themesSubtitle": "عائلات مرئية مشتركة، لكل منها أوضاع ثابتة ومتباعدة. كلها متاحة كحزم Arch Linux من مستودع OrbitBits الموقّع.",
       "themesAccentLabel": "لهجة مستقلة",
       "themesTabsAria": "الفئة المواضيعية",
       "themesDarkTab": "المواضيع المظلمة",
@@ -4308,7 +4308,7 @@
       "themeModeSticky": "ثابت",
       "themeModeFloat": "تباعد",
       "archTitle": "كل خطوة، في الأفق",
-      "archSubtitle": "الأمر الموجود في أعلى الصفحة يقوم بكل هذا نيابةً عنك. إذا كنت تفضل عرض كل أمر وتشغيله بنفسك، فاتبع الخطوات الثلاث أدناه: أضف مستودع ARGVUS الموقع إلى pacman وقم بتثبيت الحزمة التعريفية argvus. افحصه كما لو كان مركز التحكم: مفاتيح الأسهم للاختيار، Enter للنسخ.",
+      "archSubtitle": "الأمر الموجود في أعلى الصفحة يقوم بكل هذا نيابةً عنك. إذا كنت تفضل عرض كل أمر وتشغيله بنفسك، فاتبع الخطوات الثلاث أدناه: أضف مستودع OrbitBits الموقّع، حيث تُنشر حزم ARGVUS، إلى pacman وقم بتثبيت الحزمة التعريفية argvus. افحصه كما لو كان مركز التحكم: مفاتيح الأسهم للاختيار، Enter للنسخ.",
       "ccTitle": "التثبيت المتقدم",
       "ccSubtitle": "المستودع الموقع + حزمة التعريف argvus، خطوة بخطوة\nالأمر __T008__",
       "ccRepository": "مستودع",
@@ -4327,7 +4327,7 @@
         },
         "repo": {
           "title": "مستودع",
-          "description": "تمكين argvus وargvus-الإضافات"
+          "description": "تمكين مستودع orbitbits"
         },
         "install": {
           "title": "تثبيت",
@@ -4337,23 +4337,23 @@
       "ccItems": {
         "download": {
           "label": "قم بتنزيل المفتاح",
-          "note": "احفظ مفتاح التوقيع العام لـ ARGVUS في /tmp/argvus.gpg."
+          "note": "احفظ مفتاح التوقيع العام لـ OrbitBits في /tmp/orbitbits.gpg."
         },
         "import": {
           "label": "استيراد إلى pacman",
           "note": "أضف المفتاح إلى سلسلة مفاتيح pacman."
         },
-        "keyId": {
-          "label": "قراءة معرف المفتاح",
-          "note": "يستخرج معرف المفتاح في متغير ARGVUS_KEY."
+        "verify": {
+          "label": "التحقق من البصمة",
+          "note": "يعرض بصمة المفتاح المستورد؛ قارنها بالبصمة أدناه قبل الوثوق به."
         },
         "sign": {
           "label": "التوقيع عليه محليا",
-          "note": "قم بتمييز المفتاح ARGVUS كموثوق به على هذا الجهاز."
+          "note": "قم بتمييز مفتاح OrbitBits، الذي يوقّع حزم ARGVUS، كموثوق به على هذا الجهاز."
         },
         "conf": {
-          "label": "قم بتثبيت argvus.conf",
-          "note": "قم بتنزيل تعريف المستودع على /etc/pacman.d/argvus.conf."
+          "label": "قم بتثبيت orbitbits.conf",
+          "note": "قم بتنزيل تعريف المستودع على /etc/pacman.d/orbitbits.conf."
         },
         "include": {
           "label": "تضمين في pacman.conf",
@@ -4376,7 +4376,7 @@
         "وحدة معالجة رسومات متوافقة مع Wayland/KMS"
       ],
       "installVm": "الآلات الافتراضية",
-      "installChanges": "ما الذي سيتغير في النظام: ستتم إضافة مفتاح ARGVUS إلى حلقة مفاتيح pacman، وسيتم إنشاء /etc/pacman.d/argvus.conf، وستتم إضافة سطر تضمين إلى pacman.conf. التثبيت لا يكتب أي شيء إلى $HOME.",
+      "installChanges": "ما الذي سيتغير في النظام: ستتم إضافة مفتاح OrbitBits إلى حلقة مفاتيح pacman، وسيتم إنشاء /etc/pacman.d/orbitbits.conf، وستتم إضافة سطر تضمين واحد إلى pacman.conf. التثبيت لا يكتب أي شيء إلى $HOME.",
       "installVerify": "التحقق من مفتاح التوقيع",
       "installVerifyHint": "قارنه بمخرجات pacman-key --finger قبل التوقيع عليه محليًا.",
       "installSource": "كود مصدر الحزمة",
@@ -4423,7 +4423,7 @@
       "footerResourcesLinks": [
         {
           "label": "المستودع Arch Linux\nالمشروع __T020__",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "__T021__ حول ARGVUS",
@@ -4552,7 +4552,7 @@
         ],
         [
           "مستودع Arch Linux",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "المجتمع",
@@ -4758,7 +4758,7 @@
       "aboutSupportPaypal": "PayPal এর মাধ্যমে অবদান রাখার সময়, সঠিক অ্যাকাউন্টটি হিসাবে প্রদর্শিত হয়৷",
       "themesEyebrow": "বিষয়",
       "themesTitle": "33টি থিম, দুটি মোড, একটি সিস্টেম",
-      "themesSubtitle": "শেয়ার্ড ভিজ্যুয়াল ফ্যামিলি, প্রতিটি ফিক্সড এবং স্পেসড মোড সহ। সমস্ত অফিসিয়াল ARGVUS সংগ্রহস্থল থেকে Arch Linux প্যাকেজ হিসাবে উপলব্ধ৷",
+      "themesSubtitle": "শেয়ার্ড ভিজ্যুয়াল ফ্যামিলি, প্রতিটি ফিক্সড এবং স্পেসড মোড সহ। সমস্ত স্বাক্ষরিত OrbitBits সংগ্রহস্থল থেকে Arch Linux প্যাকেজ হিসাবে উপলব্ধ৷",
       "themesAccentLabel": "স্বাধীন উচ্চারণ",
       "themesTabsAria": "বিষয়ভিত্তিক বিভাগ",
       "themesDarkTab": "গাঢ় থিম",
@@ -4768,7 +4768,7 @@
       "themeModeSticky": "স্থির",
       "themeModeFloat": "ব্যবধান",
       "archTitle": "প্রতিটি পদক্ষেপ, দৃষ্টিতে",
-      "archSubtitle": "পৃষ্ঠার উপরের কমান্ডটি আপনার জন্য এই সব করে। আপনি যদি প্রতিটি কমান্ড নিজে দেখতে এবং চালাতে চান, তাহলে নীচের তিনটি ধাপ অনুসরণ করুন: স্বাক্ষরিত ARGVUS সংগ্রহস্থলটি pacman-এ যোগ করুন এবং argvus মেটাপ্যাকেজ ইনস্টল করুন। এটিকে কন্ট্রোল সেন্টারের মতো পরীক্ষা করুন: বেছে নেওয়ার জন্য তীর কী, Enter অনুলিপি করতে।",
+      "archSubtitle": "পৃষ্ঠার উপরের কমান্ডটি আপনার জন্য এই সব করে। আপনি যদি প্রতিটি কমান্ড নিজে দেখতে এবং চালাতে চান, তাহলে নীচের তিনটি ধাপ অনুসরণ করুন: ARGVUS প্যাকেজ যেখানে প্রকাশিত হয় সেই স্বাক্ষরিত OrbitBits সংগ্রহস্থলটি pacman-এ যোগ করুন এবং argvus মেটাপ্যাকেজ ইনস্টল করুন। এটিকে কন্ট্রোল সেন্টারের মতো পরীক্ষা করুন: বেছে নেওয়ার জন্য তীর কী, Enter অনুলিপি করতে।",
       "ccTitle": "উন্নত ইনস্টলেশন",
       "ccSubtitle": "স্বাক্ষরিত সংগ্রহস্থল + মেটাপ্যাকেজ argvus, ধাপে ধাপে\nকমান্ড __T008__",
       "ccRepository": "ভান্ডার",
@@ -4787,7 +4787,7 @@
         },
         "repo": {
           "title": "ভান্ডার",
-          "description": "argvus এবং argvus-অতিরিক্ত সক্ষম করুন"
+          "description": "orbitbits সংগ্রহস্থল সক্ষম করুন"
         },
         "install": {
           "title": "ইনস্টল করুন",
@@ -4797,23 +4797,23 @@
       "ccItems": {
         "download": {
           "label": "কী ডাউনলোড করুন",
-          "note": "/tmp/argvus.gpg.-এ ARGVUS-এর পাবলিক সাইনিং কী সংরক্ষণ করুন"
+          "note": "/tmp/orbitbits.gpg-এ OrbitBits-এর পাবলিক সাইনিং কী সংরক্ষণ করুন।"
         },
         "import": {
           "label": "pacman এ আমদানি করুন",
           "note": "pacman-এর কীচেইনে কী যোগ করুন।"
         },
-        "keyId": {
-          "label": "কী আইডি পড়ুন",
-          "note": "ARGVUS_KEY ভেরিয়েবলে কী আইডি বের করে।"
+        "verify": {
+          "label": "ফিঙ্গারপ্রিন্ট পরীক্ষা করুন",
+          "note": "আমদানি করা কী-এর ফিঙ্গারপ্রিন্ট দেখায়; বিশ্বাস করার আগে এটি নীচের ফিঙ্গারপ্রিন্টের সাথে মিলিয়ে নিন।"
         },
         "sign": {
           "label": "স্থানীয়ভাবে স্বাক্ষর করুন",
-          "note": "এই মেশিনে কী ARGVUS বিশ্বস্ত হিসাবে চিহ্নিত করুন৷"
+          "note": "ARGVUS প্যাকেজ স্বাক্ষরকারী OrbitBits কী এই মেশিনে বিশ্বস্ত হিসাবে চিহ্নিত করুন।"
         },
         "conf": {
-          "label": "argvus.conf ইনস্টল করুন",
-          "note": "/etc/pacman.d/argvus.conf. থেকে সংগ্রহস্থলের সংজ্ঞা ডাউনলোড করুন"
+          "label": "orbitbits.conf ইনস্টল করুন",
+          "note": "/etc/pacman.d/orbitbits.conf-এ সংগ্রহস্থলের সংজ্ঞা ডাউনলোড করুন।"
         },
         "include": {
           "label": "pacman.conf-এ অন্তর্ভুক্ত করুন",
@@ -4836,7 +4836,7 @@
         "Wayland/KMS-এর সাথে সামঞ্জস্যপূর্ণ একটি GPU"
       ],
       "installVm": "ভার্চুয়াল মেশিন",
-      "installChanges": "সিস্টেমে কী পরিবর্তন হবে: ARGVUS-এর কী pacman-এর কী রিং-এ যোগ করা হবে, /etc/pacman.d/argvus.conf তৈরি করা হবে, এবং একটি অন্তর্ভুক্ত লাইন pacman.conf-এ যোগ করা হবে। ইন্সটলেশনটি $HOME এ কিছু লেখে না।",
+      "installChanges": "সিস্টেমে কী পরিবর্তন হবে: OrbitBits-এর কী pacman-এর কী রিং-এ যোগ করা হবে, /etc/pacman.d/orbitbits.conf তৈরি করা হবে, এবং pacman.conf-এ একটি Include লাইন যোগ করা হবে। ইন্সটলেশনটি $HOME এ কিছু লেখে না।",
       "installVerify": "সাইনিং কী যাচাই করুন",
       "installVerifyHint": "স্থানীয়ভাবে স্বাক্ষর করার আগে এটিকে pacman-কী --আঙ্গুলের আউটপুটের সাথে তুলনা করুন।",
       "installSource": "প্যাকেজ সোর্স কোড",
@@ -4883,7 +4883,7 @@
       "footerResourcesLinks": [
         {
           "label": "সংগ্রহস্থল Arch Linux\nপ্রকল্প __T020__",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "__T021__ সম্পর্কে ARGVUS",
@@ -5012,7 +5012,7 @@
         ],
         [
           "Arch Linux সংগ্রহস্থল",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "সম্প্রদায়",
@@ -5218,7 +5218,7 @@
       "aboutSupportPaypal": "Saat berkontribusi melalui PayPal, akun yang benar ditampilkan sebagai",
       "themesEyebrow": "Topik",
       "themesTitle": "33 tema, dua mode, satu sistem",
-      "themesSubtitle": "Kelompok visual bersama, masing-masing dengan mode Tetap dan Spasi. Semua tersedia sebagai paket Arch Linux dari repositori resmi ARGVUS.",
+      "themesSubtitle": "Kelompok visual bersama, masing-masing dengan mode Tetap dan Spasi. Semua tersedia sebagai paket Arch Linux dari repositori OrbitBits yang ditandatangani.",
       "themesAccentLabel": "Aksen independen",
       "themesTabsAria": "Kategori tematik",
       "themesDarkTab": "Tema gelap",
@@ -5228,7 +5228,7 @@
       "themeModeSticky": "Tetap",
       "themeModeFloat": "Berjarak",
       "archTitle": "Setiap langkah, terlihat",
-      "archSubtitle": "Perintah di bagian atas halaman melakukan semua ini untuk Anda. Jika Anda lebih memilih untuk melihat dan menjalankan setiap perintah sendiri, ikuti tiga langkah di bawah ini: tambahkan repositori ARGVUS yang telah ditandatangani ke pacman dan instal metapackage argvus. Periksa seolah-olah itu adalah Pusat Kontrol: tombol panah untuk memilih, Enter untuk menyalin.",
+      "archSubtitle": "Perintah di bagian atas halaman melakukan semua ini untuk Anda. Jika Anda lebih memilih untuk melihat dan menjalankan setiap perintah sendiri, ikuti tiga langkah di bawah ini: tambahkan repositori OrbitBits yang ditandatangani, tempat paket ARGVUS diterbitkan, ke pacman dan instal metapackage argvus. Periksa seolah-olah itu adalah Pusat Kontrol: tombol panah untuk memilih, Enter untuk menyalin.",
       "ccTitle": "Instalasi tingkat lanjut",
       "ccSubtitle": "Repositori yang ditandatangani + metapackage argvus, langkah demi langkah\nperintah __T008__",
       "ccRepository": "Gudang",
@@ -5247,7 +5247,7 @@
         },
         "repo": {
           "title": "Gudang",
-          "description": "Aktifkan argvus dan argvus-ekstra"
+          "description": "Aktifkan repositori orbitbits"
         },
         "install": {
           "title": "Instal",
@@ -5257,23 +5257,23 @@
       "ccItems": {
         "download": {
           "label": "Unduh kuncinya",
-          "note": "Simpan kunci penandatanganan publik ARGVUS di /tmp/argvus.gpg."
+          "note": "Simpan kunci penandatanganan publik OrbitBits di /tmp/orbitbits.gpg."
         },
         "import": {
           "label": "Impor ke pacman",
           "note": "Tambahkan kunci ke gantungan kunci pacman."
         },
-        "keyId": {
-          "label": "Baca ID kunci",
-          "note": "Ekstrak ID kunci ke dalam variabel ARGVUS_KEY."
+        "verify": {
+          "label": "Periksa sidik jari",
+          "note": "Menampilkan sidik jari kunci yang diimpor; bandingkan dengan yang di bawah sebelum mempercayainya."
         },
         "sign": {
           "label": "Tanda tangani secara lokal",
-          "note": "Tandai kunci ARGVUS sebagai tepercaya di mesin ini."
+          "note": "Tandai kunci OrbitBits, yang menandatangani paket ARGVUS, sebagai tepercaya di mesin ini."
         },
         "conf": {
-          "label": "Instal argvus.conf",
-          "note": "Unduh definisi repositori di /etc/pacman.d/argvus.conf."
+          "label": "Instal orbitbits.conf",
+          "note": "Unduh definisi repositori di /etc/pacman.d/orbitbits.conf."
         },
         "include": {
           "label": "Sertakan dalam pacman.conf",
@@ -5296,7 +5296,7 @@
         "Una GPU compatible con Wayland/KMS"
       ],
       "installVm": "Mesin virtual",
-      "installChanges": "Apa yang akan berubah dalam sistem: Kunci ARGVUS akan ditambahkan ke gantungan kunci pacman, /etc/pacman.d/argvus.conf akan dibuat, dan baris Sertakan akan ditambahkan ke pacman.conf. Instalasi tidak menulis apa pun ke $HOME.",
+      "installChanges": "Apa yang akan berubah dalam sistem: Kunci OrbitBits akan ditambahkan ke gantungan kunci pacman, /etc/pacman.d/orbitbits.conf akan dibuat, dan baris Include akan ditambahkan ke pacman.conf. Instalasi tidak menulis apa pun ke $HOME.",
       "installVerify": "Verifikasi kunci penandatanganan",
       "installVerifyHint": "Bandingkan dengan keluaran pacman-key --finger sebelum menandatanganinya secara lokal.",
       "installSource": "Kode sumber paket",
@@ -5343,7 +5343,7 @@
       "footerResourcesLinks": [
         {
           "label": "Repositori Arch Linux\nProyek __T020__",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "__T021__ Tentang ARGVUS",
@@ -5472,7 +5472,7 @@
         ],
         [
           "Repositori Arch Linux",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "Masyarakat",
@@ -5678,7 +5678,7 @@
       "aboutSupportPaypal": "PayPal کے ذریعے تعاون کرتے وقت، صحیح اکاؤنٹ بطور ظاہر ہوتا ہے۔",
       "themesEyebrow": "موضوعات",
       "themesTitle": "33 تھیمز، دو موڈز، ایک سسٹم",
-      "themesSubtitle": "مشترکہ بصری خاندان، ہر ایک فکسڈ اور اسپیسڈ موڈز کے ساتھ۔ سبھی آفیشل ARGVUS ریپوزٹری سے Arch Linux پیکیجز کے طور پر دستیاب ہیں۔",
+      "themesSubtitle": "مشترکہ بصری خاندان، ہر ایک فکسڈ اور اسپیسڈ موڈز کے ساتھ۔ سبھی دستخط شدہ OrbitBits ریپوزٹری سے Arch Linux پیکیجز کے طور پر دستیاب ہیں۔",
       "themesAccentLabel": "آزاد لہجہ",
       "themesTabsAria": "موضوعاتی زمرہ",
       "themesDarkTab": "تاریک تھیمز",
@@ -5688,7 +5688,7 @@
       "themeModeSticky": "فکسڈ",
       "themeModeFloat": "وقفہ کاری",
       "archTitle": "ہر قدم، نظر میں",
-      "archSubtitle": "صفحہ کے اوپری حصے میں کمانڈ آپ کے لیے یہ سب کرتی ہے۔ اگر آپ ہر کمانڈ کو خود دیکھنا اور چلانا پسند کرتے ہیں، تو ذیل کے تین مراحل پر عمل کریں: دستخط شدہ ARGVUS ریپوزٹری کو pacman میں شامل کریں اور argvus میٹا پیکج انسٹال کریں۔ اس کی جانچ کریں گویا یہ کنٹرول سینٹر ہے: منتخب کرنے کے لیے تیر والے بٹن، کاپی کرنے کے لیے Enter۔",
+      "archSubtitle": "صفحہ کے اوپری حصے میں کمانڈ آپ کے لیے یہ سب کرتی ہے۔ اگر آپ ہر کمانڈ کو خود دیکھنا اور چلانا پسند کرتے ہیں، تو ذیل کے تین مراحل پر عمل کریں: دستخط شدہ OrbitBits ریپوزٹری، جہاں ARGVUS پیکیجز شائع ہوتے ہیں، کو pacman میں شامل کریں اور argvus میٹا پیکج انسٹال کریں۔ اس کی جانچ کریں گویا یہ کنٹرول سینٹر ہے: منتخب کرنے کے لیے تیر والے بٹن، کاپی کرنے کے لیے Enter۔",
       "ccTitle": "اعلی درجے کی تنصیب",
       "ccSubtitle": "دستخط شدہ ذخیرہ + میٹا پیکج argvus، مرحلہ وار\nکمانڈ __T008__",
       "ccRepository": "مخزن",
@@ -5707,7 +5707,7 @@
         },
         "repo": {
           "title": "مخزن",
-          "description": "argvus اور argvus-اضافی کو فعال کریں"
+          "description": "orbitbits ریپوزٹری کو فعال کریں"
         },
         "install": {
           "title": "انسٹال کریں۔",
@@ -5717,23 +5717,23 @@
       "ccItems": {
         "download": {
           "label": "کلید ڈاؤن لوڈ کریں۔",
-          "note": "ARGVUS کی عوامی دستخطی کلید کو /tmp/argvus.gpg. میں محفوظ کریں"
+          "note": "OrbitBits کی عوامی دستخطی کلید کو /tmp/orbitbits.gpg میں محفوظ کریں۔"
         },
         "import": {
           "label": "pacman میں درآمد کریں",
           "note": "pacman کی کیچین میں کلید شامل کریں۔"
         },
-        "keyId": {
-          "label": "کلیدی ID پڑھیں",
-          "note": "کلیدی ID کو ARGVUS_KEY متغیر میں نکالتا ہے۔"
+        "verify": {
+          "label": "فنگر پرنٹ کی جانچ کریں",
+          "note": "درآمد شدہ کلید کا فنگر پرنٹ دکھاتا ہے؛ اس پر بھروسہ کرنے سے پہلے اسے نیچے دیے گئے فنگر پرنٹ سے موازنہ کریں۔"
         },
         "sign": {
           "label": "مقامی طور پر اس پر دستخط کریں۔",
-          "note": "اس مشین پر کلید ARGVUS کو بطور قابل اعتماد نشان زد کریں۔"
+          "note": "ARGVUS پیکیجز پر دستخط کرنے والی OrbitBits کلید کو اس مشین پر قابل اعتماد کے طور پر نشان زد کریں۔"
         },
         "conf": {
-          "label": "انسٹال کریں argvus.conf",
-          "note": "/etc/pacman.d/argvus.conf. پر ذخیرہ کی تعریف ڈاؤن لوڈ کریں"
+          "label": "orbitbits.conf انسٹال کریں",
+          "note": "/etc/pacman.d/orbitbits.conf پر ذخیرہ کی تعریف ڈاؤن لوڈ کریں۔"
         },
         "include": {
           "label": "pacman.conf میں شامل کریں۔",
@@ -5756,7 +5756,7 @@
         "Wayland/KMS کے ساتھ ہم آہنگ ایک GPU"
       ],
       "installVm": "ورچوئل مشینیں۔",
-      "installChanges": "سسٹم میں کیا تبدیلی آئے گی: ARGVUS کی کلید pacman کی کلید کی انگوٹھی میں شامل کی جائے گی، /etc/pacman.d/argvus.conf بنائی جائے گی، اور ایک شامل لائن کو pacman.conf میں شامل کیا جائے گا۔ انسٹالیشن $HOME پر کچھ نہیں لکھتی ہے۔",
+      "installChanges": "سسٹم میں کیا تبدیلی آئے گی: OrbitBits کی کلید pacman کی کلید کی انگوٹھی میں شامل کی جائے گی، /etc/pacman.d/orbitbits.conf بنائی جائے گی، اور pacman.conf میں ایک Include لائن شامل کی جائے گی۔ انسٹالیشن $HOME پر کچھ نہیں لکھتی۔",
       "installVerify": "سائننگ کلید کی تصدیق کریں۔",
       "installVerifyHint": "مقامی طور پر دستخط کرنے سے پہلے اس کا موازنہ pacman-key --finger کے آؤٹ پٹ سے کریں۔",
       "installSource": "پیکیج سورس کوڈ",
@@ -5803,7 +5803,7 @@
       "footerResourcesLinks": [
         {
           "label": "ذخیرہ Arch Linux\nپروجیکٹ __T020__",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "__T021__ کے بارے میں ARGVUS",
@@ -5932,7 +5932,7 @@
         ],
         [
           "Arch Linux ذخیرہ",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "برادری",
@@ -6138,7 +6138,7 @@
       "aboutSupportPaypal": "Khi đóng góp thông qua PayPal, tài khoản chính xác sẽ được hiển thị dưới dạng",
       "themesEyebrow": "chủ đề",
       "themesTitle": "33 chủ đề, hai chế độ, một hệ thống",
-      "themesSubtitle": "Các nhóm hình ảnh được chia sẻ, mỗi nhóm có chế độ Cố định và Khoảng cách. Tất cả đều có sẵn dưới dạng gói Arch Linux từ kho lưu trữ ARGVUS chính thức.",
+      "themesSubtitle": "Các nhóm hình ảnh được chia sẻ, mỗi nhóm có chế độ Cố định và Khoảng cách. Tất cả đều có sẵn dưới dạng gói Arch Linux từ kho lưu trữ OrbitBits đã ký.",
       "themesAccentLabel": "Giọng độc lập",
       "themesTabsAria": "Thể loại chuyên đề",
       "themesDarkTab": "Chủ đề tối",
@@ -6148,7 +6148,7 @@
       "themeModeSticky": "Cố định",
       "themeModeFloat": "Giãn cách",
       "archTitle": "Mỗi bước đi trong tầm mắt",
-      "archSubtitle": "Lệnh ở đầu trang thực hiện tất cả điều này cho bạn. Nếu bạn muốn tự mình xem và chạy từng lệnh, hãy làm theo ba bước dưới đây: thêm kho lưu trữ ARGVUS đã ký vào pacman và cài đặt siêu dữ liệu argvus. Kiểm tra nó như thể đó là Trung tâm điều khiển: các phím mũi tên để chọn, Enter để sao chép.",
+      "archSubtitle": "Lệnh ở đầu trang thực hiện tất cả điều này cho bạn. Nếu bạn muốn tự mình xem và chạy từng lệnh, hãy làm theo ba bước dưới đây: thêm kho lưu trữ OrbitBits đã ký, nơi các gói ARGVUS được xuất bản, vào pacman và cài đặt siêu dữ liệu argvus. Kiểm tra nó như thể đó là Trung tâm điều khiển: các phím mũi tên để chọn, Enter để sao chép.",
       "ccTitle": "Cài đặt nâng cao",
       "ccSubtitle": "Kho lưu trữ đã ký + siêu gói argvus, từng bước\nlệnh __T008__",
       "ccRepository": "Kho lưu trữ",
@@ -6167,7 +6167,7 @@
         },
         "repo": {
           "title": "Kho lưu trữ",
-          "description": "Bật argvus và argvus-bổ sung"
+          "description": "Bật kho lưu trữ orbitbits"
         },
         "install": {
           "title": "cài đặt",
@@ -6177,23 +6177,23 @@
       "ccItems": {
         "download": {
           "label": "Tải xuống chìa khóa",
-          "note": "Lưu khóa ký công khai của ARGVUS trong /tmp/argvus.gpg."
+          "note": "Lưu khóa ký công khai của OrbitBits trong /tmp/orbitbits.gpg."
         },
         "import": {
           "label": "Nhập vào pacman",
           "note": "Thêm khóa vào móc khóa của pacman."
         },
-        "keyId": {
-          "label": "Đọc ID khóa",
-          "note": "Trích xuất ID khóa vào biến ARGVUS_KEY."
+        "verify": {
+          "label": "Kiểm tra dấu vân tay",
+          "note": "Hiển thị dấu vân tay của khóa đã nhập; so sánh với dấu vân tay bên dưới trước khi tin cậy."
         },
         "sign": {
           "label": "Ký tên tại địa phương",
-          "note": "Đánh dấu khóa ARGVUS là đáng tin cậy trên máy này."
+          "note": "Đánh dấu khóa OrbitBits, khóa ký các gói ARGVUS, là đáng tin cậy trên máy này."
         },
         "conf": {
-          "label": "Cài đặt argvus.conf",
-          "note": "Tải xuống định nghĩa kho lưu trữ tại /etc/pacman.d/argvus.conf."
+          "label": "Cài đặt orbitbits.conf",
+          "note": "Tải xuống định nghĩa kho lưu trữ tại /etc/pacman.d/orbitbits.conf."
         },
         "include": {
           "label": "Đưa vào pacman.conf",
@@ -6216,7 +6216,7 @@
         "GPU tương thích với Wayland/KMS"
       ],
       "installVm": "Máy ảo",
-      "installChanges": "Điều gì sẽ thay đổi trong hệ thống: Khóa của ARGVUS sẽ được thêm vào vòng khóa của pacman, /etc/pacman.d/argvus.conf sẽ được tạo và một dòng Bao gồm sẽ được thêm vào pacman.conf. Quá trình cài đặt không ghi bất kỳ điều gì vào $HOME.",
+      "installChanges": "Điều gì sẽ thay đổi trong hệ thống: Khóa của OrbitBits sẽ được thêm vào vòng khóa của pacman, /etc/pacman.d/orbitbits.conf sẽ được tạo và một dòng Include sẽ được thêm vào pacman.conf. Quá trình cài đặt không ghi bất kỳ điều gì vào $HOME.",
       "installVerify": "Xác minh khóa ký",
       "installVerifyHint": "So sánh nó với đầu ra của pacman-key --finger trước khi ký cục bộ.",
       "installSource": "Mã nguồn gói",
@@ -6263,7 +6263,7 @@
       "footerResourcesLinks": [
         {
           "label": "Kho lưu trữ Arch Linux\nDự án __T020__",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "__T021__ Giới thiệu về ARGVUS",
@@ -6392,7 +6392,7 @@
         ],
         [
           "Kho lưu trữ Arch Linux",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "cộng đồng",
@@ -6598,7 +6598,7 @@
       "aboutSupportPaypal": "PayPal aracılığıyla katkıda bulunurken doğru hesap şu şekilde görüntülenir:",
       "themesEyebrow": "Konular",
       "themesTitle": "33 tema, iki mod, bir sistem",
-      "themesSubtitle": "Her biri Sabit ve Aralıklı modlara sahip paylaşılan görsel aileleri. Tamamı resmi ARGVUS deposunda Arch Linux paketleri olarak mevcuttur.",
+      "themesSubtitle": "Her biri Sabit ve Aralıklı modlara sahip paylaşılan görsel aileleri. Tamamı imzalı OrbitBits deposunda Arch Linux paketleri olarak mevcuttur.",
       "themesAccentLabel": "Bağımsız aksan",
       "themesTabsAria": "Tematik kategori",
       "themesDarkTab": "Koyu temalar",
@@ -6608,7 +6608,7 @@
       "themeModeSticky": "Sabit",
       "themeModeFloat": "Aralık",
       "archTitle": "Her adım göz önünde",
-      "archSubtitle": "Sayfanın üst kısmındaki komut tüm bunları sizin için yapar. Her komutu kendiniz görüntülemeyi ve çalıştırmayı tercih ederseniz aşağıdaki üç adımı izleyin: İmzalı ARGVUS deposunu pacman'ye ekleyin ve argvus meta paketini yükleyin. Kontrol Merkeziymiş gibi inceleyin: seçmek için ok tuşlarını, kopyalamak için Enter.",
+      "archSubtitle": "Sayfanın üst kısmındaki komut tüm bunları sizin için yapar. Her komutu kendiniz görüntülemeyi ve çalıştırmayı tercih ederseniz aşağıdaki üç adımı izleyin: ARGVUS paketlerinin yayımlandığı imzalı OrbitBits deposunu pacman'ye ekleyin ve argvus meta paketini yükleyin. Kontrol Merkeziymiş gibi inceleyin: seçmek için ok tuşlarını, kopyalamak için Enter.",
       "ccTitle": "Gelişmiş kurulum",
       "ccSubtitle": "İmzalı depo + meta paket argvus, adım adım\nkomut __T008__",
       "ccRepository": "Depo",
@@ -6627,7 +6627,7 @@
         },
         "repo": {
           "title": "Depo",
-          "description": "argvus ve argvus-ekstraları etkinleştirin"
+          "description": "orbitbits deposunu etkinleştirin"
         },
         "install": {
           "title": "Yükle",
@@ -6637,23 +6637,23 @@
       "ccItems": {
         "download": {
           "label": "Anahtarı indirin",
-          "note": "ARGVUS genel imzalama anahtarını /tmp/argvus.gpg. içine kaydedin"
+          "note": "OrbitBits genel imzalama anahtarını /tmp/orbitbits.gpg. içine kaydedin"
         },
         "import": {
           "label": "pacman'a aktar",
           "note": "Anahtarı pacman'nin anahtarlığına ekleyin."
         },
-        "keyId": {
-          "label": "Anahtar kimliğini oku",
-          "note": "Anahtar kimliğini ARGVUS_KEY değişkenine çıkarır."
+        "verify": {
+          "label": "Parmak izini kontrol edin",
+          "note": "İçe aktarılan anahtarın parmak izini gösterir; güvenmeden önce bunu aşağıdaki parmak izi ile karşılaştırın."
         },
         "sign": {
           "label": "Yerel olarak imzalayın",
-          "note": "Bu makinede ARGVUS anahtarını güvenilir olarak işaretleyin."
+          "note": "ARGVUS paketlerini imzalayan OrbitBits anahtarını bu makinede güvenilir olarak işaretleyin."
         },
         "conf": {
-          "label": "argvus.conf dosyasını yükleyin",
-          "note": "/etc/pacman.d/argvus.conf. adresinden depo tanımını indirin"
+          "label": "orbitbits.conf dosyasını yükleyin",
+          "note": "/etc/pacman.d/orbitbits.conf. adresinden depo tanımını indirin"
         },
         "include": {
           "label": "pacman.conf'a dahil et",
@@ -6676,7 +6676,7 @@
         "Wayland/KMS ile uyumlu bir GPU"
       ],
       "installVm": "Sanal makineler",
-      "installChanges": "Sistemde neler değişecek: ARGVUS'nin anahtarı, pacman'nin anahtarlığına eklenecek, /etc/pacman.d/argvus.conf oluşturulacak, pacman.conf dosyasına Include satırı eklenecek. Kurulum $HOME'a hiçbir şey yazmıyor.",
+      "installChanges": "Sistemde neler değişecek: OrbitBits anahtarı pacman'nin anahtarlığına eklenecek, /etc/pacman.d/orbitbits.conf oluşturulacak, pacman.conf dosyasına Include satırı eklenecek. Kurulum $HOME'a hiçbir şey yazmıyor.",
       "installVerify": "İmza anahtarını doğrulayın",
       "installVerifyHint": "Yerel olarak imzalamadan önce bunu pacman-key --finger çıktısıyla karşılaştırın.",
       "installSource": "Paket kaynak kodu",
@@ -6723,7 +6723,7 @@
       "footerResourcesLinks": [
         {
           "label": "Depo Arch Linux\nProje __T020__",
-          "href": "packages/arch/"
+          "href": "https://packages.orbitbits.com/arch/"
         }
       ],
       "footerProject": "__T021__ ARGVUS Hakkında",
@@ -6852,7 +6852,7 @@
         ],
         [
           "Arch Linux deposu",
-          "/packages/arch/"
+          "https://packages.orbitbits.com/arch/"
         ]
       ],
       "community": "Topluluk",

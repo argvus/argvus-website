@@ -79,7 +79,7 @@ ARGVUS 包含或集成了一系列小巧实用的功能，让常见任务触手�
 在全新安装的 Arch Linux 上，文档提供的快速开始方式如下：
 
 ```sh
-curl -fsSL https://argvus.github.io/install.sh | sh
+curl -fsSL https://argvus.orbitbits.com/install.sh | sh
 ```
 
 安装程序会配置 ARGVUS 软件包仓库，并安装 `argvus` 软件包及其依赖项。然后注销，在显示管理器中选择 **ARGVUS**，或从 TTY 启动 ARGVUS 会话。
@@ -92,10 +92,10 @@ argvus --control-center
 argvus welcome
 ```
 
-ARGVUS 面向 **Arch Linux**、**Wayland** 和 **Hyprland**；它不是独立的 Linux 发行版。安装前请查看[安装指南](https://argvus.github.io/docs/getting-started/installation/)，了解系统要求、手动设置方法和最新软件包详情。
+ARGVUS 面向 **Arch Linux**、**Wayland** 和 **Hyprland**；它不是独立的 Linux 发行版。安装前请查看[安装指南](https://argvus.orbitbits.com/docs/getting-started/installation/)，了解系统要求、手动设置方法和最新软件包详情。
 
 ## 探索 ARGVUS
 
-从[用户文档](https://argvus.github.io/docs/intro/)开始，了解设置和日常使用；也可以浏览 [ARGVUS 源代码仓库](https://github.com/argvus/argvus)和 [GitHub 上的 ARGVUS 组织](https://github.com/argvus/)，探索各个组件。
+从[用户文档](https://argvus.orbitbits.com/docs/intro/)开始，了解设置和日常使用；也可以浏览 [ARGVUS 源代码仓库](https://github.com/argvus/argvus)和 [GitHub 上的 ARGVUS 组织](https://github.com/argvus/)，探索各个组件。
 
 欢迎来到一个底层模块化、关键之处协调一致的桌面环境。**欢迎使用 ARGVUS。**

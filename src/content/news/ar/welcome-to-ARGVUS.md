@@ -80,7 +80,7 @@ tags:
 في تثبيت جديد لـ Arch Linux، تكون طريقة البدء السريع الموثّقة كما يلي:
 
 ```sh
-curl -fsSL https://argvus.github.io/install.sh | sh
+curl -fsSL https://argvus.orbitbits.com/install.sh | sh
 ```
 
 يضبط برنامج التثبيت مستودع حزم ARGVUS ويثبّت حزمة `argvus` مع تبعياتها. بعد ذلك، سجّل الخروج واختر **ARGVUS** في مدير العرض، أو ابدأ جلسة ARGVUS من TTY.
@@ -93,10 +93,10 @@ argvus --control-center
 argvus welcome
 ```
 
-صُمم ARGVUS لـ **Arch Linux** و**Wayland** و**Hyprland**؛ وليس توزيعة Linux مستقلة. راجع [دليل التثبيت](https://argvus.github.io/docs/getting-started/installation/) لمعرفة المتطلبات والإعداد اليدوي وتفاصيل الحزم الحالية قبل التثبيت.
+صُمم ARGVUS لـ **Arch Linux** و**Wayland** و**Hyprland**؛ وليس توزيعة Linux مستقلة. راجع [دليل التثبيت](https://argvus.orbitbits.com/docs/getting-started/installation/) لمعرفة المتطلبات والإعداد اليدوي وتفاصيل الحزم الحالية قبل التثبيت.
 
 ## استكشف ARGVUS
 
-ابدأ بـ[وثائق المستخدم](https://argvus.github.io/docs/intro/) للتعرّف على الإعداد والاستخدام اليومي، أو استكشف [مستودع مصدر ARGVUS](https://github.com/argvus/argvus) و[منظمة ARGVUS على GitHub](https://github.com/argvus/) لاكتشاف المكوّنات الفردية.
+ابدأ بـ[وثائق المستخدم](https://argvus.orbitbits.com/docs/intro/) للتعرّف على الإعداد والاستخدام اليومي، أو استكشف [مستودع مصدر ARGVUS](https://github.com/argvus/argvus) و[منظمة ARGVUS على GitHub](https://github.com/argvus/) لاكتشاف المكوّنات الفردية.
 
 مرحبًا بك في سطح مكتب معياري في بنيته الداخلية ومنسّق حيثما يهم ذلك. **مرحبًا بك في ARGVUS.**

@@ -107,7 +107,7 @@
     "description": "ARGVUS 官方网站如何处理访问者信息：浏览器存储、托管、第三方服务以及你的权利。",
     "eyebrow": "隐私",
     "updated": "最后更新：2026年12月7日",
-    "intro": ["本声明说明 argvus.github.io 上的 ARGVUS 官方网站的隐私做法。"],
+    "intro": ["本声明说明 argvus.orbitbits.com 上的 ARGVUS 官方网站的隐私做法。"],
     "sections": [
       { "id": "introduction", "title": "引言", "paragraphs": ["本政策仅适用于网站本身：首页、机构页面、新闻和文档。它不适用于 ARGVUS 桌面环境、其应用程序、第三方软件或外部服务。"] },
       { "id": "information", "title": "我们收集的信息", "paragraphs": ["本网站没有用户账户、联系表单、评论系统或邮件订阅，也不要求你提交个人信息。", "你主动发送的信息：如果你给我们发邮件，或在 GitHub、Telegram 上参与交流，我们会收到你选择通过这些服务发送或发布的内容。", "技术信息：网站托管于 GitHub Pages。作为托管服务商，GitHub 会处理请求的技术数据，并声明出于安全目的记录访问者的 IP 地址。该处理适用 GitHub 的隐私声明。"] },

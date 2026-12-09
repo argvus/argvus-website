@@ -30,7 +30,7 @@ const { lang } = Astro.props
 const base = import.meta.env.BASE_URL
 const isPT = lang.startsWith('pt-')
 const langPrefix = lang === 'en' ? '' : `${lang}/`
-const siteUrl = 'https://argvus.github.io'
+const siteUrl = 'https://argvus.orbitbits.com'
 const link = (path: string) => base + langPrefix + path
 const pagePath = `${langPrefix}about/`
 const pageUrl = `${siteUrl}${base}${pagePath}`

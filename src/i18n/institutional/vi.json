@@ -107,7 +107,7 @@
     "description": "Trang web chính thức của ARGVUS xử lý thông tin khách truy cập thế nào: lưu trữ trình duyệt, máy chủ, dịch vụ bên thứ ba và quyền của bạn.",
     "eyebrow": "Quyền riêng tư",
     "updated": "Cập nhật lần cuối: ngày 7 tháng 12 năm 2026",
-    "intro": ["Thông báo này mô tả cách bảo vệ quyền riêng tư của trang web chính thức ARGVUS tại argvus.github.io."],
+    "intro": ["Thông báo này mô tả cách bảo vệ quyền riêng tư của trang web chính thức ARGVUS tại argvus.orbitbits.com."],
     "sections": [
       { "id": "introduction", "title": "Giới thiệu", "paragraphs": ["Chính sách này chỉ áp dụng cho trang web: trang chủ, các trang giới thiệu, tin tức và tài liệu. Không áp dụng cho môi trường desktop ARGVUS, các ứng dụng của nó, phần mềm bên thứ ba hay dịch vụ bên ngoài."] },
       { "id": "information", "title": "Thông tin chúng tôi nhận", "paragraphs": ["Trang web không có tài khoản người dùng, biểu mẫu liên hệ, bình luận hay bản tin, và không yêu cầu bạn gửi dữ liệu cá nhân.", "Thông tin bạn chủ động gửi: nếu bạn gửi email hoặc tham gia trên GitHub, Telegram, chúng tôi nhận nội dung bạn chọn gửi hoặc đăng qua các dịch vụ đó.", "Thông tin kỹ thuật: trang web được lưu trữ trên GitHub Pages. Là nhà cung cấp máy chủ, GitHub xử lý dữ liệu kỹ thuật của yêu cầu và cho biết có ghi địa chỉ IP của khách truy cập vì mục đích bảo mật. Việc xử lý này theo tuyên bố quyền riêng tư của GitHub."] },

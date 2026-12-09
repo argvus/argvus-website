@@ -79,7 +79,7 @@ ARGVUS включает или интегрирует множество неб�
 Для новой установки Arch Linux в документации приведён следующий быстрый способ:
 
 ```sh
-curl -fsSL https://argvus.github.io/install.sh | sh
+curl -fsSL https://argvus.orbitbits.com/install.sh | sh
 ```
 
 Установщик настраивает репозиторий пакетов ARGVUS и устанавливает пакет `argvus` вместе с зависимостями. Затем выйдите из системы и выберите **ARGVUS** в менеджере дисплеев либо запустите сеанс ARGVUS из TTY.
@@ -92,10 +92,10 @@ argvus --control-center
 argvus welcome
 ```
 
-ARGVUS создан для **Arch Linux**, **Wayland** и **Hyprland**; это не самостоятельный дистрибутив Linux. Перед установкой ознакомьтесь с [руководством по установке](https://argvus.github.io/docs/getting-started/installation/), чтобы узнать требования, порядок ручной настройки и актуальные сведения о пакетах.
+ARGVUS создан для **Arch Linux**, **Wayland** и **Hyprland**; это не самостоятельный дистрибутив Linux. Перед установкой ознакомьтесь с [руководством по установке](https://argvus.orbitbits.com/docs/getting-started/installation/), чтобы узнать требования, порядок ручной настройки и актуальные сведения о пакетах.
 
 ## Изучите ARGVUS
 
-Начните с [документации пользователя](https://argvus.github.io/docs/intro/) по настройке и повседневному использованию либо изучите [репозиторий исходного кода ARGVUS](https://github.com/argvus/argvus) и [организацию ARGVUS на GitHub](https://github.com/argvus/), чтобы познакомиться с отдельными компонентами.
+Начните с [документации пользователя](https://argvus.orbitbits.com/docs/intro/) по настройке и повседневному использованию либо изучите [репозиторий исходного кода ARGVUS](https://github.com/argvus/argvus) и [организацию ARGVUS на GitHub](https://github.com/argvus/), чтобы познакомиться с отдельными компонентами.
 
 Добро пожаловать в рабочий стол, модульный внутри и согласованный там, где это важно. **Добро пожаловать в ARGVUS.**

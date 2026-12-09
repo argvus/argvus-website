@@ -81,7 +81,7 @@ Algunas funciones son paquetes opcionales. Por ejemplo, las integraciones con ag
 En una instalación limpia de Arch Linux, el inicio rápido documentado es:
 
 ```sh
-curl -fsSL https://argvus.github.io/install.sh | sh
+curl -fsSL https://argvus.orbitbits.com/install.sh | sh
 ```
 
 El instalador configura el repositorio de paquetes de ARGVUS e instala el paquete `argvus` con sus dependencias. Luego, cierra sesión y elige **ARGVUS** en tu gestor de pantalla, o inicia una sesión de ARGVUS desde una TTY.
@@ -94,10 +94,10 @@ argvus --control-center
 argvus welcome
 ```
 
-ARGVUS está diseñado para **Arch Linux**, **Wayland** y **Hyprland**; no es una distribución de Linux independiente. Consulta la [guía de instalación](https://argvus.github.io/docs/getting-started/installation/) para conocer los requisitos, la configuración manual y los detalles actuales de los paquetes antes de instalar.
+ARGVUS está diseñado para **Arch Linux**, **Wayland** y **Hyprland**; no es una distribución de Linux independiente. Consulta la [guía de instalación](https://argvus.orbitbits.com/docs/getting-started/installation/) para conocer los requisitos, la configuración manual y los detalles actuales de los paquetes antes de instalar.
 
 ## Explora ARGVUS
 
-Empieza con la [documentación para el usuario](https://argvus.github.io/docs/intro/) para la configuración y el uso diario, o explora el [repositorio de código fuente de ARGVUS](https://github.com/argvus/argvus) y la [organización de ARGVUS en GitHub](https://github.com/argvus/) para descubrir sus componentes individuales.
+Empieza con la [documentación para el usuario](https://argvus.orbitbits.com/docs/intro/) para la configuración y el uso diario, o explora el [repositorio de código fuente de ARGVUS](https://github.com/argvus/argvus) y la [organización de ARGVUS en GitHub](https://github.com/argvus/) para descubrir sus componentes individuales.
 
 Te damos la bienvenida a un escritorio que es modular por dentro y coordinado donde importa. **Te damos la bienvenida a ARGVUS.**

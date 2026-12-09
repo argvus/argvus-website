@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 
-REPO_INSTALL_URL="https://argvus.github.io/repo-install.sh"
+REPO_INSTALL_URL="https://argvus.orbitbits.com/repo-install.sh"
 
 echo "==> Installing ARGVUS..."
 

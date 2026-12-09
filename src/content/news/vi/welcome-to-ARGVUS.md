@@ -79,7 +79,7 @@ Một số tính năng là gói tùy chọn. Chẳng hạn, có thể thêm tíc
 Với bản cài Arch Linux mới, cách bắt đầu nhanh được tài liệu hướng dẫn là:
 
 ```sh
-curl -fsSL https://argvus.github.io/install.sh | sh
+curl -fsSL https://argvus.orbitbits.com/install.sh | sh
 ```
 
 Trình cài đặt cấu hình kho gói ARGVUS và cài gói `argvus` cùng các phần phụ thuộc. Sau đó đăng xuất và chọn **ARGVUS** trong trình quản lý hiển thị, hoặc khởi chạy phiên ARGVUS từ TTY.
@@ -92,10 +92,10 @@ argvus --control-center
 argvus welcome
 ```
 
-ARGVUS được xây dựng cho **Arch Linux**, **Wayland** và **Hyprland**; đây không phải một bản phân phối Linux độc lập. Trước khi cài đặt, hãy xem [hướng dẫn cài đặt](https://argvus.github.io/docs/getting-started/installation/) để biết yêu cầu, cách thiết lập thủ công và chi tiết gói hiện tại.
+ARGVUS được xây dựng cho **Arch Linux**, **Wayland** và **Hyprland**; đây không phải một bản phân phối Linux độc lập. Trước khi cài đặt, hãy xem [hướng dẫn cài đặt](https://argvus.orbitbits.com/docs/getting-started/installation/) để biết yêu cầu, cách thiết lập thủ công và chi tiết gói hiện tại.
 
 ## Khám phá ARGVUS
 
-Bắt đầu với [tài liệu người dùng](https://argvus.github.io/docs/intro/) để tìm hiểu cách thiết lập và sử dụng hằng ngày, hoặc khám phá [kho mã nguồn ARGVUS](https://github.com/argvus/argvus) và [tổ chức ARGVUS trên GitHub](https://github.com/argvus/) để tìm hiểu các thành phần riêng lẻ.
+Bắt đầu với [tài liệu người dùng](https://argvus.orbitbits.com/docs/intro/) để tìm hiểu cách thiết lập và sử dụng hằng ngày, hoặc khám phá [kho mã nguồn ARGVUS](https://github.com/argvus/argvus) và [tổ chức ARGVUS trên GitHub](https://github.com/argvus/) để tìm hiểu các thành phần riêng lẻ.
 
 Chào mừng đến với desktop mô-đun bên trong và phối hợp ở những nơi cần thiết. **Chào mừng đến với ARGVUS.**

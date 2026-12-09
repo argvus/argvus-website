@@ -107,7 +107,7 @@
     "description": "Comment le site officiel d'ARGVUS traite les informations des visiteurs : stockage du navigateur, hébergement, services tiers et vos droits.",
     "eyebrow": "Confidentialité",
     "updated": "Dernière mise à jour : 7 décembre 2026",
-    "intro": ["Cet avis décrit les pratiques de confidentialité du site officiel d'ARGVUS à l'adresse argvus.github.io."],
+    "intro": ["Cet avis décrit les pratiques de confidentialité du site officiel d'ARGVUS à l'adresse argvus.orbitbits.com."],
     "sections": [
       { "id": "introduction", "title": "Introduction", "paragraphs": ["Cette politique ne concerne que le site web : page d'accueil, pages institutionnelles, actualités et documentation. Elle ne couvre pas l'environnement de bureau ARGVUS, ses applications, les logiciels tiers ni les services externes."] },
       { "id": "information", "title": "Informations collectées", "paragraphs": ["Le site n'a ni comptes utilisateur, ni formulaires de contact, ni commentaires, ni lettre d'information, et ne vous demande aucune donnée personnelle.", "Informations que vous envoyez : si vous nous écrivez par e-mail ou participez sur GitHub ou Telegram, nous recevons ce que vous choisissez d'envoyer ou de publier via ces services.", "Informations techniques : le site est hébergé sur GitHub Pages. En tant qu'hébergeur, GitHub traite les données techniques des requêtes et indique qu'il journalise les adresses IP des visiteurs à des fins de sécurité. Ce traitement relève de la déclaration de confidentialité de GitHub."] },
