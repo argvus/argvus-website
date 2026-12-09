@@ -2599,7 +2599,7 @@ export const sidebarConfig = [
                   "id-ID": "CI dan Rilis",
                   "it": "CI e Rilasci",
                   "ja": "CIとリリース",
-                  "ko": "CI와 릴리즈",
+                  "ko": "CI와 릴리스",
                   "pt-BR": "CI e Lançamentos",
                   "pt-PT": "CI e Lançamentos",
                   "ru": "CI и релизы",
