@@ -32,6 +32,7 @@ import '@fontsource/ibm-plex-mono/600.css'
 import '@fontsource/ibm-plex-mono/700.css'
 import '@fortawesome/fontawesome-free/css/all.min.css'
 import '../styles/landing.css'
+import '../styles/brand-font.css'
 import fs from 'node:fs'
 import { resolve } from 'node:path'
 import siteConfig from '../site-config.json'
@@ -1359,7 +1360,7 @@ const ccFirst = ccSteps[0].items[0]
                             data-command={item.command}
                             data-note={t.ccItems[item.id].note}
                           >
-                            <span class="cc-caret" aria-hidden="true">&gt;</span>{t.ccItems[item.id].label}
+                            <span class="cc-caret" aria-hidden="true">&gt;</span><span>{t.ccItems[item.id].label}</span>
                           </button>
                         </li>
                       )
@@ -1652,7 +1653,13 @@ const ccFirst = ccSteps[0].items[0]
           const command = item.dataset.command
           commandEl.textContent = command || cc.dataset.noCommand
           commandEl.parentElement.classList.toggle('is-empty', !command)
-          noteEl.textContent = item.dataset.note
+          // O texto vem de um atributo, então o span da wordmark é recriado aqui.
+          noteEl.replaceChildren(...item.dataset.note.split(/(ARGVUS)/).map((part) => {
+            if (part !== 'ARGVUS') return part
+            const wordmark = Object.assign(document.createElement('span'), { className: 'argvus-wordmark', textContent: part })
+            wordmark.translate = false
+            return wordmark
+          }))
           copyButton.disabled = !command
           if (focus) item.focus()
         }
@@ -1767,7 +1774,7 @@ const ccFirst = ccSteps[0].items[0]
           preview.style.setProperty('--theme-foreground', card.style.getPropertyValue('--theme-foreground'))
           preview.style.setProperty('--theme-background', card.style.getPropertyValue('--theme-background'))
           preview.style.setProperty('--theme-text', card.style.getPropertyValue('--theme-text'))
-          previewName.textContent = card.querySelector('.theme-name').textContent
+          previewName.innerHTML = card.querySelector('.theme-name').innerHTML
         }
 
         categoryButtons.forEach((button) => button.addEventListener('click', () => {
@@ -1942,6 +1949,7 @@ const ccFirst = ccSteps[0].items[0]
         const glyphs = '<>/\\|[]{}_=+*#'
         document.querySelectorAll('.section-head h2').forEach((heading) => {
           const text = heading.textContent
+          const markup = heading.innerHTML // mantém o span da wordmark
           let running = false
           heading.addEventListener('mouseenter', () => {
             if (running) return
@@ -1958,7 +1966,7 @@ const ccFirst = ccSteps[0].items[0]
                 requestAnimationFrame(frame)
                 return
               }
-              heading.textContent = text
+              heading.innerHTML = markup
               heading.style.minHeight = ''
               running = false
             }

@@ -87,7 +87,7 @@ const rssHref = lang === 'en' ? `${base}news/feed.xml` : `${base}news/${lang}/fe
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg>
           </button>
           <div class="nav-dropdown-menu" data-nav-dropdown-menu hidden>
-            {aboutLinks.map(({ id, label, icon }) => <a class="nav-dropdown-item" href={link(`${id}/`)} aria-current={page === id ? 'page' : undefined}><i class={icon}></i>{label}</a>)}
+            {aboutLinks.map(({ id, label, icon }) => <a class="nav-dropdown-item" href={link(`${id}/`)} aria-current={page === id ? 'page' : undefined}><i class={icon}></i><span>{label}</span></a>)}
           </div>
         </div>
         <a class="nav-link" href={githubOrgUrl}><i class="fa-brands fa-github"></i>{t.github}</a>

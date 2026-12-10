@@ -50,6 +50,7 @@ export default defineConfig({
         '@fontsource/jetbrains-mono/400.css',
         '@fontsource/jetbrains-mono/600.css',
         './src/styles/custom.css',
+        './src/styles/brand-font.css',
       ],
       favicon: '/favicon.png',
       components: {

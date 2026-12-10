@@ -17,6 +17,7 @@
     "stop": "astro dev stop",
     "check:links": "npx tsx scripts/check-doc-links.ts",
     "test:links": "npx tsx --test scripts/check-doc-links.test.ts",
+    "test:wordmark": "npx tsx --test scripts/brand-wordmark.test.ts",
     "build": "npm run generate && npm run check:links && npm run clean:versions && astro build && node ./scripts/create-sitemap-alias.mjs && npm run clean:versions",
     "preview": "astro preview",
     "astro": "astro"

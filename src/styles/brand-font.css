@@ -1,0 +1,31 @@
+/*
+ * Official ARGVUS typeface. It only draws the letters of the name (A R G V U S),
+ * so apply it to the word itself, never to a whole heading.
+ */
+@font-face {
+  font-family: 'ARGVUS';
+  src: url('../fonts/ARGVUS.woff2') format('woff2');
+  font-display: swap;
+}
+
+/* The span is added to every rendered page by src/lib/brand-wordmark.ts. */
+/* The long selector outranks layout rules written as `.block span`. */
+:root body span.argvus-wordmark {
+  display: inline;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  opacity: 1;
+  line-height: inherit;
+  font-family: 'ARGVUS', sans-serif;
+  /* The glyphs are wider and taller than the text fonts around them. */
+  font-size: 0.9em;
+  font-weight: 400;
+  font-synthesis: none;
+  letter-spacing: 0.02em;
+}

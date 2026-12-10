@@ -1,5 +1,13 @@
 import { defineMiddleware } from 'astro:middleware'
+import wordmarkFont from './fonts/ARGVUS.woff2?inline'
+import { wrapWordmark } from './lib/brand-wordmark'
 import siteConfig from './site-config.json'
+
+// The maintenance page uses a public stylesheet, which cannot reach src/fonts.
+const maintenanceFontCss = `<style>
+      @font-face { font-family: 'ARGVUS'; src: url(${wordmarkFont}) format('woff2'); }
+      .argvus-wordmark { font-family: 'ARGVUS', sans-serif; font-size: 0.9em; }
+    </style>`
 
 const maintenanceHtml = `<!doctype html>
 <html lang="en">
@@ -10,6 +18,7 @@ const maintenanceHtml = `<!doctype html>
     <title>ARGVUS - A modular desktop environment for Wayland and Arch Linux, built on Hyprland.</title>
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="stylesheet" href="/maintenance.css" />
+    ${maintenanceFontCss}
   </head>
   <body>
     <main>
@@ -31,7 +40,19 @@ const maintenanceHtml = `<!doctype html>
 
 const assetPathPattern = /\.(?:css|js|mjs|json|png|jpe?g|webp|gif|svg|ico|txt|xml|woff2?)$/i
 
-export const onRequest = defineMiddleware((context, next) => {
+async function brandPage(response: Response): Promise<Response> {
+  if (!response.headers.get('content-type')?.startsWith('text/html')) return response
+
+  const headers = new Headers(response.headers)
+  headers.delete('content-length')
+  return new Response(wrapWordmark(await response.text()), {
+    status: response.status,
+    statusText: response.statusText,
+    headers,
+  })
+}
+
+export const onRequest = defineMiddleware(async (context, next) => {
   const { pathname } = context.url
 
   if (
@@ -41,7 +62,7 @@ export const onRequest = defineMiddleware((context, next) => {
     !pathname.startsWith('/_image') &&
     !assetPathPattern.test(pathname)
   ) {
-    return new Response(context.request.method === 'HEAD' ? null : maintenanceHtml, {
+    return new Response(context.request.method === 'HEAD' ? null : wrapWordmark(maintenanceHtml), {
       status: 503,
       headers: {
         'content-type': 'text/html; charset=utf-8',
@@ -51,5 +72,5 @@ export const onRequest = defineMiddleware((context, next) => {
     })
   }
 
-  return next()
+  return brandPage(await next())
 })

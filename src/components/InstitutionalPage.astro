@@ -8,6 +8,7 @@ import '@fontsource/ibm-plex-mono/600.css'
 import '@fortawesome/fontawesome-free/css/all.min.css'
 import '../styles/landing.css'
 import '../styles/institutional.css'
+import '../styles/brand-font.css'
 import SiteHeader from './SiteHeader.astro'
 import SiteFooter from './SiteFooter.astro'
 import TeamMember from './TeamMember.astro'
@@ -138,7 +139,7 @@ const groups = [
               <section id={section.id} class={grid ? 'institutional-card' : undefined}>
                 <h2>
                   {grid && <i class={CARD_SECTIONS[section.id]} aria-hidden="true"></i>}
-                  {section.title}
+                  <span>{section.title}</span>
                 </h2>
                 {members(section.id).map((member) => (
                   <TeamMember member={member} bio={content.members[member.id].bio} imageAlt={content.members[member.id].imageAlt} />

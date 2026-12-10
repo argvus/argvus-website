@@ -89,7 +89,7 @@ const wordmarkUrl = `${base}brand/argvus-wordmark.svg`
       <div class="footer-col">
         <h4>{t.resources}</h4>
         <ul>{resourceLinks.map(([label, href]) => (
-          <li><a href={href.startsWith('http') ? href : link(href)}>{label}</a></li>
+          <li><a href={href.startsWith('http') ? href : link(href)}><span>{label}</span></a></li>
         ))}</ul>
       </div>
       <div class="footer-col">
