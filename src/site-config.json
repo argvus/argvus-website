@@ -134,6 +134,12 @@
         "label": "ARGVUS Ferret"
       },
       {
+        "repository": "argvus-connect",
+        "path": "docs",
+        "branch": "main",
+        "label": "ARGVUS Connect"
+      },
+      {
         "repository": "argvus-launcher",
         "path": "docs",
         "branch": "main",

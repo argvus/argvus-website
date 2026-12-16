@@ -466,6 +466,29 @@ export const sidebarConfig = [
             }
           },
           {
+            "slug": "docs/argvus-connect",
+            "label": "ARGVUS Connect",
+            "translations": {
+              "ar": "ARGVUS Connect",
+              "bn-BD": "ARGVUS Connect",
+              "de": "ARGVUS Connect",
+              "es": "ARGVUS Connect",
+              "fr": "ARGVUS Connect",
+              "hi-IN": "ARGVUS Connect",
+              "id-ID": "ARGVUS Connect",
+              "it": "ARGVUS Connect",
+              "ja": "ARGVUS Connect",
+              "ko": "ARGVUS Connect",
+              "pt-BR": "ARGVUS Connect",
+              "pt-PT": "ARGVUS Connect",
+              "ru": "ARGVUS Connect",
+              "tr-TR": "ARGVUS Connect",
+              "ur-PK": "ARGVUS Connect",
+              "vi-VN": "ARGVUS Connect",
+              "zh-CN": "ARGVUS Connect"
+            }
+          },
+          {
             "slug": "docs/argvus-ferret",
             "label": "ARGVUS Ferret",
             "translations": {
@@ -3302,6 +3325,29 @@ export const sidebarConfig = [
           "ur-PK": "اے آئی ایجنٹس",
           "vi-VN": "Tác nhân AI",
           "tr-TR": "Yapay zekâ ajanları"
+        }
+      },
+      {
+        "slug": "docs/argvus-connect",
+        "label": "ARGVUS Connect",
+        "translations": {
+          "ar": "ARGVUS Connect",
+          "bn-BD": "ARGVUS Connect",
+          "de": "ARGVUS Connect",
+          "es": "ARGVUS Connect",
+          "fr": "ARGVUS Connect",
+          "hi-IN": "ARGVUS Connect",
+          "id-ID": "ARGVUS Connect",
+          "it": "ARGVUS Connect",
+          "ja": "ARGVUS Connect",
+          "ko": "ARGVUS Connect",
+          "pt-BR": "ARGVUS Connect",
+          "pt-PT": "ARGVUS Connect",
+          "ru": "ARGVUS Connect",
+          "tr-TR": "ARGVUS Connect",
+          "ur-PK": "ARGVUS Connect",
+          "vi-VN": "ARGVUS Connect",
+          "zh-CN": "ARGVUS Connect"
         }
       },
       {
