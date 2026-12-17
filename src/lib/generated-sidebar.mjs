@@ -512,6 +512,29 @@ export const sidebarConfig = [
             }
           },
           {
+            "slug": "docs/argvus-todo",
+            "label": "ARGVUS TODO",
+            "translations": {
+              "ar": "ARGVUS TODO",
+              "bn-BD": "ARGVUS TODO",
+              "de": "ARGVUS TODO",
+              "es": "ARGVUS TODO",
+              "fr": "ARGVUS TODO",
+              "hi-IN": "ARGVUS TODO",
+              "id-ID": "ARGVUS TODO",
+              "it": "ARGVUS TODO",
+              "ja": "ARGVUS TODO",
+              "ko": "ARGVUS TODO",
+              "pt-BR": "ARGVUS TODO",
+              "pt-PT": "ARGVUS TODO",
+              "ru": "ARGVUS TODO",
+              "tr-TR": "ARGVUS TODO",
+              "ur-PK": "ARGVUS TODO",
+              "vi-VN": "ARGVUS TODO",
+              "zh-CN": "ARGVUS TODO"
+            }
+          },
+          {
             "slug": "docs/argvus-launcher",
             "label": "Application launcher",
             "translations": {
@@ -3371,6 +3394,29 @@ export const sidebarConfig = [
           "ur-PK": "ARGVUS Ferret",
           "vi-VN": "ARGVUS Ferret",
           "zh-CN": "ARGVUS Ferret"
+        }
+      },
+      {
+        "slug": "docs/argvus-todo",
+        "label": "ARGVUS TODO",
+        "translations": {
+          "ar": "ARGVUS TODO",
+          "bn-BD": "ARGVUS TODO",
+          "de": "ARGVUS TODO",
+          "es": "ARGVUS TODO",
+          "fr": "ARGVUS TODO",
+          "hi-IN": "ARGVUS TODO",
+          "id-ID": "ARGVUS TODO",
+          "it": "ARGVUS TODO",
+          "ja": "ARGVUS TODO",
+          "ko": "ARGVUS TODO",
+          "pt-BR": "ARGVUS TODO",
+          "pt-PT": "ARGVUS TODO",
+          "ru": "ARGVUS TODO",
+          "tr-TR": "ARGVUS TODO",
+          "ur-PK": "ARGVUS TODO",
+          "vi-VN": "ARGVUS TODO",
+          "zh-CN": "ARGVUS TODO"
         }
       },
       {

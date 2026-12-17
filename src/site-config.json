@@ -140,6 +140,12 @@
         "label": "ARGVUS Connect"
       },
       {
+        "repository": "argvus-todo",
+        "path": "docs",
+        "branch": "main",
+        "label": "ARGVUS TODO"
+      },
+      {
         "repository": "argvus-launcher",
         "path": "docs",
         "branch": "main",
