@@ -146,6 +146,12 @@
         "label": "ARGVUS TODO"
       },
       {
+        "repository": "argvus-backup",
+        "path": "docs",
+        "branch": "main",
+        "label": "ARGVUS Backup"
+      },
+      {
         "repository": "argvus-launcher",
         "path": "docs",
         "branch": "main",

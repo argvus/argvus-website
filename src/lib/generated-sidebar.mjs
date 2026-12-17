@@ -535,6 +535,29 @@ export const sidebarConfig = [
             }
           },
           {
+            "slug": "docs/argvus-backup",
+            "label": "ARGVUS Backup",
+            "translations": {
+              "ar": "ARGVUS Backup",
+              "bn-BD": "ARGVUS Backup",
+              "de": "ARGVUS Backup",
+              "es": "ARGVUS Backup",
+              "fr": "ARGVUS Backup",
+              "hi-IN": "ARGVUS Backup",
+              "id-ID": "ARGVUS Backup",
+              "it": "ARGVUS Backup",
+              "ja": "ARGVUS Backup",
+              "ko": "ARGVUS Backup",
+              "pt-BR": "ARGVUS Backup",
+              "pt-PT": "ARGVUS Backup",
+              "ru": "ARGVUS Backup",
+              "tr-TR": "ARGVUS Backup",
+              "ur-PK": "ARGVUS Backup",
+              "vi-VN": "ARGVUS Backup",
+              "zh-CN": "ARGVUS Backup"
+            }
+          },
+          {
             "slug": "docs/argvus-launcher",
             "label": "Application launcher",
             "translations": {
@@ -3417,6 +3440,29 @@ export const sidebarConfig = [
           "ur-PK": "ARGVUS TODO",
           "vi-VN": "ARGVUS TODO",
           "zh-CN": "ARGVUS TODO"
+        }
+      },
+      {
+        "slug": "docs/argvus-backup",
+        "label": "ARGVUS Backup",
+        "translations": {
+          "ar": "ARGVUS Backup",
+          "bn-BD": "ARGVUS Backup",
+          "de": "ARGVUS Backup",
+          "es": "ARGVUS Backup",
+          "fr": "ARGVUS Backup",
+          "hi-IN": "ARGVUS Backup",
+          "id-ID": "ARGVUS Backup",
+          "it": "ARGVUS Backup",
+          "ja": "ARGVUS Backup",
+          "ko": "ARGVUS Backup",
+          "pt-BR": "ARGVUS Backup",
+          "pt-PT": "ARGVUS Backup",
+          "ru": "ARGVUS Backup",
+          "tr-TR": "ARGVUS Backup",
+          "ur-PK": "ARGVUS Backup",
+          "vi-VN": "ARGVUS Backup",
+          "zh-CN": "ARGVUS Backup"
         }
       },
       {
