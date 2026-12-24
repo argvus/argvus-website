@@ -1,0 +1,290 @@
+{
+  "en": {
+    "title": "Your files.", "accent": "Safe and recoverable.",
+    "lead": "Choose what to protect, where to keep it and how often. ARGVUS Backup uses restic to encrypt and deduplicate your backups, and brings everything back when you need it.",
+    "features": [
+      { "title": "Encrypted by default", "text": "restic encrypts every backup and stores repeated data only once. The password stays in your system keyring." },
+      { "title": "Ready-made profiles", "text": "Five built-in profiles cover your home folder, documents, settings, projects and keys. Create your own too." },
+      { "title": "Your choice of destination", "text": "Save to a local folder, an external disk or a server over SFTP." },
+      { "title": "Runs on schedule", "text": "systemd timers run your backups and catch up on missed ones at the next start." },
+      { "title": "Warns you when it matters", "text": "Get a desktop notification when a backup fails, is incomplete or is overdue." },
+      { "title": "Careful restore", "text": "Browse your backups and restore to a new folder by default. Replacing the originals always asks first." }
+    ],
+    "commandsTitle": "Window, terminal or command line",
+    "commands": ["Open ARGVUS Backup", "Start a backup from the quick overlay", "Back up your home folder now", "See the last backup and the next run"],
+    "note": "An independent project: it works with or without the ARGVUS desktop.",
+    "cta": "Explore ARGVUS Backup"
+  },
+  "pt-br": {
+    "title": "Seus arquivos.", "accent": "Seguros e recuperáveis.",
+    "lead": "Escolha o que proteger, onde guardar e com que frequência. O ARGVUS Backup usa o restic para criptografar e deduplicar seus backups, e traz tudo de volta quando você precisar.",
+    "features": [
+      { "title": "Criptografado por padrão", "text": "O restic criptografa cada backup e guarda dados repetidos uma única vez. A senha fica no chaveiro do sistema." },
+      { "title": "Perfis prontos", "text": "Cinco perfis já incluídos cobrem pasta pessoal, documentos, configurações, projetos e chaves. Crie também os seus." },
+      { "title": "Você escolhe o destino", "text": "Salve em uma pasta local, em um disco externo ou em um servidor via SFTP." },
+      { "title": "No horário marcado", "text": "Timers do systemd executam seus backups e recuperam os que foram perdidos na próxima inicialização." },
+      { "title": "Avisa quando importa", "text": "Receba uma notificação no desktop quando um backup falhar, ficar incompleto ou atrasar." },
+      { "title": "Restauração cuidadosa", "text": "Navegue pelos backups e restaure em uma pasta nova por padrão. Substituir os originais sempre pede confirmação." }
+    ],
+    "commandsTitle": "Janela, terminal ou linha de comando",
+    "commands": ["Abra o ARGVUS Backup", "Inicie um backup pelo painel rápido", "Faça backup da pasta pessoal agora", "Veja o último backup e a próxima execução"],
+    "note": "Um projeto independente: funciona com ou sem o desktop ARGVUS.",
+    "cta": "Conheça o ARGVUS Backup"
+  },
+  "pt-pt": {
+    "title": "Os seus ficheiros.", "accent": "Seguros e recuperáveis.",
+    "lead": "Escolha o que proteger, onde guardar e com que frequência. O ARGVUS Backup usa o restic para cifrar e desduplicar as suas cópias de segurança, e recupera tudo quando precisar.",
+    "features": [
+      { "title": "Cifrado por predefinição", "text": "O restic cifra cada cópia e guarda os dados repetidos uma única vez. A palavra-passe fica no porta-chaves do sistema." },
+      { "title": "Perfis prontos a usar", "text": "Cinco perfis incluídos abrangem pasta pessoal, documentos, definições, projetos e chaves. Crie também os seus." },
+      { "title": "O destino é consigo", "text": "Guarde numa pasta local, num disco externo ou num servidor por SFTP." },
+      { "title": "À hora marcada", "text": "Os temporizadores do systemd executam as cópias e recuperam as que falharam a hora no arranque seguinte." },
+      { "title": "Avisa quando importa", "text": "Receba uma notificação no ambiente de trabalho quando uma cópia falhar, ficar incompleta ou se atrasar." },
+      { "title": "Restauro cuidadoso", "text": "Explore as cópias e restaure para uma pasta nova por predefinição. Substituir os originais pede sempre confirmação." }
+    ],
+    "commandsTitle": "Janela, terminal ou linha de comandos",
+    "commands": ["Abra o ARGVUS Backup", "Inicie uma cópia no painel rápido", "Copie agora a sua pasta pessoal", "Veja a última cópia e a próxima execução"],
+    "note": "Um projeto independente: funciona com ou sem o ambiente de trabalho ARGVUS.",
+    "cta": "Conheça o ARGVUS Backup"
+  },
+  "es": {
+    "title": "Sus archivos.", "accent": "Seguros y recuperables.",
+    "lead": "Elija qué proteger, dónde guardarlo y con qué frecuencia. ARGVUS Backup usa restic para cifrar y deduplicar sus copias de seguridad, y lo recupera todo cuando lo necesite.",
+    "features": [
+      { "title": "Cifrado de forma predeterminada", "text": "restic cifra cada copia y guarda los datos repetidos una sola vez. La contraseña permanece en el llavero del sistema." },
+      { "title": "Perfiles listos para usar", "text": "Cinco perfiles incluidos cubren carpeta personal, documentos, ajustes, proyectos y claves. Cree también los suyos." },
+      { "title": "Usted elige el destino", "text": "Guarde en una carpeta local, un disco externo o un servidor por SFTP." },
+      { "title": "A la hora programada", "text": "Los temporizadores de systemd ejecutan las copias y recuperan las perdidas en el siguiente inicio." },
+      { "title": "Avisa cuando importa", "text": "Reciba una notificación en el escritorio si una copia falla, queda incompleta o se retrasa." },
+      { "title": "Restauración cuidadosa", "text": "Explore las copias y restaure en una carpeta nueva de forma predeterminada. Reemplazar los originales siempre pide confirmación." }
+    ],
+    "commandsTitle": "Ventana, terminal o línea de comandos",
+    "commands": ["Abra ARGVUS Backup", "Inicie una copia desde el panel rápido", "Copie ahora su carpeta personal", "Vea la última copia y la próxima ejecución"],
+    "note": "Un proyecto independiente: funciona con o sin el escritorio ARGVUS.",
+    "cta": "Conozca ARGVUS Backup"
+  },
+  "fr": {
+    "title": "Vos fichiers.", "accent": "Protégés et récupérables.",
+    "lead": "Choisissez quoi protéger, où le conserver et à quelle fréquence. ARGVUS Backup utilise restic pour chiffrer et dédupliquer vos sauvegardes, et restaure tout quand vous en avez besoin.",
+    "features": [
+      { "title": "Chiffré par défaut", "text": "restic chiffre chaque sauvegarde et ne stocke qu’une fois les données répétées. Le mot de passe reste dans le trousseau du système." },
+      { "title": "Profils prêts à l’emploi", "text": "Cinq profils inclus couvrent dossier personnel, documents, paramètres, projets et clés. Créez aussi les vôtres." },
+      { "title": "La destination de votre choix", "text": "Enregistrez dans un dossier local, sur un disque externe ou sur un serveur via SFTP." },
+      { "title": "À l’heure prévue", "text": "Les minuteurs systemd lancent vos sauvegardes et rattrapent celles manquées au démarrage suivant." },
+      { "title": "Vous prévient au bon moment", "text": "Recevez une notification sur le bureau si une sauvegarde échoue, est incomplète ou en retard." },
+      { "title": "Restauration prudente", "text": "Parcourez vos sauvegardes et restaurez par défaut dans un nouveau dossier. Le remplacement des originaux demande toujours confirmation." }
+    ],
+    "commandsTitle": "Fenêtre, terminal ou ligne de commande",
+    "commands": ["Ouvrir ARGVUS Backup", "Lancer une sauvegarde depuis le panneau rapide", "Sauvegarder maintenant votre dossier personnel", "Voir la dernière sauvegarde et la prochaine exécution"],
+    "note": "Un projet indépendant : il fonctionne avec ou sans le bureau ARGVUS.",
+    "cta": "Découvrir ARGVUS Backup"
+  },
+  "it": {
+    "title": "I tuoi file.", "accent": "Al sicuro e recuperabili.",
+    "lead": "Scegli cosa proteggere, dove conservarlo e con quale frequenza. ARGVUS Backup usa restic per cifrare e deduplicare i backup, e recupera tutto quando ti serve.",
+    "features": [
+      { "title": "Cifrato per impostazione predefinita", "text": "restic cifra ogni backup e salva i dati ripetuti una sola volta. La password resta nel portachiavi di sistema." },
+      { "title": "Profili pronti all’uso", "text": "Cinque profili inclusi coprono cartella home, documenti, impostazioni, progetti e chiavi. Puoi anche crearne di tuoi." },
+      { "title": "Scegli tu la destinazione", "text": "Salva in una cartella locale, su un disco esterno o su un server tramite SFTP." },
+      { "title": "All’ora prevista", "text": "I timer di systemd eseguono i backup e recuperano quelli mancati all’avvio successivo." },
+      { "title": "Ti avvisa quando conta", "text": "Ricevi una notifica sul desktop se un backup non riesce, è incompleto o è in ritardo." },
+      { "title": "Ripristino prudente", "text": "Sfoglia i backup e ripristina in una nuova cartella per impostazione predefinita. Sostituire gli originali richiede sempre conferma." }
+    ],
+    "commandsTitle": "Finestra, terminale o riga di comando",
+    "commands": ["Apri ARGVUS Backup", "Avvia un backup dal pannello rapido", "Esegui ora il backup della cartella home", "Vedi l’ultimo backup e la prossima esecuzione"],
+    "note": "Un progetto indipendente: funziona con o senza il desktop ARGVUS.",
+    "cta": "Scopri ARGVUS Backup"
+  },
+  "de": {
+    "title": "Ihre Dateien.", "accent": "Sicher und wiederherstellbar.",
+    "lead": "Legen Sie fest, was gesichert wird, wohin und wie oft. ARGVUS Backup verschlüsselt und dedupliziert Ihre Sicherungen mit restic und stellt alles wieder her, wenn Sie es brauchen.",
+    "features": [
+      { "title": "Standardmäßig verschlüsselt", "text": "restic verschlüsselt jede Sicherung und speichert doppelte Daten nur einmal. Das Passwort bleibt im Schlüsselbund des Systems." },
+      { "title": "Fertige Profile", "text": "Fünf enthaltene Profile decken Home-Ordner, Dokumente, Einstellungen, Projekte und Schlüssel ab. Eigene Profile sind auch möglich." },
+      { "title": "Das Ziel bestimmen Sie", "text": "Sichern Sie in einen lokalen Ordner, auf eine externe Festplatte oder per SFTP auf einen Server." },
+      { "title": "Läuft nach Zeitplan", "text": "systemd-Timer starten Ihre Sicherungen und holen verpasste beim nächsten Start nach." },
+      { "title": "Meldet sich, wenn es zählt", "text": "Sie erhalten eine Desktop-Benachrichtigung, wenn eine Sicherung fehlschlägt, unvollständig oder überfällig ist." },
+      { "title": "Vorsichtig wiederherstellen", "text": "Durchsuchen Sie Ihre Sicherungen und stellen Sie standardmäßig in einen neuen Ordner wieder her. Vor dem Ersetzen der Originale wird immer gefragt." }
+    ],
+    "commandsTitle": "Fenster, Terminal oder Befehlszeile",
+    "commands": ["ARGVUS Backup öffnen", "Eine Sicherung im Schnellfenster starten", "Den Home-Ordner jetzt sichern", "Letzte Sicherung und nächsten Lauf anzeigen"],
+    "note": "Ein unabhängiges Projekt: Es funktioniert mit und ohne ARGVUS-Desktop.",
+    "cta": "ARGVUS Backup entdecken"
+  },
+  "zh": {
+    "title": "您的文件。", "accent": "安全，随时可恢复。",
+    "lead": "选择要保护的内容、保存位置和备份频率。ARGVUS Backup 使用 restic 对备份进行加密和去重，并在您需要时恢复一切。",
+    "features": [
+      { "title": "默认加密", "text": "restic 会加密每一份备份，重复数据只存储一次。密码保存在系统密钥环中。" },
+      { "title": "现成的配置文件", "text": "五个内置配置文件涵盖主目录、文档、设置、项目和密钥。您也可以创建自己的配置文件。" },
+      { "title": "目标位置由您决定", "text": "可保存到本地文件夹、外部磁盘，或通过 SFTP 保存到服务器。" },
+      { "title": "按计划运行", "text": "systemd 定时器会执行备份，并在下次启动时补做错过的备份。" },
+      { "title": "关键时刻提醒您", "text": "备份失败、不完整或逾期时，您会收到桌面通知。" },
+      { "title": "谨慎还原", "text": "浏览备份，默认还原到新文件夹。替换原始文件前始终会先询问。" }
+    ],
+    "commandsTitle": "窗口、终端或命令行",
+    "commands": ["打开 ARGVUS Backup", "从快捷面板开始备份", "立即备份主目录", "查看上次备份和下次运行时间"],
+    "note": "独立项目：无论是否使用 ARGVUS 桌面都能运行。",
+    "cta": "了解 ARGVUS Backup"
+  },
+  "ja": {
+    "title": "大切なファイルを。", "accent": "安全に、いつでも復元。",
+    "lead": "何を守り、どこに保存し、どのくらいの頻度で実行するかを選べます。ARGVUS Backup は restic でバックアップを暗号化・重複排除し、必要なときに復元します。",
+    "features": [
+      { "title": "標準で暗号化", "text": "restic がすべてのバックアップを暗号化し、重複データは一度だけ保存します。パスワードはシステムのキーリングに保管されます。" },
+      { "title": "すぐ使えるプロファイル", "text": "5 つの内蔵プロファイルがホームフォルダー、ドキュメント、設定、プロジェクト、鍵をカバー。独自のプロファイルも作成できます。" },
+      { "title": "保存先は自由に", "text": "ローカルフォルダー、外付けディスク、SFTP 経由のサーバーに保存できます。" },
+      { "title": "スケジュールで実行", "text": "systemd タイマーがバックアップを実行し、逃した分は次回の起動時に実行します。" },
+      { "title": "大事なときに通知", "text": "バックアップの失敗、不完全、遅延をデスクトップ通知でお知らせします。" },
+      { "title": "慎重な復元", "text": "バックアップを閲覧し、標準では新しいフォルダーに復元します。元のファイルを置き換える前に必ず確認します。" }
+    ],
+    "commandsTitle": "ウィンドウ、ターミナル、コマンドライン",
+    "commands": ["ARGVUS Backup を開く", "クイックパネルからバックアップを開始", "ホームフォルダーを今すぐバックアップ", "前回のバックアップと次回の実行を確認"],
+    "note": "独立したプロジェクトです。ARGVUS デスクトップがなくても動作します。",
+    "cta": "ARGVUS Backup を詳しく見る"
+  },
+  "ko": {
+    "title": "소중한 파일을.", "accent": "안전하게, 언제든 복원.",
+    "lead": "무엇을 보호하고, 어디에 보관하고, 얼마나 자주 실행할지 선택하세요. ARGVUS Backup은 restic으로 백업을 암호화하고 중복을 제거하며, 필요할 때 모두 복원합니다.",
+    "features": [
+      { "title": "기본 암호화", "text": "restic이 모든 백업을 암호화하고 반복되는 데이터는 한 번만 저장합니다. 비밀번호는 시스템 키링에 보관됩니다." },
+      { "title": "준비된 프로필", "text": "다섯 가지 기본 프로필이 홈 폴더, 문서, 설정, 프로젝트, 키를 다룹니다. 직접 만들 수도 있습니다." },
+      { "title": "원하는 백업 대상", "text": "로컬 폴더, 외장 디스크 또는 SFTP 서버에 저장하세요." },
+      { "title": "예약된 시간에 실행", "text": "systemd 타이머가 백업을 실행하고, 놓친 백업은 다음 시작 때 실행합니다." },
+      { "title": "중요할 때 알림", "text": "백업이 실패하거나 불완전하거나 지연되면 데스크톱 알림을 받습니다." },
+      { "title": "신중한 복원", "text": "백업을 탐색하고 기본적으로 새 폴더에 복원합니다. 원본을 바꾸기 전에는 항상 먼저 묻습니다." }
+    ],
+    "commandsTitle": "창, 터미널 또는 명령줄",
+    "commands": ["ARGVUS Backup 열기", "빠른 패널에서 백업 시작", "지금 홈 폴더 백업", "마지막 백업과 다음 실행 확인"],
+    "note": "독립 프로젝트입니다. ARGVUS 데스크톱이 있든 없든 작동합니다.",
+    "cta": "ARGVUS Backup 살펴보기"
+  },
+  "ru": {
+    "title": "Ваши файлы.", "accent": "Защищены и восстановимы.",
+    "lead": "Выберите, что защищать, где хранить и как часто копировать. ARGVUS Backup шифрует и дедуплицирует резервные копии с помощью restic и вернёт всё, когда понадобится.",
+    "features": [
+      { "title": "Шифрование по умолчанию", "text": "restic шифрует каждую копию и хранит повторяющиеся данные только один раз. Пароль остаётся в системной связке ключей." },
+      { "title": "Готовые профили", "text": "Пять встроенных профилей охватывают домашнюю папку, документы, настройки, проекты и ключи. Можно создать и свои." },
+      { "title": "Место выбираете вы", "text": "Сохраняйте в локальную папку, на внешний диск или на сервер по SFTP." },
+      { "title": "По расписанию", "text": "Таймеры systemd запускают копирование и навёрстывают пропущенное при следующем запуске." },
+      { "title": "Предупредит, когда важно", "text": "Вы получите уведомление, если копирование не удалось, выполнено не полностью или просрочено." },
+      { "title": "Бережное восстановление", "text": "Просматривайте копии и восстанавливайте по умолчанию в новую папку. Перед заменой оригиналов всегда запрашивается подтверждение." }
+    ],
+    "commandsTitle": "Окно, терминал или командная строка",
+    "commands": ["Открыть ARGVUS Backup", "Начать копирование из быстрой панели", "Скопировать домашнюю папку сейчас", "Узнать о последней копии и следующем запуске"],
+    "note": "Независимый проект: работает и с рабочим столом ARGVUS, и без него.",
+    "cta": "Подробнее об ARGVUS Backup"
+  },
+  "hi": {
+    "title": "आपकी फ़ाइलें।", "accent": "सुरक्षित और पुनर्प्राप्त करने योग्य।",
+    "lead": "चुनें कि क्या सुरक्षित रखना है, कहाँ रखना है और कितनी बार। ARGVUS Backup, restic से आपके बैकअप को एन्क्रिप्ट और डीडुप्लिकेट करता है, और ज़रूरत पड़ने पर सब कुछ वापस लाता है।",
+    "features": [
+      { "title": "डिफ़ॉल्ट रूप से एन्क्रिप्टेड", "text": "restic हर बैकअप को एन्क्रिप्ट करता है और दोहराया गया डेटा केवल एक बार सहेजता है। पासवर्ड सिस्टम कीरिंग में रहता है।" },
+      { "title": "तैयार प्रोफ़ाइल", "text": "पाँच अंतर्निहित प्रोफ़ाइल होम फ़ोल्डर, दस्तावेज़, सेटिंग्स, प्रोजेक्ट और कुंजियों को कवर करती हैं। अपनी प्रोफ़ाइल भी बनाएँ।" },
+      { "title": "गंतव्य आपकी पसंद का", "text": "स्थानीय फ़ोल्डर, बाहरी डिस्क या SFTP के ज़रिए सर्वर पर सहेजें।" },
+      { "title": "तय समय पर", "text": "systemd टाइमर आपके बैकअप चलाते हैं और छूटे हुए बैकअप अगली शुरुआत पर पूरे करते हैं।" },
+      { "title": "ज़रूरी समय पर सूचना", "text": "बैकअप विफल, अधूरा या विलंबित होने पर डेस्कटॉप सूचना पाएँ।" },
+      { "title": "सावधानी से पुनर्स्थापना", "text": "बैकअप देखें और डिफ़ॉल्ट रूप से नए फ़ोल्डर में पुनर्स्थापित करें। मूल फ़ाइलें बदलने से पहले हमेशा पूछा जाता है।" }
+    ],
+    "commandsTitle": "विंडो, टर्मिनल या कमांड लाइन",
+    "commands": ["ARGVUS Backup खोलें", "त्वरित पैनल से बैकअप शुरू करें", "होम फ़ोल्डर का अभी बैकअप लें", "पिछला बैकअप और अगला रन देखें"],
+    "note": "एक स्वतंत्र प्रोजेक्ट: ARGVUS डेस्कटॉप के साथ या उसके बिना काम करता है।",
+    "cta": "ARGVUS Backup के बारे में जानें"
+  },
+  "ar": {
+    "title": "ملفاتك.", "accent": "آمنة وقابلة للاستعادة.",
+    "lead": "اختر ما تريد حمايته وأين تحفظه وكم مرة. يستخدم ARGVUS Backup أداة restic لتشفير نسخك الاحتياطية وإزالة التكرار منها، ويعيد كل شيء عندما تحتاج إليه.",
+    "features": [
+      { "title": "مشفّر افتراضيًا", "text": "يشفّر restic كل نسخة احتياطية ويخزّن البيانات المكررة مرة واحدة فقط. تبقى كلمة المرور في حلقة مفاتيح النظام." },
+      { "title": "ملفات شخصية جاهزة", "text": "خمسة ملفات شخصية مدمجة تغطي مجلد المنزل والمستندات والإعدادات والمشاريع والمفاتيح. ويمكنك إنشاء ملفاتك الخاصة." },
+      { "title": "الوجهة من اختيارك", "text": "احفظ في مجلد محلي أو قرص خارجي أو خادم عبر SFTP." },
+      { "title": "في الموعد المحدد", "text": "تشغّل مؤقتات systemd نسخك الاحتياطية وتعوّض ما فات منها عند بدء التشغيل التالي." },
+      { "title": "ينبّهك عند الحاجة", "text": "تلقَّ إشعارًا على سطح المكتب عند فشل نسخة احتياطية أو عدم اكتمالها أو تأخرها." },
+      { "title": "استعادة حذرة", "text": "تصفّح نسخك الاحتياطية واستعدها افتراضيًا في مجلد جديد. يُطلب تأكيدك دائمًا قبل استبدال الملفات الأصلية." }
+    ],
+    "commandsTitle": "نافذة أو طرفية أو سطر أوامر",
+    "commands": ["افتح ARGVUS Backup", "ابدأ نسخة احتياطية من اللوحة السريعة", "انسخ مجلد المنزل احتياطيًا الآن", "اعرض آخر نسخة احتياطية والتشغيل التالي"],
+    "note": "مشروع مستقل: يعمل مع سطح مكتب ARGVUS أو من دونه.",
+    "cta": "تعرّف على ARGVUS Backup"
+  },
+  "bn": {
+    "title": "আপনার ফাইল।", "accent": "নিরাপদ ও পুনরুদ্ধারযোগ্য।",
+    "lead": "কী সুরক্ষিত রাখবেন, কোথায় রাখবেন এবং কত ঘন ঘন, তা বেছে নিন। ARGVUS Backup restic দিয়ে আপনার ব্যাকআপ এনক্রিপ্ট ও ডিডুপ্লিকেট করে, আর প্রয়োজনে সবকিছু ফিরিয়ে আনে।",
+    "features": [
+      { "title": "ডিফল্টভাবে এনক্রিপ্টেড", "text": "restic প্রতিটি ব্যাকআপ এনক্রিপ্ট করে এবং পুনরাবৃত্ত ডেটা একবারই সংরক্ষণ করে। পাসওয়ার্ড সিস্টেমের কিরিংয়ে থাকে।" },
+      { "title": "তৈরি প্রোফাইল", "text": "পাঁচটি বিল্ট-ইন প্রোফাইলে আছে হোম ফোল্ডার, ডকুমেন্ট, সেটিংস, প্রকল্প ও কী। নিজের প্রোফাইলও তৈরি করুন।" },
+      { "title": "গন্তব্য আপনার পছন্দের", "text": "লোকাল ফোল্ডার, এক্সটার্নাল ডিস্ক বা SFTP-এর মাধ্যমে সার্ভারে সংরক্ষণ করুন।" },
+      { "title": "নির্ধারিত সময়ে চলে", "text": "systemd টাইমার আপনার ব্যাকআপ চালায় এবং বাদ পড়া ব্যাকআপ পরের বার চালু হলে সম্পন্ন করে।" },
+      { "title": "প্রয়োজনের সময় জানায়", "text": "ব্যাকআপ ব্যর্থ, অসম্পূর্ণ বা বিলম্বিত হলে ডেস্কটপ বিজ্ঞপ্তি পান।" },
+      { "title": "সতর্ক পুনরুদ্ধার", "text": "ব্যাকআপ ঘুরে দেখুন এবং ডিফল্টভাবে নতুন ফোল্ডারে পুনরুদ্ধার করুন। মূল ফাইল প্রতিস্থাপনের আগে সবসময় জিজ্ঞাসা করা হয়।" }
+    ],
+    "commandsTitle": "উইন্ডো, টার্মিনাল বা কমান্ড লাইন",
+    "commands": ["ARGVUS Backup খুলুন", "দ্রুত প্যানেল থেকে ব্যাকআপ শুরু করুন", "এখনই হোম ফোল্ডারের ব্যাকআপ নিন", "শেষ ব্যাকআপ ও পরবর্তী রান দেখুন"],
+    "note": "একটি স্বাধীন প্রকল্প: ARGVUS ডেস্কটপ থাকুক বা না থাকুক, এটি কাজ করে।",
+    "cta": "ARGVUS Backup সম্পর্কে জানুন"
+  },
+  "id": {
+    "title": "Berkas Anda.", "accent": "Aman dan dapat dipulihkan.",
+    "lead": "Pilih apa yang dilindungi, di mana disimpan, dan seberapa sering. ARGVUS Backup memakai restic untuk mengenkripsi dan mendeduplikasi cadangan Anda, lalu memulihkan semuanya saat dibutuhkan.",
+    "features": [
+      { "title": "Terenkripsi secara bawaan", "text": "restic mengenkripsi setiap cadangan dan menyimpan data berulang hanya sekali. Kata sandi tetap berada di keyring sistem." },
+      { "title": "Profil siap pakai", "text": "Lima profil bawaan mencakup folder home, dokumen, pengaturan, proyek, dan kunci. Anda juga bisa membuat sendiri." },
+      { "title": "Tujuan pilihan Anda", "text": "Simpan ke folder lokal, disk eksternal, atau server melalui SFTP." },
+      { "title": "Berjalan sesuai jadwal", "text": "Timer systemd menjalankan cadangan dan menyusulkan yang terlewat pada saat mulai berikutnya." },
+      { "title": "Memberi tahu saat penting", "text": "Dapatkan notifikasi desktop saat pencadangan gagal, tidak lengkap, atau terlambat." },
+      { "title": "Pemulihan yang hati-hati", "text": "Jelajahi cadangan dan pulihkan ke folder baru secara bawaan. Penggantian berkas asli selalu meminta konfirmasi." }
+    ],
+    "commandsTitle": "Jendela, terminal, atau baris perintah",
+    "commands": ["Buka ARGVUS Backup", "Mulai pencadangan dari panel cepat", "Cadangkan folder home sekarang", "Lihat cadangan terakhir dan jadwal berikutnya"],
+    "note": "Proyek independen: berfungsi dengan atau tanpa desktop ARGVUS.",
+    "cta": "Jelajahi ARGVUS Backup"
+  },
+  "ur": {
+    "title": "آپ کی فائلیں۔", "accent": "محفوظ اور قابلِ بحالی۔",
+    "lead": "منتخب کریں کہ کیا محفوظ رکھنا ہے، کہاں رکھنا ہے اور کتنی بار۔ ARGVUS Backup آپ کے بیک اپ کو restic سے انکرپٹ اور ڈی ڈپلیکیٹ کرتا ہے، اور ضرورت پڑنے پر سب کچھ واپس لاتا ہے۔",
+    "features": [
+      { "title": "ڈیفالٹ طور پر انکرپٹڈ", "text": "restic ہر بیک اپ کو انکرپٹ کرتا ہے اور دہرایا گیا ڈیٹا صرف ایک بار محفوظ کرتا ہے۔ پاس ورڈ سسٹم کی رِنگ میں رہتا ہے۔" },
+      { "title": "تیار پروفائلز", "text": "پانچ شامل پروفائلز ہوم فولڈر، دستاویزات، ترتیبات، پروجیکٹس اور کلیدوں کا احاطہ کرتے ہیں۔ اپنے پروفائل بھی بنائیں۔" },
+      { "title": "منزل آپ کی پسند کی", "text": "مقامی فولڈر، بیرونی ڈسک یا SFTP کے ذریعے سرور پر محفوظ کریں۔" },
+      { "title": "مقررہ وقت پر", "text": "systemd ٹائمر آپ کے بیک اپ چلاتے ہیں اور چھوٹے ہوئے بیک اپ اگلی بار آغاز پر مکمل کرتے ہیں۔" },
+      { "title": "ضرورت کے وقت اطلاع", "text": "بیک اپ ناکام، نامکمل یا تاخیر کا شکار ہو تو ڈیسک ٹاپ پر اطلاع پائیں۔" },
+      { "title": "محتاط بحالی", "text": "بیک اپ دیکھیں اور ڈیفالٹ طور پر نئے فولڈر میں بحال کریں۔ اصل فائلیں بدلنے سے پہلے ہمیشہ پوچھا جاتا ہے۔" }
+    ],
+    "commandsTitle": "ونڈو، ٹرمینل یا کمانڈ لائن",
+    "commands": ["ARGVUS Backup کھولیں", "فوری پینل سے بیک اپ شروع کریں", "ہوم فولڈر کا ابھی بیک اپ لیں", "آخری بیک اپ اور اگلا رن دیکھیں"],
+    "note": "ایک آزاد پروجیکٹ: ARGVUS ڈیسک ٹاپ کے ساتھ یا اس کے بغیر کام کرتا ہے۔",
+    "cta": "ARGVUS Backup کے بارے میں جانیں"
+  },
+  "vi": {
+    "title": "Tệp của bạn.", "accent": "An toàn và luôn khôi phục được.",
+    "lead": "Chọn nội dung cần bảo vệ, nơi lưu và tần suất. ARGVUS Backup dùng restic để mã hóa và khử trùng lặp các bản sao lưu, rồi khôi phục mọi thứ khi bạn cần.",
+    "features": [
+      { "title": "Mã hóa theo mặc định", "text": "restic mã hóa mọi bản sao lưu và chỉ lưu dữ liệu lặp lại một lần. Mật khẩu nằm trong kho khóa của hệ thống." },
+      { "title": "Hồ sơ có sẵn", "text": "Năm hồ sơ tích hợp bao gồm thư mục home, tài liệu, cài đặt, dự án và khóa. Bạn cũng có thể tự tạo hồ sơ." },
+      { "title": "Đích lưu do bạn chọn", "text": "Lưu vào thư mục cục bộ, ổ đĩa ngoài hoặc máy chủ qua SFTP." },
+      { "title": "Chạy theo lịch", "text": "Bộ hẹn giờ systemd chạy các lần sao lưu và chạy bù những lần bị lỡ ở lần khởi động kế tiếp." },
+      { "title": "Báo khi cần thiết", "text": "Nhận thông báo trên màn hình khi sao lưu thất bại, chưa hoàn chỉnh hoặc quá hạn." },
+      { "title": "Khôi phục cẩn thận", "text": "Duyệt các bản sao lưu và mặc định khôi phục vào thư mục mới. Luôn hỏi trước khi thay thế tệp gốc." }
+    ],
+    "commandsTitle": "Cửa sổ, terminal hoặc dòng lệnh",
+    "commands": ["Mở ARGVUS Backup", "Bắt đầu sao lưu từ bảng nhanh", "Sao lưu thư mục home ngay", "Xem lần sao lưu gần nhất và lần chạy kế tiếp"],
+    "note": "Một dự án độc lập: hoạt động dù có hay không có desktop ARGVUS.",
+    "cta": "Khám phá ARGVUS Backup"
+  },
+  "tr": {
+    "title": "Dosyalarınız.", "accent": "Güvende ve geri yüklenebilir.",
+    "lead": "Neyi koruyacağınızı, nerede saklayacağınızı ve ne sıklıkta yedekleyeceğinizi seçin. ARGVUS Backup, yedeklerinizi restic ile şifreler ve tekilleştirir; ihtiyaç duyduğunuzda her şeyi geri getirir.",
+    "features": [
+      { "title": "Varsayılan olarak şifreli", "text": "restic her yedeği şifreler ve yinelenen verileri yalnızca bir kez saklar. Parola, sistem anahtarlığında kalır." },
+      { "title": "Hazır profiller", "text": "Beş yerleşik profil; ana klasörü, belgeleri, ayarları, projeleri ve anahtarları kapsar. Kendi profillerinizi de oluşturabilirsiniz." },
+      { "title": "Hedefi siz seçin", "text": "Yerel bir klasöre, harici diske veya SFTP üzerinden bir sunucuya kaydedin." },
+      { "title": "Zamanında çalışır", "text": "systemd zamanlayıcıları yedeklerinizi çalıştırır ve kaçırılanları bir sonraki başlangıçta tamamlar." },
+      { "title": "Gerektiğinde uyarır", "text": "Bir yedekleme başarısız olduğunda, eksik kaldığında veya geciktiğinde masaüstü bildirimi alın." },
+      { "title": "Dikkatli geri yükleme", "text": "Yedeklerinize göz atın ve varsayılan olarak yeni bir klasöre geri yükleyin. Özgün dosyalar değiştirilmeden önce her zaman sorulur." }
+    ],
+    "commandsTitle": "Pencere, terminal veya komut satırı",
+    "commands": ["ARGVUS Backup'ı açın", "Hızlı panelden yedekleme başlatın", "Ana klasörünüzü şimdi yedekleyin", "Son yedeği ve sonraki çalışmayı görün"],
+    "note": "Bağımsız bir proje: ARGVUS masaüstüyle de onsuz da çalışır.",
+    "cta": "ARGVUS Backup'ı keşfedin"
+  }
+}

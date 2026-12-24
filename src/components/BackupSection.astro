@@ -1,0 +1,97 @@
+---
+import { Image } from 'astro:assets'
+import backupIcon from '../images/apps/argvus-backup.svg'
+import translations from '../i18n/backup.json'
+
+interface Props { lang: keyof typeof translations }
+const { lang } = Astro.props
+const copy = translations[lang]
+
+const docsLocales: Partial<Record<Props['lang'], string>> = { en: '', 'pt-br': 'pt/', zh: 'zh-cn/' }
+const docsLocalePrefix = docsLocales[lang] ?? `${lang}/`
+const docs = `${import.meta.env.BASE_URL}${docsLocalePrefix}docs/argvus-backup/`
+
+const featureIcons = ['fa-lock', 'fa-layer-group', 'fa-hard-drive', 'fa-clock', 'fa-bell', 'fa-rotate-left']
+const commands = ['argvus-backup', 'argvus-backup quick', 'argvus-backup run home', 'argvus-backup status']
+---
+
+<section class="section backup-section" id="backup" aria-labelledby="backup-title">
+  <div class="container">
+    <div class="backup-heading" data-reveal>
+      <div class="section-head backup-intro">
+        <span class="eyebrow">ARGVUS Backup</span>
+        <h2 id="backup-title">{copy.title}<br /><span>{copy.accent}</span></h2>
+        <p>{copy.lead}</p>
+      </div>
+      <Image class="backup-icon" src={backupIcon} alt="" width={176} height={176} loading="lazy" decoding="async" />
+    </div>
+
+    <div class="backup-body">
+      <ul class="backup-features">
+        {copy.features.map((feature, index) => (
+          <li data-reveal>
+            <i class={`fa-solid ${featureIcons[index]}`} aria-hidden="true"></i>
+            <h3>{feature.title}</h3>
+            <p>{feature.text}</p>
+          </li>
+        ))}
+      </ul>
+
+      <div class="backup-commands" data-reveal>
+        <h3>{copy.commandsTitle}</h3>
+        <dl>
+          {commands.map((command, index) => (
+            <div>
+              <dt><code dir="ltr">{command}</code></dt>
+              <dd>{copy.commands[index]}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </div>
+
+    <div class="backup-footer" data-reveal>
+      <p>{copy.note}</p>
+      <a class="btn btn-primary" href={docs}><span>{copy.cta}</span><span class="backup-arrow" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .backup-section { border-top: 1px solid var(--lp-border); }
+  .backup-heading { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 3rem; margin-bottom: 3rem; }
+  .backup-intro { margin-bottom: 0; text-align: start; }
+  .backup-intro h2 { font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.06; letter-spacing: -0.045em; margin-bottom: 1.5rem; }
+  .backup-intro h2 span { color: var(--lp-accent); }
+  .backup-intro h2:dir(rtl) { letter-spacing: 0; }
+  .backup-intro p { max-width: 57ch; }
+  .backup-icon { display: block; width: 176px; height: 176px; margin-inline: 2rem; }
+  .backup-body { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 3rem; align-items: start; }
+  .backup-features { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.25rem 2.5rem; }
+  .backup-features i { color: var(--lp-accent); font-size: 1.1rem; }
+  .backup-features h3 { margin: 0.85rem 0 0.5rem; font-size: 1.1rem; color: var(--lp-fg); }
+  .backup-features p { margin: 0; font-size: 0.95rem; line-height: 1.7; color: var(--lp-fg-muted); }
+  .backup-commands { border: 1px solid var(--lp-border-strong); background: var(--lp-panel); }
+  .backup-commands h3 { margin: 0; padding: 1.25rem 1.5rem; border-bottom: 1px solid var(--lp-border-strong); font-size: 1rem; color: var(--lp-fg); }
+  .backup-commands dl { margin: 0; padding: 0 1.5rem; }
+  .backup-commands dl > div { padding: 1.1rem 0; }
+  .backup-commands dl > div + div { border-top: 1px solid var(--lp-border); }
+  .backup-commands code { font: 500 0.9rem var(--lp-mono); color: var(--lp-fg); overflow-wrap: anywhere; }
+  .backup-commands dd { margin: 0.35rem 0 0; font-size: 0.85rem; line-height: 1.6; color: var(--lp-fg-muted); }
+  .backup-footer { display: flex; align-items: center; justify-content: space-between; gap: 2rem; margin-top: 3rem; }
+  .backup-footer p { margin: 0; font-size: 0.9rem; line-height: 1.7; color: var(--lp-fg-muted); }
+  .backup-footer .btn { flex-shrink: 0; }
+  .backup-arrow:dir(rtl) { transform: scaleX(-1); }
+  .backup-section a:focus-visible { outline: 2px solid var(--lp-accent); outline-offset: 5px; }
+  @media (max-width: 960px) {
+    .backup-body { grid-template-columns: minmax(0, 1fr); }
+    .backup-icon { width: 128px; height: 128px; margin-inline: 0; }
+  }
+  @media (max-width: 700px) {
+    .backup-heading { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; margin-bottom: 2rem; }
+    .backup-icon { width: 88px; height: 88px; order: -1; }
+    .backup-features { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+    .backup-footer { flex-direction: column; align-items: stretch; gap: 1.25rem; }
+    .backup-footer .btn { white-space: normal; text-align: center; }
+  }
+</style>
