@@ -152,6 +152,12 @@
         "label": "ARGVUS Backup"
       },
       {
+        "repository": "argvus-wellness",
+        "path": "docs",
+        "branch": "main",
+        "label": "ARGVUS Wellness"
+      },
+      {
         "repository": "argvus-launcher",
         "path": "docs",
         "branch": "main",
@@ -162,6 +168,12 @@
         "path": "docs",
         "branch": "main",
         "label": "Games"
+      },
+      {
+        "repository": "argvus-game-snake",
+        "path": "docs",
+        "branch": "main",
+        "label": "ARGVUS Snake"
       },
       {
         "repository": "argvus-hyprland",

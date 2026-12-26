@@ -558,6 +558,29 @@ export const sidebarConfig = [
             }
           },
           {
+            "slug": "docs/argvus-wellness",
+            "label": "ARGVUS Wellness",
+            "translations": {
+              "ar": "ARGVUS Wellness",
+              "bn-BD": "ARGVUS Wellness",
+              "de": "ARGVUS Wellness",
+              "es": "ARGVUS Wellness",
+              "fr": "ARGVUS Wellness",
+              "hi-IN": "ARGVUS Wellness",
+              "id-ID": "ARGVUS Wellness",
+              "it": "ARGVUS Wellness",
+              "ja": "ARGVUS Wellness",
+              "ko": "ARGVUS Wellness",
+              "pt-BR": "ARGVUS Wellness",
+              "pt-PT": "ARGVUS Wellness",
+              "ru": "ARGVUS Wellness",
+              "tr-TR": "ARGVUS Wellness",
+              "ur-PK": "ARGVUS Wellness",
+              "vi-VN": "ARGVUS Wellness",
+              "zh-CN": "ARGVUS Wellness"
+            }
+          },
+          {
             "slug": "docs/argvus-launcher",
             "label": "Application launcher",
             "translations": {
@@ -2226,6 +2249,28 @@ export const sidebarConfig = [
         }
       },
       {
+        "slug": "docs/components/argvus-capture",
+        "translations": {
+          "ar": "ARGVUS Capture",
+          "bn-BD": "ARGVUS Capture",
+          "de": "ARGVUS Capture",
+          "es": "ARGVUS Capture",
+          "fr": "ARGVUS Capture",
+          "hi-IN": "ARGVUS Capture",
+          "id-ID": "ARGVUS Capture",
+          "it": "ARGVUS Capture",
+          "ja": "ARGVUS Capture",
+          "ko": "ARGVUS Capture",
+          "pt-BR": "ARGVUS Capture",
+          "pt-PT": "ARGVUS Capture",
+          "ru": "ARGVUS Capture",
+          "tr-TR": "ARGVUS Capture",
+          "ur-PK": "ARGVUS Capture",
+          "vi-VN": "ARGVUS Capture",
+          "zh-CN": "ARGVUS Capture"
+        }
+      },
+      {
         "slug": "docs/components/argvus-du",
         "translations": {
           "ar": "ARGVUS محلل استخدام القرص",
@@ -3466,6 +3511,29 @@ export const sidebarConfig = [
         }
       },
       {
+        "slug": "docs/argvus-wellness",
+        "label": "ARGVUS Wellness",
+        "translations": {
+          "ar": "ARGVUS Wellness",
+          "bn-BD": "ARGVUS Wellness",
+          "de": "ARGVUS Wellness",
+          "es": "ARGVUS Wellness",
+          "fr": "ARGVUS Wellness",
+          "hi-IN": "ARGVUS Wellness",
+          "id-ID": "ARGVUS Wellness",
+          "it": "ARGVUS Wellness",
+          "ja": "ARGVUS Wellness",
+          "ko": "ARGVUS Wellness",
+          "pt-BR": "ARGVUS Wellness",
+          "pt-PT": "ARGVUS Wellness",
+          "ru": "ARGVUS Wellness",
+          "tr-TR": "ARGVUS Wellness",
+          "ur-PK": "ARGVUS Wellness",
+          "vi-VN": "ARGVUS Wellness",
+          "zh-CN": "ARGVUS Wellness"
+        }
+      },
+      {
         "label": "Games",
         "collapsed": true,
         "items": [
@@ -3533,6 +3601,29 @@ export const sidebarConfig = [
           "ur-PK": "گیمز",
           "vi-VN": "Trò chơi",
           "tr-TR": "Oyunlar"
+        }
+      },
+      {
+        "slug": "docs/argvus-game-snake",
+        "label": "ARGVUS Snake",
+        "translations": {
+          "ar": "الثعبان",
+          "bn-BD": "সাপ",
+          "de": "Schlange",
+          "es": "Serpiente",
+          "fr": "Serpent",
+          "hi-IN": "साँप",
+          "id-ID": "Ular",
+          "it": "Serpente",
+          "ja": "ヘビ",
+          "ko": "뱀",
+          "pt-BR": "Cobra",
+          "pt-PT": "Cobra",
+          "ru": "Змея",
+          "tr-TR": "Yılan",
+          "ur-PK": "سانپ",
+          "vi-VN": "Con rắn",
+          "zh-CN": "蛇"
         }
       },
       {
