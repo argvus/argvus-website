@@ -1,0 +1,122 @@
+---
+import { Image } from 'astro:assets'
+import overlayImage from '../images/apps/argvus-capture.png'
+import videoImage from '../images/apps/argvus-capture-video.png'
+import historyImage from '../images/apps/argvus-capture-history.png'
+import translations from '../i18n/capture.json'
+
+interface Props {
+  lang: keyof typeof translations
+  /** Accessible name of the buttons that open a picture in full screen. */
+  openLabel: string
+}
+const { lang, openLabel } = Astro.props
+const copy = translations[lang]
+
+const docsLocales: Partial<Record<Props['lang'], string>> = { en: '', 'pt-br': 'pt/', zh: 'zh-cn/' }
+const docsLocalePrefix = docsLocales[lang] ?? `${lang}/`
+const docs = `${import.meta.env.BASE_URL}${docsLocalePrefix}docs/components/argvus-capture/`
+
+const featureIcons = ['fa-crop-simple', 'fa-pen', 'fa-video', 'fa-font', 'fa-qrcode', 'fa-thumbtack']
+const shortcuts = [
+  ['Print'],
+  ['Shift', 'Print'],
+  ['Super', 'Print'],
+  ['Super', 'Shift', 'Print'],
+  ['Super', 'G'],
+  ['Super', 'Shift', 'G'],
+]
+const details = [videoImage, historyImage]
+---
+
+<section class="section capture-section" id="capture" aria-labelledby="capture-title">
+  <div class="container">
+    <div class="section-head capture-intro" data-reveal>
+      <span class="eyebrow">ARGVUS Capture</span>
+      <h2 id="capture-title">{copy.title}<br /><span>{copy.accent}</span></h2>
+      <p>{copy.lead}</p>
+    </div>
+
+    <div class="capture-shot" data-reveal data-preview tabindex="0" role="button" aria-label={`${openLabel}: ${copy.alts[0]}`}>
+      <Image src={overlayImage} alt={copy.alts[0]} widths={[640, 960, 1280, 1600]} sizes="(max-width: 1200px) 100vw, 1200px" loading="lazy" decoding="async" />
+    </div>
+
+    <ul class="capture-features">
+      {copy.features.map((feature, index) => (
+        <li data-reveal>
+          <i class={`fa-solid ${featureIcons[index]}`} aria-hidden="true"></i>
+          <h3>{feature.title}</h3>
+          <p>{feature.text}</p>
+        </li>
+      ))}
+    </ul>
+
+    <div class="capture-details">
+      {details.map((image, index) => (
+        <figure data-reveal>
+          <div class="capture-shot" data-preview tabindex="0" role="button" aria-label={`${openLabel}: ${copy.alts[index + 1]}`}>
+            <Image src={image} alt={copy.alts[index + 1]} width={1280} loading="lazy" decoding="async" />
+          </div>
+          <figcaption>{copy.captions[index]}</figcaption>
+        </figure>
+      ))}
+    </div>
+
+    <div class="capture-shortcuts" data-reveal>
+      <h3>{copy.shortcutsTitle}</h3>
+      <dl>
+        {shortcuts.map((keys, index) => (
+          <div>
+            <dt dir="ltr">{keys.map((key) => <kbd>{key}</kbd>)}</dt>
+            <dd>{copy.shortcuts[index]}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+
+    <div class="capture-footer" data-reveal>
+      <p>{copy.note}</p>
+      <a class="btn btn-primary" href={docs}><span>{copy.cta}</span><span class="capture-arrow" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .capture-section { border-top: 1px solid var(--lp-border); }
+  .capture-intro { max-width: 60rem; margin-bottom: 3rem; text-align: start; }
+  .capture-intro h2 { font-size: clamp(2.5rem, 5vw, 4.5rem); line-height: 1.06; letter-spacing: -0.045em; margin-bottom: 1.5rem; }
+  .capture-intro h2 span { color: var(--lp-accent); }
+  .capture-intro h2:dir(rtl) { letter-spacing: 0; }
+  .capture-intro p { max-width: 57ch; }
+  .capture-shot { border: 1px solid var(--lp-border-strong); background: var(--lp-code-bg); cursor: zoom-in; }
+  .capture-shot :global(img) { display: block; width: 100%; height: auto; }
+  .capture-features { list-style: none; margin: 3rem 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.25rem 2.5rem; }
+  .capture-features i { color: var(--lp-accent); font-size: 1.1rem; }
+  .capture-features h3 { margin: 0.85rem 0 0.5rem; font-size: 1.1rem; color: var(--lp-fg); }
+  .capture-features p { margin: 0; font-size: 0.95rem; line-height: 1.7; color: var(--lp-fg-muted); }
+  .capture-details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; margin-bottom: 3rem; }
+  .capture-details figure { margin: 0; }
+  .capture-details figcaption { margin-top: 0.85rem; font-size: 0.9rem; line-height: 1.6; color: var(--lp-fg-muted); }
+  .capture-shortcuts { border: 1px solid var(--lp-border-strong); background: var(--lp-panel); }
+  .capture-shortcuts h3 { margin: 0; padding: 1.25rem 1.5rem; border-bottom: 1px solid var(--lp-border-strong); font-size: 1rem; color: var(--lp-fg); }
+  .capture-shortcuts dl { margin: 0; padding: 1.5rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2rem; }
+  .capture-shortcuts dt { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .capture-shortcuts kbd { padding: 0.2rem 0.5rem; border: 1px solid var(--lp-border-strong); background: var(--lp-panel-raised); font: 500 0.8rem var(--lp-mono); color: var(--lp-fg); }
+  .capture-shortcuts dd { margin: 0.6rem 0 0; font-size: 0.85rem; line-height: 1.6; color: var(--lp-fg-muted); }
+  .capture-footer { display: flex; align-items: center; justify-content: space-between; gap: 2rem; margin-top: 3rem; }
+  .capture-footer p { margin: 0; font-size: 0.9rem; line-height: 1.7; color: var(--lp-fg-muted); }
+  .capture-footer .btn { flex-shrink: 0; }
+  .capture-arrow:dir(rtl) { transform: scaleX(-1); }
+  .capture-section a:focus-visible, .capture-shot:focus-visible { outline: 2px solid var(--lp-accent); outline-offset: 5px; }
+  :global([dir='rtl']) .capture-shortcuts dt { justify-content: flex-end; }
+  @media (max-width: 960px) {
+    .capture-features, .capture-shortcuts dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 700px) {
+    .capture-intro { margin-bottom: 2rem; }
+    .capture-features { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; margin: 2rem 0; }
+    .capture-details, .capture-shortcuts dl { grid-template-columns: minmax(0, 1fr); }
+    .capture-footer { flex-direction: column; align-items: stretch; gap: 1.25rem; }
+    .capture-footer .btn { white-space: normal; text-align: center; }
+  }
+</style>

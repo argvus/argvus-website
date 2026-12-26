@@ -1,0 +1,326 @@
+{
+  "en": {
+    "title": "Your screen.", "accent": "Captured your way.",
+    "lead": "Take a screenshot, record a video or read the text on the screen from a single overlay. Every action has its own key, and the mouse does the same work.",
+    "features": [
+      { "title": "Exactly the area you want", "text": "Choose a region, a window, a monitor or all monitors, and adjust the selection pixel by pixel." },
+      { "title": "Annotate right away", "text": "Open the picture in the annotation editor. The original file stays unchanged." },
+      { "title": "Screen recording", "text": "Record with system sound and microphone, then pause and resume with the same shortcut." },
+      { "title": "Text from the image", "text": "Extract text from any area of the screen and choose the reading language." },
+      { "title": "QR codes without surprises", "text": "See what a code contains before doing anything. ARGVUS Capture never opens it for you." },
+      { "title": "Pinned to the screen", "text": "Keep a picture above the other windows while you work, and move or resize it from the keyboard." }
+    ],
+    "captions": ["Recording with system sound and microphone", "History with search and filters"],
+    "alts": ["ARGVUS Capture overlay with a region selected around the calculator and the bar of modes and actions", "ARGVUS Capture in Video mode, with the system sound and microphone options", "ARGVUS Capture history window listing screenshots and a recording"],
+    "shortcutsTitle": "Everything within reach of a key",
+    "shortcuts": ["Open ARGVUS Capture", "Open the capture history", "Capture the focused window", "Capture the focused monitor", "Start, pause or resume a recording", "Stop and save the recording"],
+    "note": "Text extraction uses the optional argvus-assistive-tools package and a Tesseract language.",
+    "cta": "Explore ARGVUS Capture"
+  },
+  "pt-br": {
+    "title": "Sua tela.", "accent": "Capturada do seu jeito.",
+    "lead": "Tire um print, grave um vídeo ou leia o texto da tela a partir de um único painel. Cada ação tem sua própria tecla, e o mouse faz o mesmo trabalho.",
+    "features": [
+      { "title": "Exatamente a área que você quer", "text": "Escolha uma região, uma janela, um monitor ou todos os monitores e ajuste a seleção pixel a pixel." },
+      { "title": "Anote na hora", "text": "Abra a imagem no editor de anotações. O arquivo original não é alterado." },
+      { "title": "Gravação de tela", "text": "Grave com o som do sistema e o microfone, e pause e retome com o mesmo atalho." },
+      { "title": "Texto a partir da imagem", "text": "Extraia o texto de qualquer área da tela e escolha o idioma da leitura." },
+      { "title": "QR codes sem surpresas", "text": "Veja o conteúdo do código antes de fazer qualquer coisa. O ARGVUS Capture nunca o abre por você." },
+      { "title": "Fixada na tela", "text": "Mantenha uma imagem acima das outras janelas enquanto trabalha, e mova ou redimensione pelo teclado." }
+    ],
+    "captions": ["Gravação com som do sistema e microfone", "Histórico com busca e filtros"],
+    "alts": ["Painel do ARGVUS Capture com uma região selecionada em volta da calculadora e a barra de modos e ações", "ARGVUS Capture no modo Vídeo, com as opções de som do sistema e microfone", "Janela do histórico do ARGVUS Capture com capturas de tela e uma gravação"],
+    "shortcutsTitle": "Tudo ao alcance de uma tecla",
+    "shortcuts": ["Abra o ARGVUS Capture", "Abra o histórico de capturas", "Capture a janela em foco", "Capture o monitor em foco", "Inicie, pause ou retome uma gravação", "Pare e salve a gravação"],
+    "note": "A extração de texto usa o pacote opcional argvus-assistive-tools e um idioma do Tesseract.",
+    "cta": "Conheça o ARGVUS Capture"
+  },
+  "pt-pt": {
+    "title": "O seu ecrã.", "accent": "Capturado à sua maneira.",
+    "lead": "Faça uma captura, grave um vídeo ou leia o texto do ecrã a partir de um único painel. Cada ação tem a sua própria tecla, e o rato faz o mesmo trabalho.",
+    "features": [
+      { "title": "Exatamente a área que pretende", "text": "Escolha uma região, uma janela, um monitor ou todos os monitores e ajuste a seleção píxel a píxel." },
+      { "title": "Anote de imediato", "text": "Abra a imagem no editor de anotações. O ficheiro original não é alterado." },
+      { "title": "Gravação de ecrã", "text": "Grave com o som do sistema e o microfone, e pause e retome com o mesmo atalho." },
+      { "title": "Texto a partir da imagem", "text": "Extraia o texto de qualquer área do ecrã e escolha o idioma da leitura." },
+      { "title": "Códigos QR sem surpresas", "text": "Veja o conteúdo do código antes de fazer seja o que for. O ARGVUS Capture nunca o abre por si." },
+      { "title": "Fixada no ecrã", "text": "Mantenha uma imagem acima das outras janelas enquanto trabalha, e mova-a ou redimensione-a pelo teclado." }
+    ],
+    "captions": ["Gravação com som do sistema e microfone", "Histórico com pesquisa e filtros"],
+    "alts": ["Painel do ARGVUS Capture com uma região selecionada à volta da calculadora e a barra de modos e ações", "ARGVUS Capture no modo Vídeo, com as opções de som do sistema e microfone", "Janela do histórico do ARGVUS Capture com capturas de ecrã e uma gravação"],
+    "shortcutsTitle": "Tudo ao alcance de uma tecla",
+    "shortcuts": ["Abra o ARGVUS Capture", "Abra o histórico de capturas", "Capture a janela em foco", "Capture o monitor em foco", "Inicie, pause ou retome uma gravação", "Pare e guarde a gravação"],
+    "note": "A extração de texto usa o pacote opcional argvus-assistive-tools e um idioma do Tesseract.",
+    "cta": "Conheça o ARGVUS Capture"
+  },
+  "es": {
+    "title": "Su pantalla.", "accent": "Capturada a su manera.",
+    "lead": "Haga una captura, grabe un vídeo o lea el texto de la pantalla desde un único panel. Cada acción tiene su propia tecla, y el ratón hace el mismo trabajo.",
+    "features": [
+      { "title": "Exactamente el área que desea", "text": "Elija una región, una ventana, un monitor o todos los monitores y ajuste la selección píxel a píxel." },
+      { "title": "Anote al instante", "text": "Abra la imagen en el editor de anotaciones. El archivo original no se modifica." },
+      { "title": "Grabación de pantalla", "text": "Grabe con el sonido del sistema y el micrófono, y pause y reanude con el mismo atajo." },
+      { "title": "Texto a partir de la imagen", "text": "Extraiga el texto de cualquier área de la pantalla y elija el idioma de lectura." },
+      { "title": "Códigos QR sin sorpresas", "text": "Vea el contenido del código antes de hacer nada. ARGVUS Capture nunca lo abre por usted." },
+      { "title": "Fijada en la pantalla", "text": "Mantenga una imagen sobre las demás ventanas mientras trabaja, y muévala o cambie su tamaño con el teclado." }
+    ],
+    "captions": ["Grabación con sonido del sistema y micrófono", "Historial con búsqueda y filtros"],
+    "alts": ["Panel de ARGVUS Capture con una región seleccionada alrededor de la calculadora y la barra de modos y acciones", "ARGVUS Capture en modo Vídeo, con las opciones de sonido del sistema y micrófono", "Ventana del historial de ARGVUS Capture con capturas de pantalla y una grabación"],
+    "shortcutsTitle": "Todo al alcance de una tecla",
+    "shortcuts": ["Abra ARGVUS Capture", "Abra el historial de capturas", "Capture la ventana enfocada", "Capture el monitor enfocado", "Inicie, pause o reanude una grabación", "Detenga y guarde la grabación"],
+    "note": "La extracción de texto usa el paquete opcional argvus-assistive-tools y un idioma de Tesseract.",
+    "cta": "Conozca ARGVUS Capture"
+  },
+  "fr": {
+    "title": "Votre écran.", "accent": "Capturé à votre façon.",
+    "lead": "Prenez une capture, enregistrez une vidéo ou lisez le texte à l’écran depuis un seul panneau. Chaque action a sa propre touche, et la souris fait le même travail.",
+    "features": [
+      { "title": "Exactement la zone voulue", "text": "Choisissez une région, une fenêtre, un moniteur ou tous les moniteurs, puis ajustez la sélection au pixel près." },
+      { "title": "Annotez aussitôt", "text": "Ouvrez l’image dans l’éditeur d’annotations. Le fichier d’origine reste intact." },
+      { "title": "Enregistrement d’écran", "text": "Enregistrez avec le son du système et le microphone, puis mettez en pause et reprenez avec le même raccourci." },
+      { "title": "Du texte à partir de l’image", "text": "Extrayez le texte de n’importe quelle zone de l’écran et choisissez la langue de lecture." },
+      { "title": "Des codes QR sans surprise", "text": "Consultez le contenu du code avant toute action. ARGVUS Capture ne l’ouvre jamais à votre place." },
+      { "title": "Épinglée à l’écran", "text": "Gardez une image au-dessus des autres fenêtres pendant votre travail, et déplacez-la ou redimensionnez-la au clavier." }
+    ],
+    "captions": ["Enregistrement avec le son du système et le microphone", "Historique avec recherche et filtres"],
+    "alts": ["Panneau d’ARGVUS Capture avec une région sélectionnée autour de la calculatrice et la barre des modes et actions", "ARGVUS Capture en mode Vidéo, avec les options de son du système et de microphone", "Fenêtre de l’historique d’ARGVUS Capture avec des captures d’écran et un enregistrement"],
+    "shortcutsTitle": "Tout à portée de touche",
+    "shortcuts": ["Ouvrir ARGVUS Capture", "Ouvrir l’historique des captures", "Capturer la fenêtre active", "Capturer le moniteur actif", "Démarrer, suspendre ou reprendre un enregistrement", "Arrêter et sauvegarder l’enregistrement"],
+    "note": "L’extraction de texte utilise le paquet facultatif argvus-assistive-tools et une langue Tesseract.",
+    "cta": "Découvrir ARGVUS Capture"
+  },
+  "it": {
+    "title": "Il tuo schermo.", "accent": "Catturato a modo tuo.",
+    "lead": "Fai uno screenshot, registra un video o leggi il testo sullo schermo da un unico pannello. Ogni azione ha il proprio tasto, e il mouse fa lo stesso lavoro.",
+    "features": [
+      { "title": "Esattamente l’area che vuoi", "text": "Scegli una regione, una finestra, un monitor o tutti i monitor e regola la selezione pixel per pixel." },
+      { "title": "Annota subito", "text": "Apri l’immagine nell’editor di annotazioni. Il file originale resta invariato." },
+      { "title": "Registrazione dello schermo", "text": "Registra con l’audio di sistema e il microfono, poi metti in pausa e riprendi con la stessa scorciatoia." },
+      { "title": "Testo dall’immagine", "text": "Estrai il testo da qualsiasi area dello schermo e scegli la lingua di lettura." },
+      { "title": "Codici QR senza sorprese", "text": "Guarda il contenuto del codice prima di fare qualsiasi cosa. ARGVUS Capture non lo apre mai al posto tuo." },
+      { "title": "Fissata sullo schermo", "text": "Tieni un’immagine sopra le altre finestre mentre lavori, e spostala o ridimensionala dalla tastiera." }
+    ],
+    "captions": ["Registrazione con audio di sistema e microfono", "Cronologia con ricerca e filtri"],
+    "alts": ["Pannello di ARGVUS Capture con una regione selezionata intorno alla calcolatrice e la barra di modalità e azioni", "ARGVUS Capture in modalità Video, con le opzioni per audio di sistema e microfono", "Finestra della cronologia di ARGVUS Capture con screenshot e una registrazione"],
+    "shortcutsTitle": "Tutto a portata di tasto",
+    "shortcuts": ["Apri ARGVUS Capture", "Apri la cronologia delle catture", "Cattura la finestra attiva", "Cattura il monitor attivo", "Avvia, sospendi o riprendi una registrazione", "Ferma e salva la registrazione"],
+    "note": "L’estrazione del testo usa il pacchetto facoltativo argvus-assistive-tools e una lingua di Tesseract.",
+    "cta": "Scopri ARGVUS Capture"
+  },
+  "de": {
+    "title": "Ihr Bildschirm.", "accent": "Aufgenommen, wie Sie es möchten.",
+    "lead": "Machen Sie einen Screenshot, nehmen Sie ein Video auf oder lesen Sie Text vom Bildschirm – alles über eine einzige Oberfläche. Jede Aktion hat ihre eigene Taste, und die Maus kann dasselbe.",
+    "features": [
+      { "title": "Genau der gewünschte Bereich", "text": "Wählen Sie einen Bereich, ein Fenster, einen Monitor oder alle Monitore und passen Sie die Auswahl pixelgenau an." },
+      { "title": "Sofort mit Anmerkungen", "text": "Öffnen Sie das Bild im Anmerkungseditor. Die Originaldatei bleibt unverändert." },
+      { "title": "Bildschirmaufnahme", "text": "Nehmen Sie mit Systemton und Mikrofon auf. Pausieren und fortsetzen geht mit demselben Tastenkürzel." },
+      { "title": "Text aus dem Bild", "text": "Extrahieren Sie Text aus jedem Bereich des Bildschirms und wählen Sie die Sprache der Erkennung." },
+      { "title": "QR-Codes ohne Überraschungen", "text": "Sehen Sie den Inhalt des Codes, bevor Sie etwas tun. ARGVUS Capture öffnet ihn nie von selbst." },
+      { "title": "Am Bildschirm angeheftet", "text": "Behalten Sie ein Bild bei der Arbeit über den anderen Fenstern und verschieben oder skalieren Sie es per Tastatur." }
+    ],
+    "captions": ["Aufnahme mit Systemton und Mikrofon", "Verlauf mit Suche und Filtern"],
+    "alts": ["Oberfläche von ARGVUS Capture mit einem ausgewählten Bereich um den Taschenrechner und der Leiste mit Modi und Aktionen", "ARGVUS Capture im Videomodus mit den Optionen für Systemton und Mikrofon", "Verlaufsfenster von ARGVUS Capture mit Screenshots und einer Aufnahme"],
+    "shortcutsTitle": "Alles nur einen Tastendruck entfernt",
+    "shortcuts": ["ARGVUS Capture öffnen", "Aufnahmeverlauf öffnen", "Fokussiertes Fenster aufnehmen", "Fokussierten Monitor aufnehmen", "Aufnahme starten, pausieren oder fortsetzen", "Aufnahme beenden und speichern"],
+    "note": "Die Texterkennung nutzt das optionale Paket argvus-assistive-tools und eine Tesseract-Sprache.",
+    "cta": "ARGVUS Capture entdecken"
+  },
+  "zh": {
+    "title": "您的屏幕。", "accent": "随心捕获。",
+    "lead": "在同一个界面中截图、录制视频或读取屏幕上的文字。每个操作都有自己的按键，鼠标也能完成同样的工作。",
+    "features": [
+      { "title": "精确选取所需区域", "text": "选择区域、窗口、单个显示器或所有显示器，并逐像素调整选区。" },
+      { "title": "即时标注", "text": "在标注编辑器中打开图片，原始文件保持不变。" },
+      { "title": "屏幕录制", "text": "录制时可包含系统声音和麦克风，并用同一个快捷键暂停和继续。" },
+      { "title": "从图像中提取文字", "text": "提取屏幕任意区域的文字，并选择识别语言。" },
+      { "title": "安心读取二维码", "text": "先查看二维码的内容，再决定如何处理。ARGVUS Capture 绝不会自动打开它。" },
+      { "title": "固定到屏幕", "text": "工作时让图片保持在其他窗口上方，并用键盘移动或调整大小。" }
+    ],
+    "captions": ["录制系统声音和麦克风", "支持搜索和筛选的历史记录"],
+    "alts": ["ARGVUS Capture 界面：选中计算器周围的区域，并显示模式和操作栏", "ARGVUS Capture 视频模式，带有系统声音和麦克风选项", "ARGVUS Capture 历史窗口，列出截图和一段录屏"],
+    "shortcutsTitle": "一键即达",
+    "shortcuts": ["打开 ARGVUS Capture", "打开捕获历史", "捕获当前窗口", "捕获当前显示器", "开始、暂停或继续录制", "停止并保存录制"],
+    "note": "文字提取需要可选软件包 argvus-assistive-tools 和一种 Tesseract 语言。",
+    "cta": "了解 ARGVUS Capture"
+  },
+  "ja": {
+    "title": "あなたの画面を。", "accent": "思いのままにキャプチャ。",
+    "lead": "スクリーンショット、動画の録画、画面上の文字の読み取りを、ひとつの画面から行えます。すべての操作に専用のキーがあり、マウスでも同じことができます。",
+    "features": [
+      { "title": "必要な範囲だけを正確に", "text": "範囲、ウィンドウ、モニター、すべてのモニターから選び、選択範囲を 1 ピクセル単位で調整できます。" },
+      { "title": "その場で注釈", "text": "画像を注釈エディターで開けます。元のファイルは変更されません。" },
+      { "title": "画面の録画", "text": "システム音声とマイクを含めて録画し、同じショートカットで一時停止と再開ができます。" },
+      { "title": "画像から文字を抽出", "text": "画面の好きな範囲から文字を抽出し、読み取る言語を選べます。" },
+      { "title": "QR コードも安心", "text": "何かをする前にコードの内容を確認できます。ARGVUS Capture が勝手に開くことはありません。" },
+      { "title": "画面に固定", "text": "作業中も画像をほかのウィンドウの上に表示し、キーボードで移動やサイズ変更ができます。" }
+    ],
+    "captions": ["システム音声とマイクを含む録画", "検索とフィルターを備えた履歴"],
+    "alts": ["電卓の周囲を範囲選択し、モードと操作のバーを表示した ARGVUS Capture の画面", "システム音声とマイクの設定を表示した ARGVUS Capture の動画モード", "スクリーンショットと録画を一覧表示する ARGVUS Capture の履歴ウィンドウ"],
+    "shortcutsTitle": "すべてがキーひとつで",
+    "shortcuts": ["ARGVUS Capture を開く", "キャプチャの履歴を開く", "フォーカス中のウィンドウをキャプチャ", "フォーカス中のモニターをキャプチャ", "録画の開始、一時停止、再開", "録画を停止して保存"],
+    "note": "文字の抽出には、任意パッケージの argvus-assistive-tools と Tesseract の言語データを使用します。",
+    "cta": "ARGVUS Capture を詳しく見る"
+  },
+  "ko": {
+    "title": "내 화면을.", "accent": "원하는 방식으로 캡처.",
+    "lead": "하나의 화면에서 스크린샷을 찍고, 동영상을 녹화하고, 화면의 텍스트를 읽으세요. 모든 작업에 전용 키가 있으며 마우스로도 똑같이 할 수 있습니다.",
+    "features": [
+      { "title": "원하는 영역만 정확하게", "text": "영역, 창, 모니터 또는 모든 모니터를 선택하고 선택 영역을 픽셀 단위로 조정하세요." },
+      { "title": "바로 주석 달기", "text": "이미지를 주석 편집기에서 여세요. 원본 파일은 그대로 유지됩니다." },
+      { "title": "화면 녹화", "text": "시스템 소리와 마이크를 함께 녹음하고 같은 단축키로 일시 중지하고 다시 시작하세요." },
+      { "title": "이미지에서 텍스트 추출", "text": "화면의 원하는 영역에서 텍스트를 추출하고 인식 언어를 선택하세요." },
+      { "title": "안심하고 읽는 QR 코드", "text": "무엇을 하기 전에 코드의 내용을 먼저 확인하세요. ARGVUS Capture가 대신 여는 일은 없습니다." },
+      { "title": "화면에 고정", "text": "작업하는 동안 이미지를 다른 창 위에 두고 키보드로 옮기거나 크기를 조절하세요." }
+    ],
+    "captions": ["시스템 소리와 마이크를 포함한 녹화", "검색과 필터를 갖춘 기록"],
+    "alts": ["계산기 주위 영역을 선택하고 모드 및 작업 막대를 표시한 ARGVUS Capture 화면", "시스템 소리와 마이크 옵션이 있는 ARGVUS Capture 동영상 모드", "스크린샷과 녹화를 나열한 ARGVUS Capture 기록 창"],
+    "shortcutsTitle": "키 하나로 모든 것을",
+    "shortcuts": ["ARGVUS Capture 열기", "캡처 기록 열기", "포커스된 창 캡처", "포커스된 모니터 캡처", "녹화 시작, 일시 중지 또는 재개", "녹화 중지 및 저장"],
+    "note": "텍스트 추출에는 선택 패키지 argvus-assistive-tools와 Tesseract 언어가 필요합니다.",
+    "cta": "ARGVUS Capture 살펴보기"
+  },
+  "ru": {
+    "title": "Ваш экран.", "accent": "Снимайте так, как удобно вам.",
+    "lead": "Делайте снимки, записывайте видео и считывайте текст с экрана из одной панели. У каждого действия есть своя клавиша, а мышь умеет то же самое.",
+    "features": [
+      { "title": "Именно та область, что нужна", "text": "Выберите область, окно, монитор или все мониторы и подгоните выделение с точностью до пикселя." },
+      { "title": "Пометки сразу", "text": "Откройте снимок в редакторе пометок. Исходный файл останется без изменений." },
+      { "title": "Запись экрана", "text": "Записывайте со звуком системы и микрофоном, приостанавливайте и продолжайте одним и тем же сочетанием клавиш." },
+      { "title": "Текст из изображения", "text": "Извлекайте текст из любой области экрана и выбирайте язык распознавания." },
+      { "title": "QR-коды без сюрпризов", "text": "Сначала посмотрите, что содержит код. ARGVUS Capture никогда не открывает его за вас." },
+      { "title": "Закрепление на экране", "text": "Держите изображение поверх других окон во время работы, перемещайте его и меняйте размер с клавиатуры." }
+    ],
+    "captions": ["Запись со звуком системы и микрофоном", "История с поиском и фильтрами"],
+    "alts": ["Панель ARGVUS Capture с выделенной областью вокруг калькулятора и строкой режимов и действий", "ARGVUS Capture в режиме видео с параметрами звука системы и микрофона", "Окно истории ARGVUS Capture со снимками экрана и записью"],
+    "shortcutsTitle": "Всё под рукой, на одной клавише",
+    "shortcuts": ["Открыть ARGVUS Capture", "Открыть историю снимков", "Снять активное окно", "Снять активный монитор", "Начать, приостановить или продолжить запись", "Остановить и сохранить запись"],
+    "note": "Для извлечения текста нужны дополнительный пакет argvus-assistive-tools и язык Tesseract.",
+    "cta": "Подробнее об ARGVUS Capture"
+  },
+  "hi": {
+    "title": "आपकी स्क्रीन।", "accent": "आपके तरीके से कैप्चर।",
+    "lead": "एक ही पैनल से स्क्रीनशॉट लें, वीडियो रिकॉर्ड करें या स्क्रीन का टेक्स्ट पढ़ें। हर काम की अपनी कुंजी है, और माउस से भी वही काम होता है।",
+    "features": [
+      { "title": "ठीक वही हिस्सा जो आप चाहते हैं", "text": "कोई क्षेत्र, विंडो, मॉनिटर या सभी मॉनिटर चुनें और चयन को पिक्सेल दर पिक्सेल समायोजित करें।" },
+      { "title": "तुरंत टिप्पणी जोड़ें", "text": "चित्र को टिप्पणी संपादक में खोलें। मूल फ़ाइल नहीं बदलती।" },
+      { "title": "स्क्रीन रिकॉर्डिंग", "text": "सिस्टम की आवाज़ और माइक्रोफ़ोन के साथ रिकॉर्ड करें, और उसी शॉर्टकट से रोकें व फिर शुरू करें।" },
+      { "title": "चित्र से टेक्स्ट", "text": "स्क्रीन के किसी भी हिस्से से टेक्स्ट निकालें और पढ़ने की भाषा चुनें।" },
+      { "title": "बिना किसी आश्चर्य के QR कोड", "text": "कुछ भी करने से पहले देखें कि कोड में क्या है। ARGVUS Capture उसे कभी अपने आप नहीं खोलता।" },
+      { "title": "स्क्रीन पर पिन", "text": "काम करते समय चित्र को दूसरी विंडो के ऊपर रखें, और कीबोर्ड से उसे खिसकाएँ या उसका आकार बदलें।" }
+    ],
+    "captions": ["सिस्टम की आवाज़ और माइक्रोफ़ोन के साथ रिकॉर्डिंग", "खोज और फ़िल्टर वाला इतिहास"],
+    "alts": ["ARGVUS Capture का पैनल, जिसमें कैलकुलेटर के चारों ओर चुना गया क्षेत्र और मोड व कार्यों की पट्टी है", "वीडियो मोड में ARGVUS Capture, सिस्टम की आवाज़ और माइक्रोफ़ोन के विकल्पों के साथ", "ARGVUS Capture की इतिहास विंडो, जिसमें स्क्रीनशॉट और एक रिकॉर्डिंग है"],
+    "shortcutsTitle": "सब कुछ बस एक कुंजी दूर",
+    "shortcuts": ["ARGVUS Capture खोलें", "कैप्चर इतिहास खोलें", "सक्रिय विंडो कैप्चर करें", "सक्रिय मॉनिटर कैप्चर करें", "रिकॉर्डिंग शुरू करें, रोकें या फिर शुरू करें", "रिकॉर्डिंग समाप्त करके सहेजें"],
+    "note": "टेक्स्ट निकालने के लिए वैकल्पिक पैकेज argvus-assistive-tools और Tesseract की एक भाषा चाहिए।",
+    "cta": "ARGVUS Capture के बारे में जानें"
+  },
+  "ar": {
+    "title": "شاشتك.", "accent": "التقطها بطريقتك.",
+    "lead": "التقط صورة للشاشة أو سجّل فيديو أو اقرأ النص الظاهر عليها من لوحة واحدة. لكل إجراء مفتاحه الخاص، والفأرة تؤدي العمل نفسه.",
+    "features": [
+      { "title": "المساحة التي تريدها بالضبط", "text": "اختر منطقة أو نافذة أو شاشة أو جميع الشاشات، واضبط التحديد بدقة البكسل." },
+      { "title": "أضف ملاحظاتك فورًا", "text": "افتح الصورة في محرر الملاحظات. يبقى الملف الأصلي دون تغيير." },
+      { "title": "تسجيل الشاشة", "text": "سجّل مع صوت النظام والميكروفون، وأوقف التسجيل مؤقتًا واستأنفه بالاختصار نفسه." },
+      { "title": "نص من الصورة", "text": "استخرج النص من أي جزء من الشاشة واختر لغة القراءة." },
+      { "title": "رموز QR بلا مفاجآت", "text": "اطّلع على محتوى الرمز قبل أن تفعل أي شيء. لا يفتحه ARGVUS Capture نيابةً عنك أبدًا." },
+      { "title": "مثبّتة على الشاشة", "text": "أبقِ الصورة فوق النوافذ الأخرى أثناء عملك، وحرّكها أو غيّر حجمها من لوحة المفاتيح." }
+    ],
+    "captions": ["تسجيل مع صوت النظام والميكروفون", "سجل مع بحث ومرشّحات"],
+    "alts": ["لوحة ARGVUS Capture مع منطقة محددة حول الآلة الحاسبة وشريط الأوضاع والإجراءات", "ARGVUS Capture في وضع الفيديو مع خياري صوت النظام والميكروفون", "نافذة سجل ARGVUS Capture وفيها لقطات شاشة وتسجيل"],
+    "shortcutsTitle": "كل شيء على بُعد مفتاح",
+    "shortcuts": ["افتح ARGVUS Capture", "افتح سجل اللقطات", "التقط النافذة النشطة", "التقط الشاشة النشطة", "ابدأ التسجيل أو أوقفه مؤقتًا أو استأنفه", "أوقف التسجيل واحفظه"],
+    "note": "يتطلب استخراج النص الحزمة الاختيارية argvus-assistive-tools ولغة من لغات Tesseract.",
+    "cta": "تعرّف على ARGVUS Capture"
+  },
+  "bn": {
+    "title": "আপনার স্ক্রিন।", "accent": "আপনার মতো করে ক্যাপচার।",
+    "lead": "একটিমাত্র প্যানেল থেকে স্ক্রিনশট নিন, ভিডিও রেকর্ড করুন বা স্ক্রিনের লেখা পড়ুন। প্রতিটি কাজের নিজস্ব কী আছে, আর মাউস দিয়েও একই কাজ করা যায়।",
+    "features": [
+      { "title": "ঠিক যে অংশটুকু চান", "text": "একটি অঞ্চল, উইন্ডো, মনিটর বা সব মনিটর বেছে নিন এবং নির্বাচন পিক্সেল ধরে ঠিক করুন।" },
+      { "title": "সঙ্গে সঙ্গে টীকা", "text": "ছবিটি টীকা সম্পাদকে খুলুন। মূল ফাইল অপরিবর্তিত থাকে।" },
+      { "title": "স্ক্রিন রেকর্ডিং", "text": "সিস্টেমের শব্দ ও মাইক্রোফোনসহ রেকর্ড করুন, আর একই শর্টকাটে থামান ও আবার চালু করুন।" },
+      { "title": "ছবি থেকে লেখা", "text": "স্ক্রিনের যেকোনো অংশ থেকে লেখা বের করুন এবং পড়ার ভাষা বেছে নিন।" },
+      { "title": "নিশ্চিন্তে QR কোড", "text": "কিছু করার আগে কোডে কী আছে দেখে নিন। ARGVUS Capture কখনও নিজে থেকে তা খোলে না।" },
+      { "title": "স্ক্রিনে পিন করা", "text": "কাজের সময় ছবিটি অন্য উইন্ডোর ওপরে রাখুন, আর কীবোর্ড দিয়ে সরান বা আকার বদলান।" }
+    ],
+    "captions": ["সিস্টেমের শব্দ ও মাইক্রোফোনসহ রেকর্ডিং", "অনুসন্ধান ও ফিল্টারসহ ইতিহাস"],
+    "alts": ["ARGVUS Capture প্যানেল, যেখানে ক্যালকুলেটরের চারপাশে নির্বাচিত অঞ্চল এবং মোড ও কাজের বার দেখা যাচ্ছে", "ভিডিও মোডে ARGVUS Capture, সিস্টেমের শব্দ ও মাইক্রোফোনের বিকল্পসহ", "ARGVUS Capture-এর ইতিহাস উইন্ডো, যেখানে স্ক্রিনশট ও একটি রেকর্ডিং আছে"],
+    "shortcutsTitle": "সবকিছু একটি কী-র নাগালে",
+    "shortcuts": ["ARGVUS Capture খুলুন", "ক্যাপচারের ইতিহাস খুলুন", "সক্রিয় উইন্ডো ক্যাপচার করুন", "সক্রিয় মনিটর ক্যাপচার করুন", "রেকর্ডিং শুরু করুন, থামান বা আবার চালু করুন", "রেকর্ডিং শেষ করে সংরক্ষণ করুন"],
+    "note": "লেখা বের করতে ঐচ্ছিক প্যাকেজ argvus-assistive-tools এবং Tesseract-এর একটি ভাষা প্রয়োজন।",
+    "cta": "ARGVUS Capture সম্পর্কে জানুন"
+  },
+  "id": {
+    "title": "Layar Anda.", "accent": "Ditangkap dengan cara Anda.",
+    "lead": "Ambil tangkapan layar, rekam video, atau baca teks di layar dari satu panel. Setiap tindakan punya tombolnya sendiri, dan mouse dapat melakukan hal yang sama.",
+    "features": [
+      { "title": "Tepat di area yang Anda mau", "text": "Pilih area, jendela, satu monitor, atau semua monitor, lalu sesuaikan pilihan piksel demi piksel." },
+      { "title": "Langsung beri anotasi", "text": "Buka gambar di editor anotasi. File aslinya tidak berubah." },
+      { "title": "Perekaman layar", "text": "Rekam dengan suara sistem dan mikrofon, lalu jeda dan lanjutkan dengan pintasan yang sama." },
+      { "title": "Teks dari gambar", "text": "Ekstrak teks dari area mana pun di layar dan pilih bahasa pembacaannya." },
+      { "title": "Kode QR tanpa kejutan", "text": "Lihat isi kode sebelum melakukan apa pun. ARGVUS Capture tidak pernah membukanya untuk Anda." },
+      { "title": "Disematkan di layar", "text": "Pertahankan gambar di atas jendela lain saat bekerja, lalu pindahkan atau ubah ukurannya dari keyboard." }
+    ],
+    "captions": ["Perekaman dengan suara sistem dan mikrofon", "Riwayat dengan pencarian dan filter"],
+    "alts": ["Panel ARGVUS Capture dengan area terpilih di sekitar kalkulator serta bilah mode dan tindakan", "ARGVUS Capture dalam mode Video, dengan opsi suara sistem dan mikrofon", "Jendela riwayat ARGVUS Capture yang menampilkan tangkapan layar dan sebuah rekaman"],
+    "shortcutsTitle": "Semuanya dalam jangkauan satu tombol",
+    "shortcuts": ["Buka ARGVUS Capture", "Buka riwayat tangkapan", "Tangkap jendela yang aktif", "Tangkap monitor yang aktif", "Mulai, jeda, atau lanjutkan rekaman", "Hentikan dan simpan rekaman"],
+    "note": "Ekstraksi teks memakai paket opsional argvus-assistive-tools dan satu bahasa Tesseract.",
+    "cta": "Jelajahi ARGVUS Capture"
+  },
+  "ur": {
+    "title": "آپ کی اسکرین۔", "accent": "آپ کے انداز میں کیپچر۔",
+    "lead": "ایک ہی پینل سے اسکرین شاٹ لیں، ویڈیو ریکارڈ کریں یا اسکرین کا متن پڑھیں۔ ہر کام کی اپنی کلید ہے، اور ماؤس بھی وہی کام کرتا ہے۔",
+    "features": [
+      { "title": "بالکل وہی حصہ جو آپ چاہیں", "text": "کوئی حصہ، ونڈو، مانیٹر یا تمام مانیٹر منتخب کریں اور انتخاب کو پکسل بہ پکسل درست کریں۔" },
+      { "title": "فوراً نوٹ شامل کریں", "text": "تصویر کو نوٹ ایڈیٹر میں کھولیں۔ اصل فائل تبدیل نہیں ہوتی۔" },
+      { "title": "اسکرین ریکارڈنگ", "text": "سسٹم کی آواز اور مائیکروفون کے ساتھ ریکارڈ کریں، اور اسی شارٹ کٹ سے روکیں اور دوبارہ شروع کریں۔" },
+      { "title": "تصویر سے متن", "text": "اسکرین کے کسی بھی حصے سے متن نکالیں اور پڑھنے کی زبان منتخب کریں۔" },
+      { "title": "بے فکری سے QR کوڈ", "text": "کچھ بھی کرنے سے پہلے دیکھیں کہ کوڈ میں کیا ہے۔ ARGVUS Capture اسے کبھی خود سے نہیں کھولتا۔" },
+      { "title": "اسکرین پر پن", "text": "کام کے دوران تصویر کو دوسری ونڈوز کے اوپر رکھیں، اور کی بورڈ سے اسے ہلائیں یا اس کا سائز بدلیں۔" }
+    ],
+    "captions": ["سسٹم کی آواز اور مائیکروفون کے ساتھ ریکارڈنگ", "تلاش اور فلٹرز کے ساتھ سرگزشت"],
+    "alts": ["ARGVUS Capture کا پینل جس میں کیلکولیٹر کے گرد منتخب حصہ اور موڈز اور کاموں کی پٹی ہے", "ویڈیو موڈ میں ARGVUS Capture، سسٹم کی آواز اور مائیکروفون کے اختیارات کے ساتھ", "ARGVUS Capture کی سرگزشت کی ونڈو جس میں اسکرین شاٹس اور ایک ریکارڈنگ ہے"],
+    "shortcutsTitle": "سب کچھ ایک کلید کے فاصلے پر",
+    "shortcuts": ["ARGVUS Capture کھولیں", "کیپچر کی سرگزشت کھولیں", "فعال ونڈو کیپچر کریں", "فعال مانیٹر کیپچر کریں", "ریکارڈنگ شروع کریں، روکیں یا دوبارہ شروع کریں", "ریکارڈنگ ختم کر کے محفوظ کریں"],
+    "note": "متن نکالنے کے لیے اختیاری پیکیج argvus-assistive-tools اور Tesseract کی ایک زبان درکار ہے۔",
+    "cta": "ARGVUS Capture کے بارے میں جانیں"
+  },
+  "vi": {
+    "title": "Màn hình của bạn.", "accent": "Chụp theo cách của bạn.",
+    "lead": "Chụp ảnh, quay video hoặc đọc văn bản trên màn hình từ một bảng duy nhất. Mỗi thao tác có phím riêng, và chuột cũng làm được y như vậy.",
+    "features": [
+      { "title": "Đúng vùng bạn muốn", "text": "Chọn một vùng, một cửa sổ, một màn hình hoặc tất cả màn hình, rồi chỉnh vùng chọn đến từng pixel." },
+      { "title": "Chú thích ngay", "text": "Mở ảnh trong trình chú thích. Tệp gốc được giữ nguyên." },
+      { "title": "Quay màn hình", "text": "Quay kèm âm thanh hệ thống và micrô, tạm dừng và tiếp tục bằng cùng một phím tắt." },
+      { "title": "Văn bản từ hình ảnh", "text": "Trích xuất văn bản từ bất kỳ vùng nào trên màn hình và chọn ngôn ngữ nhận dạng." },
+      { "title": "Mã QR không bất ngờ", "text": "Xem nội dung của mã trước khi làm bất cứ điều gì. ARGVUS Capture không bao giờ tự mở mã." },
+      { "title": "Ghim lên màn hình", "text": "Giữ ảnh phía trên các cửa sổ khác khi làm việc, di chuyển hoặc đổi kích thước bằng bàn phím." }
+    ],
+    "captions": ["Quay kèm âm thanh hệ thống và micrô", "Lịch sử có tìm kiếm và bộ lọc"],
+    "alts": ["Bảng ARGVUS Capture với một vùng được chọn quanh máy tính bỏ túi cùng thanh chế độ và thao tác", "ARGVUS Capture ở chế độ Video, với tùy chọn âm thanh hệ thống và micrô", "Cửa sổ lịch sử ARGVUS Capture liệt kê ảnh chụp màn hình và một bản quay"],
+    "shortcutsTitle": "Mọi thứ trong tầm một phím",
+    "shortcuts": ["Mở ARGVUS Capture", "Mở lịch sử chụp", "Chụp cửa sổ đang hoạt động", "Chụp màn hình đang hoạt động", "Bắt đầu, tạm dừng hoặc tiếp tục quay", "Dừng và lưu bản quay"],
+    "note": "Trích xuất văn bản dùng gói tùy chọn argvus-assistive-tools và một ngôn ngữ Tesseract.",
+    "cta": "Khám phá ARGVUS Capture"
+  },
+  "tr": {
+    "title": "Ekranınız.", "accent": "Sizin tarzınızda yakalanır.",
+    "lead": "Tek bir panelden ekran görüntüsü alın, video kaydedin veya ekrandaki metni okuyun. Her işlemin kendi tuşu vardır ve fare de aynı işi yapar.",
+    "features": [
+      { "title": "Tam istediğiniz alan", "text": "Bir bölge, pencere, monitör ya da tüm monitörleri seçin ve seçimi piksel piksel ayarlayın." },
+      { "title": "Hemen not ekleyin", "text": "Görüntüyü not düzenleyicisinde açın. Özgün dosya değişmez." },
+      { "title": "Ekran kaydı", "text": "Sistem sesi ve mikrofonla kaydedin; aynı kısayolla duraklatın ve sürdürün." },
+      { "title": "Görüntüden metin", "text": "Ekranın herhangi bir alanındaki metni çıkarın ve okuma dilini seçin." },
+      { "title": "Sürprizsiz QR kodları", "text": "Bir şey yapmadan önce kodun içeriğini görün. ARGVUS Capture onu asla sizin yerinize açmaz." },
+      { "title": "Ekrana sabitlenmiş", "text": "Çalışırken bir görüntüyü diğer pencerelerin üstünde tutun, klavyeyle taşıyın veya boyutlandırın." }
+    ],
+    "captions": ["Sistem sesi ve mikrofonla kayıt", "Arama ve filtreli geçmiş"],
+    "alts": ["Hesap makinesinin çevresinde seçili bir bölge ile mod ve işlem çubuğunu gösteren ARGVUS Capture paneli", "Sistem sesi ve mikrofon seçenekleriyle Video modunda ARGVUS Capture", "Ekran görüntülerini ve bir kaydı listeleyen ARGVUS Capture geçmiş penceresi"],
+    "shortcutsTitle": "Her şey bir tuş uzağınızda",
+    "shortcuts": ["ARGVUS Capture'ı açın", "Yakalama geçmişini açın", "Odaktaki pencereyi yakalayın", "Odaktaki monitörü yakalayın", "Kaydı başlatın, duraklatın veya sürdürün", "Kaydı durdurup saklayın"],
+    "note": "Metin çıkarma, isteğe bağlı argvus-assistive-tools paketini ve bir Tesseract dilini kullanır.",
+    "cta": "ARGVUS Capture'ı keşfedin"
+  }
+}

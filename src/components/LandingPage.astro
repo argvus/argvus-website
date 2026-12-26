@@ -40,6 +40,7 @@ import SiteHeader from './SiteHeader.astro'
 import SiteFooter from './SiteFooter.astro'
 import AiAgentsSection from './AiAgentsSection.astro'
 import BackupSection from './BackupSection.astro'
+import CaptureSection from './CaptureSection.astro'
 import siteTranslations from '../i18n/site-locales.json'
 import nativeToolDescriptions from '../i18n/native-tools.json'
 import siteLanguages from '../lib/site-languages.json'
@@ -1207,6 +1208,8 @@ const ccFirst = ccSteps[0].items[0]
       <AiAgentsSection lang={lang} keycapSlots={keycapSlots} />
 
       <BackupSection lang={lang} />
+
+      <CaptureSection lang={lang} openLabel={t.carouselOpen} />
 
       <section class="section section-alt" id="assistive-tools">
         <div class="container">
