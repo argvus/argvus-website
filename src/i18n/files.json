@@ -1,0 +1,758 @@
+{
+  "en": {
+    "title": "Your files.",
+    "accent": "In your colors.",
+    "lead": "A fast file manager made for the keyboard and for Hyprland, with its own icons and a color for each folder.",
+    "features": [
+      {
+        "title": "A color for each folder",
+        "text": "Pick one of ten colors or the theme color for some folders or for all of them. The color stays when you rename or move a folder."
+      },
+      {
+        "title": "Its own icons",
+        "text": "Drawings made for ARGVUS Files tell folders and file types apart at a glance, on dark and light themes."
+      },
+      {
+        "title": "Tabs and two panes",
+        "text": "Keep folders in tabs or side by side, and copy or move files from one pane to the other with a key."
+      },
+      {
+        "title": "Undo what you did",
+        "text": "Copy, move, rename or send to the trash, and take it back with Ctrl+Z."
+      },
+      {
+        "title": "A look before opening",
+        "text": "Press Space to preview text, images and folders without starting another application."
+      },
+      {
+        "title": "The same window in your apps",
+        "text": "Applications that use the desktop portal open and save files with the same icons and colors."
+      }
+    ],
+    "captions": [
+      "Ten colors, the theme color and the default",
+      "Two folders side by side"
+    ],
+    "alts": [
+      "ARGVUS Files showing the home folder with colored folders and the list of places",
+      "Page to choose the color of a folder in ARGVUS Files",
+      "ARGVUS Files with two panes, one with folders and the other with files of several types"
+    ],
+    "note": "ARGVUS Files is an independent project and also works without the ARGVUS desktop.",
+    "cta": "Explore ARGVUS Files"
+  },
+  "pt-br": {
+    "title": "Seus arquivos.",
+    "accent": "Nas suas cores.",
+    "lead": "Um gerenciador de arquivos rápido, feito para o teclado e para o Hyprland, com ícones próprios e uma cor para cada pasta.",
+    "features": [
+      {
+        "title": "Uma cor para cada pasta",
+        "text": "Escolha uma de dez cores ou a cor do tema para algumas pastas ou para todas. A cor continua quando você renomeia ou move a pasta."
+      },
+      {
+        "title": "Ícones próprios",
+        "text": "Desenhos feitos para o ARGVUS Files diferenciam pastas e tipos de arquivo de relance, em temas escuros e claros."
+      },
+      {
+        "title": "Abas e dois painéis",
+        "text": "Mantenha pastas em abas ou lado a lado e copie ou mova arquivos de um painel para o outro com uma tecla."
+      },
+      {
+        "title": "Desfaça o que fez",
+        "text": "Copie, mova, renomeie ou envie para a lixeira e volte atrás com Ctrl+Z."
+      },
+      {
+        "title": "Veja antes de abrir",
+        "text": "Pressione Espaço para pré-visualizar textos, imagens e pastas sem abrir outro aplicativo."
+      },
+      {
+        "title": "A mesma janela nos seus aplicativos",
+        "text": "Aplicativos que usam o portal do desktop abrem e salvam arquivos com os mesmos ícones e cores."
+      }
+    ],
+    "captions": [
+      "Dez cores, a cor do tema e o padrão",
+      "Duas pastas lado a lado"
+    ],
+    "alts": [
+      "ARGVUS Files mostrando a pasta pessoal com pastas coloridas e a lista de locais",
+      "Página para escolher a cor de uma pasta no ARGVUS Files",
+      "ARGVUS Files com dois painéis, um com pastas e outro com arquivos de vários tipos"
+    ],
+    "note": "O ARGVUS Files é um projeto independente e também funciona sem o desktop ARGVUS.",
+    "cta": "Conheça o ARGVUS Files"
+  },
+  "pt-pt": {
+    "title": "Os seus ficheiros.",
+    "accent": "Nas suas cores.",
+    "lead": "Um gestor de ficheiros rápido, feito para o teclado e para o Hyprland, com ícones próprios e uma cor para cada pasta.",
+    "features": [
+      {
+        "title": "Uma cor para cada pasta",
+        "text": "Escolha uma de dez cores ou a cor do tema para algumas pastas ou para todas. A cor mantém-se quando muda o nome da pasta ou a move."
+      },
+      {
+        "title": "Ícones próprios",
+        "text": "Desenhos feitos para o ARGVUS Files distinguem pastas e tipos de ficheiro num relance, em temas escuros e claros."
+      },
+      {
+        "title": "Separadores e dois painéis",
+        "text": "Mantenha pastas em separadores ou lado a lado e copie ou mova ficheiros de um painel para o outro com uma tecla."
+      },
+      {
+        "title": "Anule o que fez",
+        "text": "Copie, mova, mude o nome ou envie para o lixo e volte atrás com Ctrl+Z."
+      },
+      {
+        "title": "Veja antes de abrir",
+        "text": "Prima Espaço para pré-visualizar textos, imagens e pastas sem abrir outra aplicação."
+      },
+      {
+        "title": "A mesma janela nas suas aplicações",
+        "text": "As aplicações que usam o portal do ambiente de trabalho abrem e guardam ficheiros com os mesmos ícones e cores."
+      }
+    ],
+    "captions": [
+      "Dez cores, a cor do tema e a predefinição",
+      "Duas pastas lado a lado"
+    ],
+    "alts": [
+      "ARGVUS Files a mostrar a pasta pessoal com pastas coloridas e a lista de locais",
+      "Página para escolher a cor de uma pasta no ARGVUS Files",
+      "ARGVUS Files com dois painéis, um com pastas e outro com ficheiros de vários tipos"
+    ],
+    "note": "O ARGVUS Files é um projeto independente e também funciona sem o ambiente de trabalho ARGVUS.",
+    "cta": "Conheça o ARGVUS Files"
+  },
+  "es": {
+    "title": "Tus archivos.",
+    "accent": "Con tus colores.",
+    "lead": "Un gestor de archivos rápido, pensado para el teclado y para Hyprland, con iconos propios y un color para cada carpeta.",
+    "features": [
+      {
+        "title": "Un color para cada carpeta",
+        "text": "Elige uno de diez colores o el color del tema para algunas carpetas o para todas. El color se mantiene al renombrar o mover la carpeta."
+      },
+      {
+        "title": "Iconos propios",
+        "text": "Dibujos hechos para ARGVUS Files distinguen carpetas y tipos de archivo de un vistazo, en temas oscuros y claros."
+      },
+      {
+        "title": "Pestañas y dos paneles",
+        "text": "Ten las carpetas en pestañas o una al lado de la otra y copia o mueve archivos entre paneles con una tecla."
+      },
+      {
+        "title": "Deshaz lo que hiciste",
+        "text": "Copia, mueve, renombra o envía a la papelera, y vuelve atrás con Ctrl+Z."
+      },
+      {
+        "title": "Mira antes de abrir",
+        "text": "Pulsa Espacio para ver textos, imágenes y carpetas sin abrir otra aplicación."
+      },
+      {
+        "title": "La misma ventana en tus aplicaciones",
+        "text": "Las aplicaciones que usan el portal del escritorio abren y guardan archivos con los mismos iconos y colores."
+      }
+    ],
+    "captions": [
+      "Diez colores, el color del tema y el predeterminado",
+      "Dos carpetas una al lado de la otra"
+    ],
+    "alts": [
+      "ARGVUS Files con la carpeta personal, carpetas de colores y la lista de lugares",
+      "Página para elegir el color de una carpeta en ARGVUS Files",
+      "ARGVUS Files con dos paneles, uno con carpetas y otro con archivos de varios tipos"
+    ],
+    "note": "ARGVUS Files es un proyecto independiente y también funciona sin el escritorio ARGVUS.",
+    "cta": "Descubre ARGVUS Files"
+  },
+  "fr": {
+    "title": "Vos fichiers.",
+    "accent": "À vos couleurs.",
+    "lead": "Un gestionnaire de fichiers rapide, pensé pour le clavier et pour Hyprland, avec ses propres icônes et une couleur pour chaque dossier.",
+    "features": [
+      {
+        "title": "Une couleur par dossier",
+        "text": "Choisissez l’une des dix couleurs ou la couleur du thème pour certains dossiers ou pour tous. La couleur reste quand vous renommez ou déplacez le dossier."
+      },
+      {
+        "title": "Ses propres icônes",
+        "text": "Des dessins créés pour ARGVUS Files distinguent les dossiers et les types de fichiers d’un coup d’œil, en thème sombre ou clair."
+      },
+      {
+        "title": "Onglets et deux volets",
+        "text": "Gardez vos dossiers dans des onglets ou côte à côte, et copiez ou déplacez des fichiers d’un volet à l’autre avec une touche."
+      },
+      {
+        "title": "Annulez vos actions",
+        "text": "Copiez, déplacez, renommez ou mettez à la corbeille, puis revenez en arrière avec Ctrl+Z."
+      },
+      {
+        "title": "Un aperçu avant d’ouvrir",
+        "text": "Appuyez sur Espace pour voir textes, images et dossiers sans lancer une autre application."
+      },
+      {
+        "title": "La même fenêtre dans vos applications",
+        "text": "Les applications qui utilisent le portail du bureau ouvrent et enregistrent les fichiers avec les mêmes icônes et couleurs."
+      }
+    ],
+    "captions": [
+      "Dix couleurs, la couleur du thème et la valeur par défaut",
+      "Deux dossiers côte à côte"
+    ],
+    "alts": [
+      "ARGVUS Files affichant le dossier personnel avec des dossiers colorés et la liste des emplacements",
+      "Page de choix de la couleur d’un dossier dans ARGVUS Files",
+      "ARGVUS Files avec deux volets, l’un avec des dossiers et l’autre avec des fichiers de plusieurs types"
+    ],
+    "note": "ARGVUS Files est un projet indépendant et fonctionne aussi sans le bureau ARGVUS.",
+    "cta": "Découvrir ARGVUS Files"
+  },
+  "it": {
+    "title": "I tuoi file.",
+    "accent": "Nei tuoi colori.",
+    "lead": "Un gestore di file veloce, pensato per la tastiera e per Hyprland, con icone proprie e un colore per ogni cartella.",
+    "features": [
+      {
+        "title": "Un colore per ogni cartella",
+        "text": "Scegli uno dei dieci colori o il colore del tema per alcune cartelle o per tutte. Il colore resta quando rinomini o sposti la cartella."
+      },
+      {
+        "title": "Icone proprie",
+        "text": "Disegni creati per ARGVUS Files distinguono a colpo d’occhio cartelle e tipi di file, con temi scuri e chiari."
+      },
+      {
+        "title": "Schede e due pannelli",
+        "text": "Tieni le cartelle in schede o affiancate, e copia o sposta i file da un pannello all’altro con un tasto."
+      },
+      {
+        "title": "Annulla ciò che hai fatto",
+        "text": "Copia, sposta, rinomina o metti nel cestino, e torna indietro con Ctrl+Z."
+      },
+      {
+        "title": "Uno sguardo prima di aprire",
+        "text": "Premi Spazio per vedere testi, immagini e cartelle senza avviare un’altra applicazione."
+      },
+      {
+        "title": "La stessa finestra nelle tue applicazioni",
+        "text": "Le applicazioni che usano il portale del desktop aprono e salvano i file con le stesse icone e gli stessi colori."
+      }
+    ],
+    "captions": [
+      "Dieci colori, il colore del tema e quello predefinito",
+      "Due cartelle affiancate"
+    ],
+    "alts": [
+      "ARGVUS Files con la cartella personale, cartelle colorate e l’elenco delle posizioni",
+      "Pagina per scegliere il colore di una cartella in ARGVUS Files",
+      "ARGVUS Files con due pannelli, uno con cartelle e l’altro con file di vari tipi"
+    ],
+    "note": "ARGVUS Files è un progetto indipendente e funziona anche senza il desktop ARGVUS.",
+    "cta": "Scopri ARGVUS Files"
+  },
+  "de": {
+    "title": "Deine Dateien.",
+    "accent": "In deinen Farben.",
+    "lead": "Ein schneller Dateimanager für die Tastatur und für Hyprland, mit eigenen Symbolen und einer Farbe für jeden Ordner.",
+    "features": [
+      {
+        "title": "Eine Farbe für jeden Ordner",
+        "text": "Wähle eine von zehn Farben oder die Farbe des Themas für einzelne oder alle Ordner. Die Farbe bleibt beim Umbenennen und Verschieben erhalten."
+      },
+      {
+        "title": "Eigene Symbole",
+        "text": "Für ARGVUS Files gezeichnete Symbole zeigen Ordner und Dateitypen auf einen Blick, in dunklen und hellen Themen."
+      },
+      {
+        "title": "Tabs und zwei Bereiche",
+        "text": "Halte Ordner in Tabs oder nebeneinander offen und kopiere oder verschiebe Dateien mit einer Taste in den anderen Bereich."
+      },
+      {
+        "title": "Rückgängig machen",
+        "text": "Kopiere, verschiebe, benenne um oder lege in den Papierkorb und nimm es mit Strg+Z zurück."
+      },
+      {
+        "title": "Ein Blick vor dem Öffnen",
+        "text": "Drücke die Leertaste, um Texte, Bilder und Ordner ohne eine andere Anwendung anzusehen."
+      },
+      {
+        "title": "Dasselbe Fenster in deinen Anwendungen",
+        "text": "Anwendungen, die das Desktop-Portal nutzen, öffnen und speichern Dateien mit denselben Symbolen und Farben."
+      }
+    ],
+    "captions": [
+      "Zehn Farben, die Farbe des Themas und der Standard",
+      "Zwei Ordner nebeneinander"
+    ],
+    "alts": [
+      "ARGVUS Files mit dem persönlichen Ordner, farbigen Ordnern und der Liste der Orte",
+      "Seite zur Wahl der Ordnerfarbe in ARGVUS Files",
+      "ARGVUS Files mit zwei Bereichen, einer mit Ordnern und einer mit Dateien verschiedener Typen"
+    ],
+    "note": "ARGVUS Files ist ein eigenständiges Projekt und funktioniert auch ohne den ARGVUS-Desktop.",
+    "cta": "ARGVUS Files entdecken"
+  },
+  "zh": {
+    "title": "你的文件，",
+    "accent": "你的色彩。",
+    "lead": "为键盘和 Hyprland 打造的快速文件管理器，拥有自己的图标，并可为每个文件夹设置颜色。",
+    "features": [
+      {
+        "title": "每个文件夹一种颜色",
+        "text": "为部分或全部文件夹选择十种颜色之一或主题颜色。重命名或移动文件夹后，颜色依然保留。"
+      },
+      {
+        "title": "专属图标",
+        "text": "为 ARGVUS Files 绘制的图标让文件夹和文件类型一目了然，适用于深色和浅色主题。"
+      },
+      {
+        "title": "标签页与双窗格",
+        "text": "用标签页或并排方式打开文件夹，按一个键即可在窗格之间复制或移动文件。"
+      },
+      {
+        "title": "撤销操作",
+        "text": "复制、移动、重命名或移到回收站后，都可以用 Ctrl+Z 撤销。"
+      },
+      {
+        "title": "打开前先预览",
+        "text": "按空格键即可预览文本、图像和文件夹，无需启动其他应用。"
+      },
+      {
+        "title": "应用中的同一窗口",
+        "text": "使用桌面门户的应用会以相同的图标和颜色打开和保存文件。"
+      }
+    ],
+    "captions": [
+      "十种颜色、主题颜色和默认颜色",
+      "并排显示两个文件夹"
+    ],
+    "alts": [
+      "ARGVUS Files 显示主文件夹、彩色文件夹和位置列表",
+      "ARGVUS Files 中选择文件夹颜色的页面",
+      "ARGVUS Files 的双窗格，一侧是文件夹，另一侧是多种类型的文件"
+    ],
+    "note": "ARGVUS Files 是独立项目，没有 ARGVUS 桌面也能使用。",
+    "cta": "了解 ARGVUS Files"
+  },
+  "ja": {
+    "title": "あなたのファイルを、",
+    "accent": "あなたの色で。",
+    "lead": "キーボードと Hyprland のために作られた高速なファイルマネージャー。独自のアイコンを備え、フォルダーごとに色を選べます。",
+    "features": [
+      {
+        "title": "フォルダーごとの色",
+        "text": "一部またはすべてのフォルダーに、10 色またはテーマの色を選べます。名前を変えても移動しても色はそのままです。"
+      },
+      {
+        "title": "独自のアイコン",
+        "text": "ARGVUS Files のために描かれたアイコンで、フォルダーやファイルの種類がひと目でわかります。暗いテーマにも明るいテーマにも対応します。"
+      },
+      {
+        "title": "タブと 2 つのペイン",
+        "text": "フォルダーをタブや左右に並べて開き、キー 1 つでもう一方のペインへコピーや移動ができます。"
+      },
+      {
+        "title": "操作を元に戻す",
+        "text": "コピー、移動、名前の変更、ゴミ箱への移動は Ctrl+Z で元に戻せます。"
+      },
+      {
+        "title": "開く前に確認",
+        "text": "スペースキーを押すと、別のアプリを起動せずにテキスト、画像、フォルダーをプレビューできます。"
+      },
+      {
+        "title": "アプリでも同じウィンドウ",
+        "text": "デスクトップポータルを使うアプリは、同じアイコンと色でファイルを開き、保存します。"
+      }
+    ],
+    "captions": [
+      "10 色とテーマの色、既定の色",
+      "2 つのフォルダーを並べて表示"
+    ],
+    "alts": [
+      "色付きのフォルダーと場所の一覧を表示した ARGVUS Files のホームフォルダー",
+      "ARGVUS Files でフォルダーの色を選ぶページ",
+      "2 つのペインにフォルダーとさまざまな種類のファイルを表示した ARGVUS Files"
+    ],
+    "note": "ARGVUS Files は独立したプロジェクトで、ARGVUS デスクトップがなくても動作します。",
+    "cta": "ARGVUS Files を見る"
+  },
+  "ko": {
+    "title": "내 파일을",
+    "accent": "내 색으로.",
+    "lead": "키보드와 Hyprland에 맞춘 빠른 파일 관리자입니다. 고유한 아이콘을 갖추고 폴더마다 색을 정할 수 있습니다.",
+    "features": [
+      {
+        "title": "폴더마다 다른 색",
+        "text": "일부 또는 모든 폴더에 열 가지 색이나 테마 색을 선택하세요. 폴더의 이름을 바꾸거나 옮겨도 색이 유지됩니다."
+      },
+      {
+        "title": "고유한 아이콘",
+        "text": "ARGVUS Files를 위해 그린 아이콘으로 어두운 테마와 밝은 테마 모두에서 폴더와 파일 형식을 한눈에 구분합니다."
+      },
+      {
+        "title": "탭과 두 개의 창",
+        "text": "폴더를 탭이나 나란히 열어 두고, 키 하나로 다른 창에 파일을 복사하거나 옮기세요."
+      },
+      {
+        "title": "작업 실행 취소",
+        "text": "복사, 이동, 이름 바꾸기, 휴지통으로 보내기를 Ctrl+Z로 되돌릴 수 있습니다."
+      },
+      {
+        "title": "열기 전에 미리 보기",
+        "text": "스페이스 키를 누르면 다른 앱을 실행하지 않고 텍스트, 이미지, 폴더를 미리 볼 수 있습니다."
+      },
+      {
+        "title": "앱에서도 같은 창",
+        "text": "데스크톱 포털을 사용하는 앱은 같은 아이콘과 색으로 파일을 열고 저장합니다."
+      }
+    ],
+    "captions": [
+      "열 가지 색, 테마 색, 기본값",
+      "나란히 놓인 두 폴더"
+    ],
+    "alts": [
+      "색이 있는 폴더와 위치 목록이 보이는 ARGVUS Files의 홈 폴더",
+      "ARGVUS Files에서 폴더 색을 고르는 페이지",
+      "한쪽에는 폴더, 다른 쪽에는 여러 형식의 파일이 있는 ARGVUS Files의 두 창"
+    ],
+    "note": "ARGVUS Files는 독립 프로젝트이며 ARGVUS 데스크톱 없이도 작동합니다.",
+    "cta": "ARGVUS Files 살펴보기"
+  },
+  "ru": {
+    "title": "Ваши файлы.",
+    "accent": "В ваших цветах.",
+    "lead": "Быстрый файловый менеджер для клавиатуры и Hyprland с собственными значками и цветом для каждой папки.",
+    "features": [
+      {
+        "title": "Цвет для каждой папки",
+        "text": "Выберите один из десяти цветов или цвет темы для отдельных папок или для всех. Цвет сохраняется при переименовании и перемещении папки."
+      },
+      {
+        "title": "Собственные значки",
+        "text": "Значки, нарисованные для ARGVUS Files, помогают сразу различать папки и типы файлов в тёмных и светлых темах."
+      },
+      {
+        "title": "Вкладки и две панели",
+        "text": "Держите папки во вкладках или рядом и одной клавишей копируйте или перемещайте файлы между панелями."
+      },
+      {
+        "title": "Отмена действий",
+        "text": "Копируйте, перемещайте, переименовывайте или отправляйте в корзину и отменяйте это с помощью Ctrl+Z."
+      },
+      {
+        "title": "Просмотр до открытия",
+        "text": "Нажмите пробел, чтобы посмотреть текст, изображения и папки, не запуская другое приложение."
+      },
+      {
+        "title": "То же окно в приложениях",
+        "text": "Приложения, использующие портал рабочего стола, открывают и сохраняют файлы с теми же значками и цветами."
+      }
+    ],
+    "captions": [
+      "Десять цветов, цвет темы и цвет по умолчанию",
+      "Две папки рядом"
+    ],
+    "alts": [
+      "ARGVUS Files с домашней папкой, цветными папками и списком мест",
+      "Страница выбора цвета папки в ARGVUS Files",
+      "ARGVUS Files с двумя панелями: в одной папки, в другой файлы разных типов"
+    ],
+    "note": "ARGVUS Files — независимый проект, он работает и без рабочего стола ARGVUS.",
+    "cta": "Узнать об ARGVUS Files"
+  },
+  "hi": {
+    "title": "आपकी फ़ाइलें।",
+    "accent": "आपके रंगों में।",
+    "lead": "कीबोर्ड और Hyprland के लिए बना तेज़ फ़ाइल प्रबंधक, जिसके अपने आइकन हैं और हर फ़ोल्डर का अपना रंग हो सकता है।",
+    "features": [
+      {
+        "title": "हर फ़ोल्डर का रंग",
+        "text": "कुछ या सभी फ़ोल्डरों के लिए दस रंगों में से एक या थीम का रंग चुनें। फ़ोल्डर का नाम बदलने या उसे ले जाने पर भी रंग बना रहता है।"
+      },
+      {
+        "title": "अपने आइकन",
+        "text": "ARGVUS Files के लिए बनाए गए आइकन गहरे और हल्के थीम में फ़ोल्डर और फ़ाइल प्रकार एक नज़र में अलग दिखाते हैं।"
+      },
+      {
+        "title": "टैब और दो पैनल",
+        "text": "फ़ोल्डरों को टैब में या साथ-साथ रखें और एक कुंजी से फ़ाइलें दूसरे पैनल में कॉपी करें या ले जाएँ।"
+      },
+      {
+        "title": "किया हुआ वापस लें",
+        "text": "कॉपी करें, ले जाएँ, नाम बदलें या रद्दी में भेजें, और Ctrl+Z से वापस लें।"
+      },
+      {
+        "title": "खोलने से पहले देखें",
+        "text": "कोई दूसरा ऐप खोले बिना टेक्स्ट, चित्र और फ़ोल्डर देखने के लिए Space दबाएँ।"
+      },
+      {
+        "title": "आपके ऐप में वही विंडो",
+        "text": "डेस्कटॉप पोर्टल का उपयोग करने वाले ऐप उन्हीं आइकन और रंगों के साथ फ़ाइलें खोलते और सहेजते हैं।"
+      }
+    ],
+    "captions": [
+      "दस रंग, थीम का रंग और डिफ़ॉल्ट",
+      "साथ-साथ दो फ़ोल्डर"
+    ],
+    "alts": [
+      "रंगीन फ़ोल्डरों और स्थानों की सूची के साथ होम फ़ोल्डर दिखाता ARGVUS Files",
+      "ARGVUS Files में फ़ोल्डर का रंग चुनने का पृष्ठ",
+      "दो पैनल वाला ARGVUS Files, एक में फ़ोल्डर और दूसरे में कई प्रकार की फ़ाइलें"
+    ],
+    "note": "ARGVUS Files एक स्वतंत्र प्रोजेक्ट है और ARGVUS डेस्कटॉप के बिना भी चलता है।",
+    "cta": "ARGVUS Files देखें"
+  },
+  "ar": {
+    "title": "ملفاتك.",
+    "accent": "بألوانك.",
+    "lead": "مدير ملفات سريع مصمم للوحة المفاتيح ولبيئة Hyprland، بأيقونات خاصة به ولون لكل مجلد.",
+    "features": [
+      {
+        "title": "لون لكل مجلد",
+        "text": "اختر أحد عشرة ألوان أو لون السمة لبعض المجلدات أو لجميعها. يبقى اللون عند إعادة تسمية المجلد أو نقله."
+      },
+      {
+        "title": "أيقونات خاصة",
+        "text": "رسوم صُممت لأجل ARGVUS Files تميّز المجلدات وأنواع الملفات بنظرة واحدة، في السمات الداكنة والفاتحة."
+      },
+      {
+        "title": "ألسنة وجزءان",
+        "text": "أبقِ المجلدات في ألسنة أو جنبًا إلى جنب، وانسخ الملفات أو انقلها من جزء إلى آخر بمفتاح واحد."
+      },
+      {
+        "title": "تراجع عمّا فعلت",
+        "text": "انسخ أو انقل أو أعد التسمية أو أرسل إلى سلة المهملات، ثم تراجع باستخدام Ctrl+Z."
+      },
+      {
+        "title": "نظرة قبل الفتح",
+        "text": "اضغط مفتاح المسافة لمعاينة النصوص والصور والمجلدات دون تشغيل تطبيق آخر."
+      },
+      {
+        "title": "النافذة نفسها في تطبيقاتك",
+        "text": "التطبيقات التي تستخدم بوابة سطح المكتب تفتح الملفات وتحفظها بالأيقونات والألوان نفسها."
+      }
+    ],
+    "captions": [
+      "عشرة ألوان ولون السمة واللون الافتراضي",
+      "مجلدان جنبًا إلى جنب"
+    ],
+    "alts": [
+      "ARGVUS Files يعرض المجلد الشخصي بمجلدات ملونة وقائمة الأماكن",
+      "صفحة اختيار لون المجلد في ARGVUS Files",
+      "ARGVUS Files بجزأين، أحدهما فيه مجلدات والآخر فيه ملفات من أنواع مختلفة"
+    ],
+    "note": "ARGVUS Files مشروع مستقل ويعمل أيضًا دون سطح مكتب ARGVUS.",
+    "cta": "استكشف ARGVUS Files"
+  },
+  "bn": {
+    "title": "আপনার ফাইল।",
+    "accent": "আপনার রঙে।",
+    "lead": "কিবোর্ড ও Hyprland-এর জন্য তৈরি দ্রুত ফাইল ম্যানেজার, যার নিজস্ব আইকন আছে এবং প্রতিটি ফোল্ডারের আলাদা রঙ হতে পারে।",
+    "features": [
+      {
+        "title": "প্রতিটি ফোল্ডারের রঙ",
+        "text": "কিছু বা সব ফোল্ডারের জন্য দশটি রঙের একটি অথবা থিমের রঙ বেছে নিন। ফোল্ডারের নাম বদলালে বা সরালেও রঙ থেকে যায়।"
+      },
+      {
+        "title": "নিজস্ব আইকন",
+        "text": "ARGVUS Files-এর জন্য আঁকা আইকন গাঢ় ও হালকা থিমে ফোল্ডার ও ফাইলের ধরন এক নজরে আলাদা করে।"
+      },
+      {
+        "title": "ট্যাব ও দুটি প্যানেল",
+        "text": "ফোল্ডার ট্যাবে বা পাশাপাশি রাখুন এবং একটি কী দিয়ে অন্য প্যানেলে ফাইল কপি করুন বা সরান।"
+      },
+      {
+        "title": "কাজ ফিরিয়ে নিন",
+        "text": "কপি করুন, সরান, নাম বদলান বা ট্র্যাশে পাঠান, তারপর Ctrl+Z দিয়ে ফিরিয়ে নিন।"
+      },
+      {
+        "title": "খোলার আগে দেখুন",
+        "text": "অন্য অ্যাপ না খুলেই লেখা, ছবি ও ফোল্ডার দেখতে Space চাপুন।"
+      },
+      {
+        "title": "আপনার অ্যাপেও একই উইন্ডো",
+        "text": "ডেস্কটপ পোর্টাল ব্যবহারকারী অ্যাপ একই আইকন ও রঙে ফাইল খোলে ও সংরক্ষণ করে।"
+      }
+    ],
+    "captions": [
+      "দশটি রঙ, থিমের রঙ ও ডিফল্ট",
+      "পাশাপাশি দুটি ফোল্ডার"
+    ],
+    "alts": [
+      "রঙিন ফোল্ডার ও স্থানের তালিকাসহ হোম ফোল্ডার দেখাচ্ছে ARGVUS Files",
+      "ARGVUS Files-এ ফোল্ডারের রঙ বাছাইয়ের পৃষ্ঠা",
+      "দুটি প্যানেলসহ ARGVUS Files, একটিতে ফোল্ডার ও অন্যটিতে নানা ধরনের ফাইল"
+    ],
+    "note": "ARGVUS Files একটি স্বাধীন প্রকল্প এবং ARGVUS ডেস্কটপ ছাড়াও কাজ করে।",
+    "cta": "ARGVUS Files দেখুন"
+  },
+  "id": {
+    "title": "Berkas Anda.",
+    "accent": "Dengan warna Anda.",
+    "lead": "Manajer berkas cepat yang dibuat untuk papan ketik dan Hyprland, dengan ikon sendiri dan warna untuk setiap folder.",
+    "features": [
+      {
+        "title": "Warna untuk setiap folder",
+        "text": "Pilih satu dari sepuluh warna atau warna tema untuk beberapa atau semua folder. Warna tetap ada saat folder diganti namanya atau dipindahkan."
+      },
+      {
+        "title": "Ikon sendiri",
+        "text": "Gambar yang dibuat untuk ARGVUS Files membedakan folder dan jenis berkas dalam sekali lihat, pada tema gelap dan terang."
+      },
+      {
+        "title": "Tab dan dua panel",
+        "text": "Buka folder dalam tab atau berdampingan, lalu salin atau pindahkan berkas ke panel lain dengan satu tombol."
+      },
+      {
+        "title": "Urungkan tindakan",
+        "text": "Salin, pindahkan, ganti nama, atau buang ke tempat sampah, lalu urungkan dengan Ctrl+Z."
+      },
+      {
+        "title": "Lihat sebelum membuka",
+        "text": "Tekan Spasi untuk melihat teks, gambar, dan folder tanpa menjalankan aplikasi lain."
+      },
+      {
+        "title": "Jendela yang sama di aplikasi Anda",
+        "text": "Aplikasi yang memakai portal desktop membuka dan menyimpan berkas dengan ikon dan warna yang sama."
+      }
+    ],
+    "captions": [
+      "Sepuluh warna, warna tema, dan bawaan",
+      "Dua folder berdampingan"
+    ],
+    "alts": [
+      "ARGVUS Files menampilkan folder pribadi dengan folder berwarna dan daftar tempat",
+      "Halaman untuk memilih warna folder di ARGVUS Files",
+      "ARGVUS Files dengan dua panel, satu berisi folder dan satu berisi berkas berbagai jenis"
+    ],
+    "note": "ARGVUS Files adalah proyek mandiri dan juga berjalan tanpa desktop ARGVUS.",
+    "cta": "Jelajahi ARGVUS Files"
+  },
+  "ur": {
+    "title": "آپ کی فائلیں۔",
+    "accent": "آپ کے رنگوں میں۔",
+    "lead": "کی بورڈ اور Hyprland کے لیے بنایا گیا تیز فائل مینیجر، جس کے اپنے آئیکن ہیں اور ہر فولڈر کا اپنا رنگ ہو سکتا ہے۔",
+    "features": [
+      {
+        "title": "ہر فولڈر کا رنگ",
+        "text": "کچھ یا تمام فولڈرز کے لیے دس رنگوں میں سے ایک یا تھیم کا رنگ چنیں۔ فولڈر کا نام بدلنے یا اسے منتقل کرنے پر بھی رنگ برقرار رہتا ہے۔"
+      },
+      {
+        "title": "اپنے آئیکن",
+        "text": "ARGVUS Files کے لیے بنائے گئے آئیکن گہرے اور ہلکے تھیمز میں فولڈرز اور فائلوں کی اقسام ایک نظر میں الگ دکھاتے ہیں۔"
+      },
+      {
+        "title": "ٹیب اور دو پینل",
+        "text": "فولڈرز کو ٹیبز میں یا ساتھ ساتھ رکھیں اور ایک کلید سے فائلیں دوسرے پینل میں کاپی یا منتقل کریں۔"
+      },
+      {
+        "title": "کیا ہوا واپس لیں",
+        "text": "کاپی، منتقل، نام تبدیل یا ردی میں ڈالیں، پھر Ctrl+Z سے واپس لیں۔"
+      },
+      {
+        "title": "کھولنے سے پہلے دیکھیں",
+        "text": "دوسری ایپ کھولے بغیر متن، تصاویر اور فولڈرز دیکھنے کے لیے Space دبائیں۔"
+      },
+      {
+        "title": "آپ کی ایپس میں وہی ونڈو",
+        "text": "ڈیسک ٹاپ پورٹل استعمال کرنے والی ایپس انہی آئیکنز اور رنگوں کے ساتھ فائلیں کھولتی اور محفوظ کرتی ہیں۔"
+      }
+    ],
+    "captions": [
+      "دس رنگ، تھیم کا رنگ اور ڈیفالٹ",
+      "ساتھ ساتھ دو فولڈر"
+    ],
+    "alts": [
+      "رنگین فولڈرز اور مقامات کی فہرست کے ساتھ ہوم فولڈر دکھاتا ARGVUS Files",
+      "ARGVUS Files میں فولڈر کا رنگ چننے کا صفحہ",
+      "دو پینلز والا ARGVUS Files، ایک میں فولڈر اور دوسرے میں مختلف اقسام کی فائلیں"
+    ],
+    "note": "ARGVUS Files ایک آزاد منصوبہ ہے اور ARGVUS ڈیسک ٹاپ کے بغیر بھی چلتا ہے۔",
+    "cta": "ARGVUS Files دیکھیں"
+  },
+  "vi": {
+    "title": "Tệp của bạn.",
+    "accent": "Theo màu của bạn.",
+    "lead": "Trình quản lý tệp nhanh, dành cho bàn phím và Hyprland, có biểu tượng riêng và màu cho từng thư mục.",
+    "features": [
+      {
+        "title": "Màu cho từng thư mục",
+        "text": "Chọn một trong mười màu hoặc màu của chủ đề cho một số hoặc tất cả thư mục. Màu được giữ khi bạn đổi tên hoặc di chuyển thư mục."
+      },
+      {
+        "title": "Biểu tượng riêng",
+        "text": "Các hình vẽ dành cho ARGVUS Files giúp phân biệt thư mục và loại tệp ngay khi nhìn, trên chủ đề tối và sáng."
+      },
+      {
+        "title": "Thẻ và hai khung",
+        "text": "Mở thư mục trong các thẻ hoặc cạnh nhau, rồi sao chép hoặc di chuyển tệp sang khung kia bằng một phím."
+      },
+      {
+        "title": "Hoàn tác việc đã làm",
+        "text": "Sao chép, di chuyển, đổi tên hoặc bỏ vào thùng rác, rồi hoàn tác bằng Ctrl+Z."
+      },
+      {
+        "title": "Xem trước khi mở",
+        "text": "Nhấn phím cách để xem văn bản, hình ảnh và thư mục mà không cần mở ứng dụng khác."
+      },
+      {
+        "title": "Cùng một cửa sổ trong ứng dụng",
+        "text": "Các ứng dụng dùng cổng của môi trường desktop mở và lưu tệp với cùng biểu tượng và màu sắc."
+      }
+    ],
+    "captions": [
+      "Mười màu, màu của chủ đề và mặc định",
+      "Hai thư mục cạnh nhau"
+    ],
+    "alts": [
+      "ARGVUS Files hiển thị thư mục cá nhân với các thư mục có màu và danh sách vị trí",
+      "Trang chọn màu thư mục trong ARGVUS Files",
+      "ARGVUS Files với hai khung, một bên là thư mục và một bên là nhiều loại tệp"
+    ],
+    "note": "ARGVUS Files là dự án độc lập và cũng chạy được khi không có desktop ARGVUS.",
+    "cta": "Khám phá ARGVUS Files"
+  },
+  "tr": {
+    "title": "Dosyaların.",
+    "accent": "Senin renklerinde.",
+    "lead": "Klavye ve Hyprland için yapılmış, kendi simgeleri olan ve her klasöre renk verebilen hızlı bir dosya yöneticisi.",
+    "features": [
+      {
+        "title": "Her klasöre bir renk",
+        "text": "Bazı klasörler veya tümü için on renkten birini ya da tema rengini seç. Klasörü yeniden adlandırsan veya taşısan da renk kalır."
+      },
+      {
+        "title": "Kendi simgeleri",
+        "text": "ARGVUS Files için çizilen simgeler, koyu ve açık temalarda klasörleri ve dosya türlerini bir bakışta ayırır."
+      },
+      {
+        "title": "Sekmeler ve iki bölme",
+        "text": "Klasörleri sekmelerde veya yan yana tut, dosyaları tek tuşla diğer bölmeye kopyala ya da taşı."
+      },
+      {
+        "title": "Yaptığını geri al",
+        "text": "Kopyala, taşı, yeniden adlandır veya çöpe gönder, sonra Ctrl+Z ile geri al."
+      },
+      {
+        "title": "Açmadan önce bak",
+        "text": "Metinleri, görüntüleri ve klasörleri başka uygulama açmadan görmek için Boşluk tuşuna bas."
+      },
+      {
+        "title": "Uygulamalarında aynı pencere",
+        "text": "Masaüstü portalını kullanan uygulamalar dosyaları aynı simge ve renklerle açar ve kaydeder."
+      }
+    ],
+    "captions": [
+      "On renk, tema rengi ve varsayılan",
+      "Yan yana iki klasör"
+    ],
+    "alts": [
+      "Renkli klasörler ve konum listesiyle ev klasörünü gösteren ARGVUS Files",
+      "ARGVUS Files içinde klasör rengi seçme sayfası",
+      "Bir bölmesinde klasörler, diğerinde çeşitli türde dosyalar olan ARGVUS Files"
+    ],
+    "note": "ARGVUS Files bağımsız bir projedir ve ARGVUS masaüstü olmadan da çalışır.",
+    "cta": "ARGVUS Files’ı keşfet"
+  }
+}
