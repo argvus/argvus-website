@@ -512,6 +512,29 @@ export const sidebarConfig = [
             }
           },
           {
+            "slug": "docs/argvus-files",
+            "label": "ARGVUS Files",
+            "translations": {
+              "ar": "ARGVUS Files",
+              "bn-BD": "ARGVUS Files",
+              "de": "ARGVUS Files",
+              "es": "ARGVUS Files",
+              "fr": "ARGVUS Files",
+              "hi-IN": "ARGVUS Files",
+              "id-ID": "ARGVUS Files",
+              "it": "ARGVUS Files",
+              "ja": "ARGVUS Files",
+              "ko": "ARGVUS Files",
+              "pt-BR": "ARGVUS Files",
+              "pt-PT": "ARGVUS Files",
+              "ru": "ARGVUS Files",
+              "tr-TR": "ARGVUS Files",
+              "ur-PK": "ARGVUS Files",
+              "vi-VN": "ARGVUS Files",
+              "zh-CN": "ARGVUS Files"
+            }
+          },
+          {
             "slug": "docs/argvus-todo",
             "label": "ARGVUS TODO",
             "translations": {
@@ -3462,6 +3485,29 @@ export const sidebarConfig = [
           "ur-PK": "ARGVUS Ferret",
           "vi-VN": "ARGVUS Ferret",
           "zh-CN": "ARGVUS Ferret"
+        }
+      },
+      {
+        "slug": "docs/argvus-files",
+        "label": "ARGVUS Files",
+        "translations": {
+          "ar": "ARGVUS Files",
+          "bn-BD": "ARGVUS Files",
+          "de": "ARGVUS Files",
+          "es": "ARGVUS Files",
+          "fr": "ARGVUS Files",
+          "hi-IN": "ARGVUS Files",
+          "id-ID": "ARGVUS Files",
+          "it": "ARGVUS Files",
+          "ja": "ARGVUS Files",
+          "ko": "ARGVUS Files",
+          "pt-BR": "ARGVUS Files",
+          "pt-PT": "ARGVUS Files",
+          "ru": "ARGVUS Files",
+          "tr-TR": "ARGVUS Files",
+          "ur-PK": "ARGVUS Files",
+          "vi-VN": "ARGVUS Files",
+          "zh-CN": "ARGVUS Files"
         }
       },
       {
