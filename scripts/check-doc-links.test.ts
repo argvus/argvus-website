@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { checkDocLinks, extractLinks, resolveLink } from './check-doc-links.ts'
+import { checkDocLinks, docsHomeUrls, extractLinks, resolveLink } from './check-doc-links.ts'
 
 /*
  * Regression tests for the documentation link checker. The first group pins
@@ -48,6 +48,15 @@ test('links inside fenced code and inline code are ignored', () => {
 
   const links = extractLinks(body)
   assert.deepEqual(links, [{ link: '/docs/a/', line: 1 }])
+})
+
+test('the introduction is also served as the documentation home of its locale', () => {
+  const entries = [
+    { slug: 'docs/introduction' },
+    { slug: 'pt/docs/introduction' },
+    { slug: 'docs/argvus-shell/introduction' },
+  ]
+  assert.deepEqual(docsHomeUrls(entries), ['/docs/', '/pt/docs/'])
 })
 
 test('every internal documentation link resolves to a served page', async () => {

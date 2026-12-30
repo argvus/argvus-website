@@ -39,6 +39,13 @@ function pageUrl(entry: ContentEntry): string {
   return `/${entry.slug}/`
 }
 
+/** `generate-docs.ts` also serves each locale's introduction as its documentation home (`/docs/`, `/pt/docs/`). */
+export function docsHomeUrls(entries: Pick<ContentEntry, 'slug'>[]): string[] {
+  return entries
+    .filter((entry) => /(^|\/)docs\/introduction$/.test(entry.slug))
+    .map((entry) => `/${entry.slug.replace(/introduction$/, '')}`)
+}
+
 /** Drops a trailing slash so `/docs/x/` and `/docs/x` compare equal. */
 function normalizePath(path: string): string {
   const trimmed = path.replace(/\/+$/, '')
@@ -107,6 +114,7 @@ function findBrokenLinks(entries: ContentEntry[]): Finding[] {
   const routes = new Set<string>([
     ...SITE_ROUTES.map(normalizePath),
     ...entries.map((entry) => normalizePath(pageUrl(entry))),
+    ...docsHomeUrls(entries).map(normalizePath),
   ])
 
   const broken: Finding[] = []
