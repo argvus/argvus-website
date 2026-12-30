@@ -49,9 +49,9 @@ npm run preview
 
 ### Broken links can fail the build
 
-`check:links` checks every internal link in the loaded documentation and in the landing page links written in `src/**/*.astro`. If any link points to a page that does not exist, the command exits with an error and the build stops.
+`check:links` checks every internal link in the loaded documentation and in the `link('...')` calls in `src/**/*.astro`. If any link points to a page that does not exist, the command exits with an error and the build stops. Each locale's documentation home (`/docs/`, `/pt/docs/`, and so on) counts as an existing page, because `generate:docs` serves the introduction page there.
 
-Those documentation pages come from other ARGVUS repositories. A broken link there blocks this site's build until the link is fixed in the source repository. Run `npm run check:links` on its own to see the list of broken links.
+Those documentation pages come from other ARGVUS repositories. A broken link there blocks this site's build until the link is fixed in the source repository. The deploy workflow runs the same build, so a broken link also stops the deployment. Run `npm run check:links` on its own to see the list of broken links.
 
 ## Commands
 
@@ -99,7 +99,7 @@ The documentation sources are listed in `documentation` in `src/site-config.json
 The loader (`src/lib/documentation/loader.ts`) works like this:
 
 - If the repository exists as a sibling checkout at `../../de/<repository>`, relative to the directory where the command runs, it is read from disk. Run the commands from the project root so this path resolves.
-- Otherwise it is read from GitHub through `url_base`. If the `GITHUB_TOKEN` environment variable is set, it is sent as a bearer token.
+- Otherwise it is read from GitHub through `url_base`. If the `GITHUB_TOKEN` environment variable is set, it is sent as a bearer token. The deploy workflow does not set this variable; it always uses the local checkouts described in the Deployment section.
 - Only `.md` files inside `docs/<locale>/` are read. A locale folder must be one of the locales in `src/lib/documentation/locales.ts`. Other folders, such as `internal`, are skipped with a warning.
 - A project that has no `docs` folder, or that fails to load, is skipped with a warning. The build does not stop for it.
 
@@ -196,7 +196,14 @@ Setting `"maintenance": true` in `src/site-config.json` makes the site middlewar
 
 ## Deployment
 
-`.github/workflows/deploy.yml` runs on every push to `main` and can also be started by hand. It installs the dependencies with `npm ci`, runs `npm run build` with the `GITHUB_TOKEN` secret, and publishes `dist/` to the `main` branch of `argvus/argvus.github.io` using a deploy key from the `DEPLOY_SSH_KEY` secret. Each deploy replaces the published files.
+`.github/workflows/deploy.yml` runs on every push to `main` of this repository and can also be started by hand. It does the following:
+
+1. Checks out this repository at `web/argvus-website`.
+2. Clones each repository listed in `documentation.projects` into `de/`, at the branch set in its `branch` field, with a shallow sparse clone of its `path` folder and of the `philosophy` folder (read by the Philosophy page). If a clone fails, the deployment stops.
+3. Installs the dependencies with `npm ci` and runs `npm run build`. The build does not receive `GITHUB_TOKEN`: the documentation is read from the clones on disk, not from the GitHub API, whose hourly limit is lower than the number of documentation files.
+4. Publishes `dist/` to the `main` branch of `argvus/argvus.github.io` using a deploy key from the `DEPLOY_SSH_KEY` secret. Each deploy replaces the published files.
+
+Documentation changes reach the site only after they are pushed to the branch named in `src/site-config.json`, which is `main` for every project. A push to another project does not start a site deployment by itself. To publish, push to `main` of this repository or start the workflow by hand.
 
 ## Other configuration
 

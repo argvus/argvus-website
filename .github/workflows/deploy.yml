@@ -13,28 +13,51 @@ concurrency:
   group: site-deploy
   cancel-in-progress: true
 
+env:
+  SITE_DIR: web/argvus-website
+
 jobs:
   build-and-deploy:
     name: Build Astro and publish to argvus.github.io
     runs-on: ubuntu-latest
 
     steps:
+      # The site is checked out at the same depth as in the ARGVUS workspace, so
+      # the documentation loader finds the project repositories in ../../de.
       - name: Checkout site source
         uses: actions/checkout@v4
+        with:
+          path: ${{ env.SITE_DIR }}
+
+      # Cloning avoids the GitHub API, whose hourly limit is lower than the
+      # number of documentation files.
+      - name: Clone the documentation repositories
+        run: |
+          set -euo pipefail
+          mkdir -p de
+          jq -r '.documentation | .url_base as $base | .projects[] | [$base, .repository, .branch, .path] | @tsv' \
+            "$SITE_DIR/src/site-config.json" > "$RUNNER_TEMP/repositories.tsv"
+          while IFS=$'\t' read -r base repository branch path; do
+            git clone --quiet --depth 1 --filter=blob:none --sparse --branch "$branch" \
+              "$base/$repository.git" "de/$repository" < /dev/null
+            # "philosophy" holds the translations of the Philosophy page (argvus only).
+            git -C "de/$repository" sparse-checkout set "$path" philosophy < /dev/null
+          done < "$RUNNER_TEMP/repositories.tsv"
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: ${{ env.SITE_DIR }}/package-lock.json
 
       - name: Install dependencies
+        working-directory: ${{ env.SITE_DIR }}
         run: npm ci
 
       - name: Build site
+        working-directory: ${{ env.SITE_DIR }}
         run: npm run build
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Publish dist to argvus.github.io
         uses: peaceiris/actions-gh-pages@v4
@@ -42,8 +65,8 @@ jobs:
           deploy_key: ${{ secrets.DEPLOY_SSH_KEY }}
           external_repository: argvus/argvus.github.io
           publish_branch: main
-          publish_dir: ./dist
+          publish_dir: ./${{ env.SITE_DIR }}/dist
           keep_files: false
           user_name: github-actions[bot]
           user_email: 41898282+github-actions[bot]@users.noreply.github.com
-          commit_message: Deploy site from argvus/site-src@${{ github.sha }}
+          commit_message: Deploy site from
