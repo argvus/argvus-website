@@ -4,7 +4,7 @@ author:
   link: https://williamcanin.github.io
 title: ARGVUS-এ স্বাগতম
 description: ARGVUS-এর সঙ্গে পরিচিত হোন—Arch Linux-এর জন্য Wayland ও Hyprland-ভিত্তিক একটি মডিউলার ডেস্কটপ পরিবেশ, যেখানে সেটিংস, চেহারা, সেশন টুল এবং অ্যাপ্লিকেশন একসঙ্গে রয়েছে।
-date: 2026-11-11
+date: 2026-12-30T19:19:12-03:00
 tags:
   - welcome
   - ARGVUS
@@ -96,6 +96,6 @@ ARGVUS **Arch Linux**, **Wayland** ও **Hyprland**-এর জন্য তৈ�
 
 ## ARGVUS ঘুরে দেখুন
 
-সেটআপ ও দৈনন্দিন ব্যবহারের জন্য [ব্যবহারকারী ডকুমেন্টেশন](https://argvus.orbitbits.com/docs/intro/) দিয়ে শুরু করুন। আলাদা উপাদানগুলো জানতে [ARGVUS সোর্স রিপোজিটরি](https://github.com/argvus/argvus) এবং [GitHub-এ ARGVUS সংস্থা](https://github.com/argvus/) ঘুরে দেখুন।
+সেটআপ ও দৈনন্দিন ব্যবহারের জন্য [ব্যবহারকারী ডকুমেন্টেশন](https://argvus.orbitbits.com/docs/introduction/) দিয়ে শুরু করুন। আলাদা উপাদানগুলো জানতে [ARGVUS সোর্স রিপোজিটরি](https://github.com/argvus/argvus) এবং [GitHub-এ ARGVUS সংস্থা](https://github.com/argvus/) ঘুরে দেখুন।
 
 এমন একটি ডেস্কটপে স্বাগতম, যার ভেতরটা মডিউলার এবং যেখানে দরকার সেখানে সমন্বিত। **ARGVUS-এ স্বাগতম।**

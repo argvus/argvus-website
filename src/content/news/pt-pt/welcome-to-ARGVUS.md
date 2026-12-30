@@ -6,7 +6,7 @@ title: Bem-vindo ao ARGVUS
 description: Conheça o ARGVUS, um ambiente de trabalho modular para Arch Linux
   construído sobre Wayland e Hyprland, com definições integradas, aparência,
   ferramentas de sessão e aplicações.
-date: 2026-11-11
+date: 2026-12-30T19:19:12-03:00
 tags:
   - welcome
   - ARGVUS
@@ -98,6 +98,6 @@ O ARGVUS é feito para **Arch Linux**, **Wayland** e **Hyprland**; não é uma d
 
 ## Explorar o ARGVUS
 
-Comece com a [documentação do utilizador](https://argvus.orbitbits.com/docs/intro/) para a configuração e utilização diária, ou explore o [repositório de código do ARGVUS](https://github.com/argvus/argvus) e a [organização ARGVUS no GitHub](https://github.com/argvus/) para descobrir componentes individuais.
+Comece com a [documentação do utilizador](https://argvus.orbitbits.com/docs/introduction/) para a configuração e utilização diária, ou explore o [repositório de código do ARGVUS](https://github.com/argvus/argvus) e a [organização ARGVUS no GitHub](https://github.com/argvus/) para descobrir componentes individuais.
 
 Bem-vindo a um ambiente de trabalho que é modular por dentro e coordenado onde importa. **Bem-vindo ao ARGVUS.**

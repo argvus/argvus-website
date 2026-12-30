@@ -4,7 +4,7 @@ author:
   link: https://williamcanin.github.io
 title: ARGVUS를 소개합니다
 description: Wayland와 Hyprland를 기반으로 Arch Linux용 모듈형 데스크톱 환경을 제공하는 ARGVUS를 만나 보세요. 설정, 외관, 세션 도구와 애플리케이션이 통합되어 있습니다.
-date: 2026-11-11
+date: 2026-12-30T19:19:12-03:00
 tags:
   - welcome
   - ARGVUS
@@ -96,6 +96,6 @@ ARGVUS는 **Arch Linux**, **Wayland**, **Hyprland**용으로 만들어졌으며 
 
 ## ARGVUS 살펴보기
 
-설정과 일상적인 사용법은 [사용자 문서](https://argvus.orbitbits.com/docs/intro/)에서 시작하세요. 개별 구성 요소를 알아보려면 [ARGVUS 소스 저장소](https://github.com/argvus/argvus)와 [GitHub의 ARGVUS 조직](https://github.com/argvus/)도 살펴보세요.
+설정과 일상적인 사용법은 [사용자 문서](https://argvus.orbitbits.com/docs/introduction/)에서 시작하세요. 개별 구성 요소를 알아보려면 [ARGVUS 소스 저장소](https://github.com/argvus/argvus)와 [GitHub의 ARGVUS 조직](https://github.com/argvus/)도 살펴보세요.
 
 내부는 모듈형으로 구성되고 필요한 곳에서 조화를 이루는 데스크톱에 오신 것을 환영합니다. **ARGVUS에 오신 것을 환영합니다.**

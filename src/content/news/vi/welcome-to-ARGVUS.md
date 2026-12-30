@@ -4,7 +4,7 @@ author:
   link: https://williamcanin.github.io
 title: Chào mừng đến với ARGVUS
 description: Khám phá ARGVUS, môi trường desktop mô-đun dành cho Arch Linux, xây dựng trên Wayland và Hyprland, tích hợp cài đặt, giao diện, công cụ phiên làm việc và ứng dụng.
-date: 2026-11-11
+date: 2026-12-30T19:19:12-03:00
 tags:
   - welcome
   - ARGVUS
@@ -96,6 +96,6 @@ ARGVUS được xây dựng cho **Arch Linux**, **Wayland** và **Hyprland**; đ
 
 ## Khám phá ARGVUS
 
-Bắt đầu với [tài liệu người dùng](https://argvus.orbitbits.com/docs/intro/) để tìm hiểu cách thiết lập và sử dụng hằng ngày, hoặc khám phá [kho mã nguồn ARGVUS](https://github.com/argvus/argvus) và [tổ chức ARGVUS trên GitHub](https://github.com/argvus/) để tìm hiểu các thành phần riêng lẻ.
+Bắt đầu với [tài liệu người dùng](https://argvus.orbitbits.com/docs/introduction/) để tìm hiểu cách thiết lập và sử dụng hằng ngày, hoặc khám phá [kho mã nguồn ARGVUS](https://github.com/argvus/argvus) và [tổ chức ARGVUS trên GitHub](https://github.com/argvus/) để tìm hiểu các thành phần riêng lẻ.
 
 Chào mừng đến với desktop mô-đun bên trong và phối hợp ở những nơi cần thiết. **Chào mừng đến với ARGVUS.**

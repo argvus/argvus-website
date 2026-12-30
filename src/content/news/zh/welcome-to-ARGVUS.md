@@ -4,7 +4,7 @@ author:
   link: https://williamcanin.github.io
 title: 欢迎使用 ARGVUS
 description: 了解 ARGVUS：一款面向 Arch Linux、基于 Wayland 和 Hyprland 构建的模块化桌面环境，集成设置、外观、会话工具和应用程序。
-date: 2026-11-11
+date: 2026-12-30T19:19:12-03:00
 tags:
   - welcome
   - ARGVUS
@@ -96,6 +96,6 @@ ARGVUS 面向 **Arch Linux**、**Wayland** 和 **Hyprland**；它不是独立的
 
 ## 探索 ARGVUS
 
-从[用户文档](https://argvus.orbitbits.com/docs/intro/)开始，了解设置和日常使用；也可以浏览 [ARGVUS 源代码仓库](https://github.com/argvus/argvus)和 [GitHub 上的 ARGVUS 组织](https://github.com/argvus/)，探索各个组件。
+从[用户文档](https://argvus.orbitbits.com/docs/introduction/)开始，了解设置和日常使用；也可以浏览 [ARGVUS 源代码仓库](https://github.com/argvus/argvus)和 [GitHub 上的 ARGVUS 组织](https://github.com/argvus/)，探索各个组件。
 
 欢迎来到一个底层模块化、关键之处协调一致的桌面环境。**欢迎使用 ARGVUS。**

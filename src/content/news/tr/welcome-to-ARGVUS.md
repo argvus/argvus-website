@@ -4,7 +4,7 @@ author:
   link: https://williamcanin.github.io
 title: ARGVUS'a Hoş Geldiniz
 description: Arch Linux için Wayland ve Hyprland üzerine kurulu; ayarları, görünümü, oturum araçlarını ve uygulamaları bütünleştiren modüler masaüstü ortamı ARGVUS'u keşfedin.
-date: 2026-11-11
+date: 2026-12-30T19:19:12-03:00
 tags:
   - welcome
   - ARGVUS
@@ -96,6 +96,6 @@ ARGVUS **Arch Linux**, **Wayland** ve **Hyprland** için geliştirilmiştir; ba�
 
 ## ARGVUS'u keşfedin
 
-Kurulum ve günlük kullanım için [kullanıcı belgeleriyle](https://argvus.orbitbits.com/docs/intro/) başlayın veya tek tek bileşenleri keşfetmek için [ARGVUS kaynak deposunu](https://github.com/argvus/argvus) ve [GitHub'daki ARGVUS organizasyonunu](https://github.com/argvus/) inceleyin.
+Kurulum ve günlük kullanım için [kullanıcı belgeleriyle](https://argvus.orbitbits.com/docs/introduction/) başlayın veya tek tek bileşenleri keşfetmek için [ARGVUS kaynak deposunu](https://github.com/argvus/argvus) ve [GitHub'daki ARGVUS organizasyonunu](https://github.com/argvus/) inceleyin.
 
 Altyapısı modüler, önemli noktalarda koordineli bir masaüstüne hoş geldiniz. **ARGVUS'a hoş geldiniz.**

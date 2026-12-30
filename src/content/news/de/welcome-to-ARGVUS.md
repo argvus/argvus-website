@@ -4,7 +4,7 @@ author:
   link: https://williamcanin.github.io
 title: Willkommen bei ARGVUS
 description: "Lernen Sie ARGVUS kennen: eine modulare Desktop-Umgebung für Arch Linux auf Basis von Wayland und Hyprland mit integrierten Einstellungen, Darstellung, Sitzungswerkzeugen und Anwendungen."
-date: 2026-11-11
+date: 2026-12-30T19:19:12-03:00
 tags:
   - welcome
   - ARGVUS
@@ -96,6 +96,6 @@ ARGVUS wurde für **Arch Linux**, **Wayland** und **Hyprland** entwickelt und is
 
 ## ARGVUS entdecken
 
-Beginnen Sie mit der [Benutzerdokumentation](https://argvus.orbitbits.com/docs/intro/) zur Einrichtung und täglichen Nutzung oder erkunden Sie das [ARGVUS-Quellcode-Repository](https://github.com/argvus/argvus) und die [ARGVUS-Organisation auf GitHub](https://github.com/argvus/), um die einzelnen Komponenten kennenzulernen.
+Beginnen Sie mit der [Benutzerdokumentation](https://argvus.orbitbits.com/docs/introduction/) zur Einrichtung und täglichen Nutzung oder erkunden Sie das [ARGVUS-Quellcode-Repository](https://github.com/argvus/argvus) und die [ARGVUS-Organisation auf GitHub](https://github.com/argvus/), um die einzelnen Komponenten kennenzulernen.
 
 Willkommen bei einem Desktop, der unter der Oberfläche modular und dort koordiniert ist, wo es darauf ankommt. **Willkommen bei ARGVUS.**

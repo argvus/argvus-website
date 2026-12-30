@@ -4,7 +4,7 @@ author:
   link: https://williamcanin.github.io
 title: مرحبًا بك في ARGVUS
 description: تعرّف على ARGVUS، بيئة سطح مكتب معيارية لـ Arch Linux مبنية على Wayland وHyprland، وتضم الإعدادات والمظهر وأدوات الجلسة والتطبيقات.
-date: 2026-11-11
+date: 2026-12-30T19:19:12-03:00
 tags:
   - welcome
   - ARGVUS
@@ -97,6 +97,6 @@ argvus welcome
 
 ## استكشف ARGVUS
 
-ابدأ بـ[وثائق المستخدم](https://argvus.orbitbits.com/docs/intro/) للتعرّف على الإعداد والاستخدام اليومي، أو استكشف [مستودع مصدر ARGVUS](https://github.com/argvus/argvus) و[منظمة ARGVUS على GitHub](https://github.com/argvus/) لاكتشاف المكوّنات الفردية.
+ابدأ بـ[وثائق المستخدم](https://argvus.orbitbits.com/docs/introduction/) للتعرّف على الإعداد والاستخدام اليومي، أو استكشف [مستودع مصدر ARGVUS](https://github.com/argvus/argvus) و[منظمة ARGVUS على GitHub](https://github.com/argvus/) لاكتشاف المكوّنات الفردية.
 
 مرحبًا بك في سطح مكتب معياري في بنيته الداخلية ومنسّق حيثما يهم ذلك. **مرحبًا بك في ARGVUS.**
