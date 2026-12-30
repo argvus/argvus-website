@@ -370,7 +370,6 @@ export const COMPONENT_CATEGORIES: ComponentCategorySpec[] = [
       'argvus-taskbar',
       'argvus-launcher',
       'argvus-notifications',
-      'argvus-waybar',
       'argvus-portal',
     ],
   },

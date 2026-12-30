@@ -188,12 +188,6 @@
         "label": "Hyprland"
       },
       {
-        "repository": "argvus-waybar",
-        "path": "docs",
-        "branch": "main",
-        "label": "Waybar"
-      },
-      {
         "repository": "argvus-icons",
         "path": "docs",
         "branch": "main",
