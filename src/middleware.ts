@@ -1,4 +1,5 @@
 import { defineMiddleware } from 'astro:middleware'
+import { version } from '../version.json'
 import wordmarkFont from './fonts/ARGVUS.woff2?inline'
 import { wrapWordmark } from './lib/brand-wordmark'
 import siteConfig from './site-config.json'
@@ -33,7 +34,7 @@ const maintenanceHtml = `<!doctype html>
         />
       </h1>
       <p style="margin-bottom: 20px; color: white; opacity: 0.82;">A modular desktop environment for Wayland and Arch Linux, built on Hyprland.</p>
-      <p><small>ARGVUS 0.1.0 will be released soon! <br/>Follow the development on our <a href="https://github.com/argvus/">GitHub</a></small></p>
+      <p><small>ARGVUS ${version} is available. This site will be back soon! <br/>Follow the development on our <a href="https://github.com/argvus/">GitHub</a></small></p>
     </main>
   </body>
 </html>`
