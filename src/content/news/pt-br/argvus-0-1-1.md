@@ -28,9 +28,9 @@ Depois, saia da sessão e entre de novo, para que ela inicie com a nova versão.
 
 Testamos essas mudanças no QEMU/KVM, com e sem aceleração 3D. VirtualBox, VMware e Hyper-V ainda não foram testados, então relatos são bem-vindos. Veja o [guia de máquinas virtuais](https://argvus.orbitbits.com/pt/docs/user-guide/virtual-machines/).
 
-## Aplicativos de autostart
+## Inicialização automática
 
-A página **Autostart** do Control Center agora tem efeito: os aplicativos que você ativa nela abrem no login. Os aplicativos que vêm do sistema ficam desligados até você ativá-los, então nada novo abre sem a sua escolha.
+A página **Inicialização automática** do Control Center agora tem efeito: os aplicativos que você ativa nela abrem no login. Os aplicativos que vêm do sistema ficam desligados até você ativá-los, então nada novo abre sem a sua escolha.
 
 ## Correções
 
