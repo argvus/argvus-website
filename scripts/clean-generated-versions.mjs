@@ -4,31 +4,29 @@ import path from 'node:path'
 const generatedVersionDir = /^\d+(?:\.\d+)*(?:[-+][A-Za-z0-9.-]+)?$/
 const root = process.cwd()
 
-const targets = [
-  path.join(root, 'src/content/docs'),
-  path.join(root, 'src/content/docs/pt'),
-]
-
-for (const target of targets) {
-  await removeVersionDirectories(target)
+// Each locale directory holds its own version directories.
+const docsDirectory = path.join(root, 'src/content/docs')
+await removeVersionDirectories(docsDirectory)
+for (const locale of await listDirectories(docsDirectory)) {
+  await removeVersionDirectories(path.join(docsDirectory, locale))
 }
 
 await removeGeneratedVersionConfigs(path.join(root, 'src/content/versions'))
 
-async function removeVersionDirectories(directory) {
-  let entries
-
+async function listDirectories(directory) {
   try {
-    entries = await fs.readdir(directory, { withFileTypes: true })
+    const entries = await fs.readdir(directory, { withFileTypes: true })
+    return entries.filter((entry) => entry.isDirectory()).map((entry) => entry.name)
   } catch (error) {
-    if (error.code === 'ENOENT') return
+    if (error.code === 'ENOENT') return []
     throw error
   }
+}
 
+async function removeVersionDirectories(directory) {
+  const versions = (await listDirectories(directory)).filter((name) => generatedVersionDir.test(name))
   await Promise.all(
-    entries
-      .filter((entry) => entry.isDirectory() && generatedVersionDir.test(entry.name))
-      .map((entry) => fs.rm(path.join(directory, entry.name), { recursive: true, force: true })),
+    versions.map((name) => fs.rm(path.join(directory, name), { recursive: true, force: true })),
   )
 }
 
