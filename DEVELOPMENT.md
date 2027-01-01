@@ -43,7 +43,8 @@ npm run preview
 3. `clean:versions`: removes generated version snapshots.
 4. `astro build`: builds the site into `dist/`.
 5. `create-sitemap-alias.mjs`: makes `dist/sitemap.xml` the sitemap file.
-6. `clean:versions`: removes version snapshots again.
+6. `finalize-version.mjs`: copies `version.json` to `dist/` and adds a script to `dist/404.html` that sends an address with an older documentation version (for example `/pt/0.1.0/docs/x/`) to the same page without the version.
+7. `clean:versions`: removes version snapshots again.
 
 `make build` runs `npm run build`. `make clean` removes `dist`, `node_modules` and `.jekyll-cache`.
 
@@ -69,6 +70,8 @@ Run `npm run help` to list the npm scripts. Its descriptions are written in Port
 | `npm run check:links` | Checks the internal documentation links. |
 | `npm run test:links` | Runs the tests of the link checker. |
 | `npm run clean:versions` | Removes generated version snapshots. |
+| `npm run update:version` | Updates `version.json` with the latest release of `argvus/argvus`. |
+| `npm run test:version` | Runs the tests of the version scripts. |
 | `npm run create:post` | Creates a news post in English. |
 | `npm run edit:post` | Opens an English news post in the configured editor. |
 | `npm run delete:post` | Deletes an English news post and its translations. |
@@ -174,15 +177,18 @@ OpenCode model IDs use the `provider/model` format. The configured model must be
 | Test file | How to run it |
 | --- | --- |
 | `scripts/check-doc-links.test.ts` | `npm run test:links`. It loads the documentation, so it needs the sibling checkouts or GitHub access. |
+| `scripts/version.test.ts` | `npm run test:version` |
 | `scripts/institutional.test.ts` | `npx tsx --test scripts/institutional.test.ts` |
 | `src/lib/documentation/locales.test.ts` | `npx tsx --test src/lib/documentation/locales.test.ts` |
 | `src/lib/documentation/table-scroll.test.ts` | `npx tsx --test src/lib/documentation/table-scroll.test.ts` |
 
-The tests use Node's built-in test runner. The last three have no npm script; run them with the command shown.
+The tests use Node's built-in test runner. Tests with an npm script run with `npm run`; the others have no npm script, so run them with the command shown.
 
 ## Version snapshots
 
-The site uses `starlight-versions`. The version list comes from `version.json`: the current version is labelled with its number, and the live version is labelled `Latest`. The build removes the generated version directories from `src/content/docs/` and `src/content/docs/pt/`, and the version configuration files from `src/content/versions/`, both before and after the Astro build. Do not edit those generated directories as if they were the current source.
+The site uses `starlight-versions`. The version list comes from `version.json`: the current version is labelled with its number, and the live version is labelled `Latest`. The build removes the generated version directories from `src/content/docs/` and from every locale folder inside it, and the version configuration files from `src/content/versions/`, both before and after the Astro build. Do not edit those generated directories as if they were the current source.
+
+`version.json` holds the version the site shows. The deploy workflow sets it to the latest release of `argvus/argvus` (`npm run update:version`), but only when that release is newer. If the lookup fails, the value in the file is used, so the committed value is the fallback. The deploy does not commit the updated file back to the repository.
 
 ## Sitemap
 
@@ -196,14 +202,16 @@ Setting `"maintenance": true` in `src/site-config.json` makes the site middlewar
 
 ## Deployment
 
-`.github/workflows/deploy.yml` runs on every push to `main` of this repository and can also be started by hand. It does the following:
+`.github/workflows/deploy.yml` runs on every push to `main` of this repository, every hour at minute 17, and can also be started by hand. It does the following:
 
 1. Checks out this repository at `web/argvus-website`.
 2. Clones each repository listed in `documentation.projects` into `de/`, at the branch set in its `branch` field, with a shallow sparse clone of its `path` folder and of the `philosophy` folder (read by the Philosophy page). If a clone fails, the deployment stops.
-3. Installs the dependencies with `npm ci` and runs `npm run build`. The build does not receive `GITHUB_TOKEN`: the documentation is read from the clones on disk, not from the GitHub API, whose hourly limit is lower than the number of documentation files.
+3. Installs the dependencies with `npm ci`, runs `npm run update:version` (step "Use the latest ARGVUS version"), then runs `npm run build`. The build step does not receive `GITHUB_TOKEN`: the documentation is read from the clones on disk, not from the GitHub API, whose hourly limit is lower than the number of documentation files.
 4. Publishes `dist/` to the `main` branch of `argvus/argvus.github.io` using a deploy key from the `DEPLOY_SSH_KEY` secret. Each deploy replaces the published files.
 
 Documentation changes reach the site only after they are pushed to the branch named in `src/site-config.json`, which is `main` for every project. A push to another project does not start a site deployment by itself. To publish, push to `main` of this repository or start the workflow by hand.
+
+The hourly run (the `check-release` job) compares the latest release of `argvus/argvus` with the version in `https://argvus.orbitbits.com/version.json`. It publishes only when the release is newer, so a new ARGVUS release reaches the site within about an hour. Pushes and manual runs always publish. No new token or secret is needed for this: the workflow uses the built-in `GITHUB_TOKEN`. GitHub disables scheduled workflows after 60 days without repository activity; enable the workflow again in the Actions tab when that happens.
 
 ## Other configuration
 

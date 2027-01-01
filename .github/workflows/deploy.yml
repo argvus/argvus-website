@@ -5,21 +5,46 @@ on:
     branches:
       - main
   workflow_dispatch:
+  # Publishes the site again when argvus/argvus has a newer release.
+  schedule:
+    - cron: '17 * * * *'
 
 permissions:
   contents: read
-
-concurrency:
-  group: site-deploy
-  cancel-in-progress: true
 
 env:
   SITE_DIR: web/argvus-website
 
 jobs:
+  check-release:
+    name: Look for a new ARGVUS release
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    outputs:
+      deploy: ${{ steps.release.outputs.deploy }}
+
+    steps:
+      - name: Checkout site source
+        uses: actions/checkout@v4
+
+      - name: Compare the latest release with the published site
+        id: release
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/release-version.mjs --check >> "$GITHUB_OUTPUT"
+
   build-and-deploy:
     name: Build Astro and publish to argvus.github.io
+    needs: check-release
+    # The check is skipped on a push and on a manual run, which always publish.
+    if: >-
+      !cancelled() &&
+      (github.event_name != 'schedule' || needs.check-release.outputs.deploy == 'true')
     runs-on: ubuntu-latest
+    # Set on this job, so that an hourly check never cancels a running deploy.
+    concurrency:
+      group: site-deploy
+      cancel-in-progress: true
 
     steps:
       # The site is checked out at the same depth as in the ARGVUS workspace, so
@@ -54,6 +79,12 @@ jobs:
       - name: Install dependencies
         working-directory: ${{ env.SITE_DIR }}
         run: npm ci
+
+      - name: Use the latest ARGVUS version
+        working-directory: ${{ env.SITE_DIR }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: npm run update:version
 
       - name: Build site
         working-directory: ${{ env.SITE_DIR }}

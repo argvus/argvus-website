@@ -19,6 +19,8 @@ const descriptions = {
   stop: 'Para o servidor de desenvolvimento Astro.',
   'check:links': 'Verifica links internos da documentação.',
   'test:links': 'Executa os testes do verificador de links.',
+  'update:version': 'Atualiza version.json com a última versão lançada do ARGVUS.',
+  'test:version': 'Executa os testes da versão e do redirecionamento de versões antigas.',
   build: 'Gera a documentação, verifica links e cria o site de produção.',
   preview: 'Inicia uma prévia local do build de produção.',
   astro: 'Executa a CLI do Astro com os argumentos informados.',
